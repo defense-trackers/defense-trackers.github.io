@@ -1,19 +1,31 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-11-29T00:03:06Z",
+ "fetched_at": "2026-11-29T15:39:44Z",
  "schema_version": 1,
  "records": [
   {
    "key": "mattronix/FT-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-28T23:56:04Z",
+    "date": "2026-11-29T15:37:13Z",
     "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
     "stars": "0",
     "text": "mattronix/FT-TAK",
     "title": "mattronix/FT-TAK",
     "url": "https://github.com/mattronix/FT-TAK"
+   }
+  },
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-29T05:59:49Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
    }
   },
   {
@@ -29,22 +41,10 @@
    }
   },
   {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-28T17:10:03Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-28T22:41:30Z",
+    "date": "2026-11-29T07:21:53Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "101",
     "text": "takwerx/infra-TAK",
@@ -827,7 +827,7 @@
    "key": "FreeTAKTeam/YARA",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-14T13:13:14Z",
+    "date": "2026-11-29T14:36:21Z",
     "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
     "stars": "2",
     "text": "FreeTAKTeam/YARA",
@@ -872,6 +872,18 @@
    }
   },
   {
+   "key": "FreeTAKTeam/DigitalRust",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-29T03:07:33Z",
+    "description": "Rust framework intended to conform to Aphrodites 3.0",
+    "stars": "0",
+    "text": "FreeTAKTeam/DigitalRust",
+    "title": "FreeTAKTeam/DigitalRust",
+    "url": "https://github.com/FreeTAKTeam/DigitalRust"
+   }
+  },
+  {
    "key": "FreeTAKTeam/archgraph",
    "source": "tak-freetak",
    "fields": {
@@ -881,6 +893,54 @@
     "text": "FreeTAKTeam/archgraph",
     "title": "FreeTAKTeam/archgraph",
     "url": "https://github.com/FreeTAKTeam/archgraph"
+   }
+  },
+  {
+   "key": "takwerx/atak-plugins",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T07:58:16Z",
+    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
+    "stars": "8",
+    "text": "takwerx/atak-plugins",
+    "title": "takwerx/atak-plugins",
+    "url": "https://github.com/takwerx/atak-plugins"
+   }
+  },
+  {
+   "key": "takwerx/atmosphere",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T07:53:45Z",
+    "description": "ATAK Plugin: Atmosphere — fire and hazmat weather on the map: the forecast at a point, radar, satellite, wind, rain, smoke, rivers and the sea. Downloads, guide and issues here.",
+    "stars": "6",
+    "text": "takwerx/atmosphere",
+    "title": "takwerx/atmosphere",
+    "url": "https://github.com/takwerx/atmosphere"
+   }
+  },
+  {
+   "key": "takwerx/sit-rep",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T07:08:46Z",
+    "description": "ATAK Plugin: Sit Rep — a one-shot situation report for any area from public agency data. Downloads, guide and issues here.",
+    "stars": "1",
+    "text": "takwerx/sit-rep",
+    "title": "takwerx/sit-rep",
+    "url": "https://github.com/takwerx/sit-rep"
+   }
+  },
+  {
+   "key": "RyanR3/MeshRelayLite",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T05:23:16Z",
+    "description": "MeshRelay Lite: ATAK plugin that controls the MeshRelay push-to-talk app from inside ATAK (APK releases)",
+    "stars": "0",
+    "text": "RyanR3/MeshRelayLite",
+    "title": "RyanR3/MeshRelayLite",
+    "url": "https://github.com/RyanR3/MeshRelayLite"
    }
   },
   {
@@ -905,18 +965,6 @@
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
-   }
-  },
-  {
-   "key": "RyanR3/MeshRelayLite",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T15:54:57Z",
-    "description": "MeshRelay Lite: ATAK plugin that controls the MeshRelay push-to-talk app from inside ATAK (APK releases)",
-    "stars": "0",
-    "text": "RyanR3/MeshRelayLite",
-    "title": "RyanR3/MeshRelayLite",
-    "url": "https://github.com/RyanR3/MeshRelayLite"
    }
   },
   {
@@ -1013,30 +1061,6 @@
     "text": "boberbyte/OTS-Skanetrafiken-Plugin",
     "title": "boberbyte/OTS-Skanetrafiken-Plugin",
     "url": "https://github.com/boberbyte/OTS-Skanetrafiken-Plugin"
-   }
-  },
-  {
-   "key": "takwerx/sit-rep",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-26T07:30:10Z",
-    "description": "ATAK Plugin: Sit Rep — a one-shot situation report for any area from public agency data. Downloads, guide and issues here.",
-    "stars": "1",
-    "text": "takwerx/sit-rep",
-    "title": "takwerx/sit-rep",
-    "url": "https://github.com/takwerx/sit-rep"
-   }
-  },
-  {
-   "key": "takwerx/atak-plugins",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T18:52:10Z",
-    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
-    "stars": "8",
-    "text": "takwerx/atak-plugins",
-    "title": "takwerx/atak-plugins",
-    "url": "https://github.com/takwerx/atak-plugins"
    }
   },
   {
@@ -1229,18 +1253,6 @@
     "text": "ke8tqb/HBC-ATAK-Plugin",
     "title": "ke8tqb/HBC-ATAK-Plugin",
     "url": "https://github.com/ke8tqb/HBC-ATAK-Plugin"
-   }
-  },
-  {
-   "key": "cfd2474/TAK_Beacon",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-18T02:06:29Z",
-    "description": "ATAK Plugin: TAK Beacon — keeps reporting your position to your TAK server when ATAK is closed. Downloads, guide and issues here.",
-    "stars": "2",
-    "text": "cfd2474/TAK_Beacon",
-    "title": "cfd2474/TAK_Beacon",
-    "url": "https://github.com/cfd2474/TAK_Beacon"
    }
   },
   {
