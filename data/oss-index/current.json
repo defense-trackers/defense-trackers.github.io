@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-11-30T00:48:26Z",
+ "fetched_at": "2026-11-30T19:23:25Z",
  "schema_version": 1,
  "records": [
   {
@@ -20,7 +20,7 @@
    "key": "cisagov/trustymail",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-23T04:04:52Z",
+    "date": "2026-11-30T04:04:30Z",
     "description": "Scan domains and return data based on trustworthy email best practices",
     "stars": "225",
     "text": "cisagov/trustymail",
@@ -32,7 +32,7 @@
    "key": "cisagov/cyhy-mailer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-13T20:04:40Z",
+    "date": "2026-11-30T18:19:54Z",
     "description": "Email Cyber Hygiene, Trustworthy Email, and HTTPS reports to the appropriate technical or distribution addresses",
     "stars": "15",
     "text": "cisagov/cyhy-mailer",
@@ -260,9 +260,9 @@
    "key": "cisagov/Malcolm",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-24T21:35:56Z",
+    "date": "2026-11-30T19:17:38Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2622",
+    "stars": "2623",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -512,7 +512,7 @@
    "key": "cisagov/prescup-web",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-02T17:07:16Z",
+    "date": "2026-11-30T17:03:16Z",
     "description": "President's Cup Cybersecurity Competition landing page",
     "stars": "4",
     "text": "cisagov/prescup-web",
@@ -620,7 +620,7 @@
    "key": "idaholab/Malcolm",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-11-24T21:36:08Z",
+    "date": "2026-11-30T19:17:13Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "stars": "498",
     "text": "idaholab/Malcolm",
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-11-27T05:40:42Z",
+    "date": "2026-11-30T13:52:03Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -764,7 +764,7 @@
    "key": "llnl/STAT",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-30T00:37:23Z",
+    "date": "2026-11-30T02:48:12Z",
     "description": "STAT - the Stack Trace Analysis Tool",
     "stars": "74",
     "text": "llnl/STAT",
@@ -800,7 +800,7 @@
    "key": "llnl/conduit",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-26T18:42:41Z",
+    "date": "2026-11-30T18:50:11Z",
     "description": "Simplified Data Exchange for HPC Simulations",
     "stars": "253",
     "text": "llnl/conduit",
@@ -848,7 +848,7 @@
    "key": "llnl/RAJA",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-26T16:43:54Z",
+    "date": "2026-11-30T16:22:09Z",
     "description": "RAJA Performance Portability Layer (C++)",
     "stars": "608",
     "text": "llnl/RAJA",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-29T02:03:55Z",
+    "date": "2026-11-30T13:52:40Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -897,7 +897,7 @@
    "fields": {
     "date": "2026-11-05T16:33:31Z",
     "description": "Cyber Threat Intelligence Repository expressed in STIX 2.0",
-    "stars": "2174",
+    "stars": "2176",
     "text": "mitre/cti",
     "title": "mitre/cti",
     "url": "https://github.com/mitre/cti"
@@ -931,7 +931,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-11-25T21:34:34Z",
+    "date": "2026-11-30T17:03:04Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "87",
     "text": "mitre/vulcan",
@@ -979,7 +979,7 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-11-20T22:38:08Z",
+    "date": "2026-11-30T17:33:21Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "186",
     "text": "nasa/trick",
@@ -993,7 +993,7 @@
    "fields": {
     "date": "2026-11-26T02:35:04Z",
     "description": "A web based mission control framework. ",
-    "stars": "13234",
+    "stars": "13236",
     "text": "nasa/openmct",
     "title": "nasa/openmct",
     "url": "https://github.com/nasa/openmct"
@@ -1003,7 +1003,7 @@
    "key": "nasa/earthdata-search",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-11-25T20:37:06Z",
+    "date": "2026-11-30T18:38:21Z",
     "description": "Earthdata Search is a web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.",
     "stars": "828",
     "text": "nasa/earthdata-search",
@@ -1051,7 +1051,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-11-27T18:28:45Z",
+    "date": "2026-11-30T19:08:07Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1099,7 +1099,7 @@
    "key": "ngageoint/hootenanny",
    "source": "oss-ngageoint",
    "fields": {
-    "date": "2026-11-18T12:38:53Z",
+    "date": "2026-11-30T13:56:28Z",
     "description": "Hootenanny conflates multiple maps into a single seamless map.",
     "stars": "397",
     "text": "ngageoint/hootenanny",
@@ -1171,7 +1171,7 @@
    "key": "nsacyber/HIRS",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-11-23T22:02:13Z",
+    "date": "2026-11-30T16:39:27Z",
     "description": "Trusted Computing based services supporting TPM provisioning and supply chain validation concepts. #nsacyber",
     "stars": "220",
     "text": "nsacyber/HIRS",
@@ -1232,7 +1232,7 @@
    "source": "oss-ornl",
    "fields": {
     "date": "2026-11-23T22:07:37Z",
-    "stars": "310",
+    "stars": "311",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
     "url": "https://github.com/ORNL/HeCBench"
