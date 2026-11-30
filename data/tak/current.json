@@ -1,14 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-11-29T15:39:44Z",
+ "fetched_at": "2026-11-30T00:48:54Z",
  "schema_version": 1,
  "records": [
   {
    "key": "mattronix/FT-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-29T15:37:13Z",
+    "date": "2026-11-30T00:35:17Z",
     "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
     "stars": "0",
     "text": "mattronix/FT-TAK",
@@ -20,7 +20,7 @@
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-29T05:59:49Z",
+    "date": "2026-11-29T22:05:57Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -44,7 +44,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-29T07:21:53Z",
+    "date": "2026-11-29T22:02:59Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "101",
     "text": "takwerx/infra-TAK",
@@ -170,6 +170,18 @@
     "text": "joshuafuller/SRTM2TAK",
     "title": "joshuafuller/SRTM2TAK",
     "url": "https://github.com/joshuafuller/SRTM2TAK"
+   }
+  },
+  {
+   "key": "ruishinor/CoRe-Awareness",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-10-27T14:52:58Z",
+    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
+    "stars": "0",
+    "text": "ruishinor/CoRe-Awareness",
+    "title": "ruishinor/CoRe-Awareness",
+    "url": "https://github.com/ruishinor/CoRe-Awareness"
    }
   },
   {
@@ -350,18 +362,6 @@
     "text": "veil-protocol/BTAK",
     "title": "veil-protocol/BTAK",
     "url": "https://github.com/veil-protocol/BTAK"
-   }
-  },
-  {
-   "key": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-03-26T22:29:34Z",
-    "description": "RTAK V2 brings the decentralized versatility of the Reticulum Network Stack to the Android Team Awareness Kit by serving as a bridge between it and RNS' secure heterogenous mesh networking stack.",
-    "stars": "13",
-    "text": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-    "title": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-    "url": "https://github.com/C2A2-at-Florida-Atlantic-University/RTAK-V2"
    }
   },
   {
@@ -827,7 +827,7 @@
    "key": "FreeTAKTeam/YARA",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-29T14:36:21Z",
+    "date": "2026-11-29T23:10:35Z",
     "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
     "stars": "2",
     "text": "FreeTAKTeam/YARA",
@@ -875,7 +875,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-29T03:07:33Z",
+    "date": "2026-11-30T00:00:28Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
@@ -893,6 +893,30 @@
     "text": "FreeTAKTeam/archgraph",
     "title": "FreeTAKTeam/archgraph",
     "url": "https://github.com/FreeTAKTeam/archgraph"
+   }
+  },
+  {
+   "key": "takwerx/takwerx-market",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T22:11:29Z",
+    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
+    "stars": "23",
+    "text": "takwerx/takwerx-market",
+    "title": "takwerx/takwerx-market",
+    "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "clptak/cloudtak-plugin-search-containment",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-29T22:02:00Z",
+    "description": "Plugin to behave similar to ATAK's Chokepoint.  Leverages OSM  layer in CloudTAK to identify containment points at travel corridors to contain a search area.",
+    "stars": "1",
+    "text": "clptak/cloudtak-plugin-search-containment",
+    "title": "clptak/cloudtak-plugin-search-containment",
+    "url": "https://github.com/clptak/cloudtak-plugin-search-containment"
    }
   },
   {
@@ -937,7 +961,7 @@
    "fields": {
     "date": "2026-11-29T05:23:16Z",
     "description": "MeshRelay Lite: ATAK plugin that controls the MeshRelay push-to-talk app from inside ATAK (APK releases)",
-    "stars": "0",
+    "stars": "1",
     "text": "RyanR3/MeshRelayLite",
     "title": "RyanR3/MeshRelayLite",
     "url": "https://github.com/RyanR3/MeshRelayLite"
@@ -953,18 +977,6 @@
     "text": "RemArrow/geronimo-ecoti",
     "title": "RemArrow/geronimo-ecoti",
     "url": "https://github.com/RemArrow/geronimo-ecoti"
-   }
-  },
-  {
-   "key": "takwerx/takwerx-market",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T17:35:54Z",
-    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "23",
-    "text": "takwerx/takwerx-market",
-    "title": "takwerx/takwerx-market",
-    "url": "https://github.com/takwerx/takwerx-market"
    }
   },
   {
@@ -1241,18 +1253,6 @@
     "text": "takwerx/cursorwerx",
     "title": "takwerx/cursorwerx",
     "url": "https://github.com/takwerx/cursorwerx"
-   }
-  },
-  {
-   "key": "ke8tqb/HBC-ATAK-Plugin",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-18T02:59:38Z",
-    "description": "Implements HBC protocol for a streamline ATAK plugin",
-    "stars": "11",
-    "text": "ke8tqb/HBC-ATAK-Plugin",
-    "title": "ke8tqb/HBC-ATAK-Plugin",
-    "url": "https://github.com/ke8tqb/HBC-ATAK-Plugin"
    }
   },
   {
