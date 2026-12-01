@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-11-30T19:23:25Z",
+ "fetched_at": "2026-12-01T08:45:05Z",
  "schema_version": 1,
  "records": [
   {
@@ -32,7 +32,7 @@
    "key": "cisagov/cyhy-mailer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-30T18:19:54Z",
+    "date": "2026-12-01T00:46:56Z",
     "description": "Email Cyber Hygiene, Trustworthy Email, and HTTPS reports to the appropriate technical or distribution addresses",
     "stars": "15",
     "text": "cisagov/cyhy-mailer",
@@ -56,7 +56,7 @@
    "key": "cisagov/gatherer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-25T23:09:32Z",
+    "date": "2026-12-01T03:56:34Z",
     "description": "Gather domains as a precursor to scanning",
     "stars": "22",
     "text": "cisagov/gatherer",
@@ -92,7 +92,7 @@
    "key": "cisagov/trustymail_reporter",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-27T15:58:16Z",
+    "date": "2026-12-01T03:51:30Z",
     "description": "Generate Trustworthy Email reports based on scan data",
     "stars": "13",
     "text": "cisagov/trustymail_reporter",
@@ -260,7 +260,7 @@
    "key": "cisagov/Malcolm",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-30T19:17:38Z",
+    "date": "2026-11-30T22:31:10Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "stars": "2623",
     "text": "cisagov/Malcolm",
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-11-25T20:51:44Z",
+    "date": "2026-12-01T08:36:26Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "22",
     "text": "cisagov/skeleton-docker",
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-11-28T09:10:16Z",
+    "date": "2026-12-01T00:45:42Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2422",
+    "stars": "2423",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -596,7 +596,7 @@
    "key": "idaholab/raven",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-11-24T22:48:23Z",
+    "date": "2026-11-30T22:57:46Z",
     "description": "RAVEN is a flexible and multi-purpose probabilistic risk analysis, validation and uncertainty quantification, parameter optimization, model reduction and data knowledge-discovering framework.",
     "stars": "276",
     "text": "idaholab/raven",
@@ -620,7 +620,7 @@
    "key": "idaholab/Malcolm",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-11-30T19:17:13Z",
+    "date": "2026-11-30T22:28:43Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "stars": "498",
     "text": "idaholab/Malcolm",
@@ -644,7 +644,7 @@
    "key": "idaholab/EMRALD",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-11-16T17:46:50Z",
+    "date": "2026-11-30T20:28:00Z",
     "description": "Event Modeling Risk Assessment using Linked Diagrams (EMRALD) is a software tool developed at INL for researching the capabilities of dynamic PRA (Probabilistic Risk Assessment). In order to promote the effective use of dynamic PRA by the general community, EMRALD focuses on the following key aspects: Simplifying the modeling process by providing a structure that corresponds to traditional PRA modeling methods Providing a user interface (UI) that makes it easy for the user to model and visualize complex interactions Allowing the user to couple with other analysis applications such as physics based simulations. This includes one-way communication for most applications and two-way loose coupling for customizable applications Providing the sequence and timing of events that lead to the specified outcomes when calculating results Traditional aspects of components with basic events, fault trees, and event trees are all captured in a dynamic framework of state diagrams, which are displayed ",
     "stars": "37",
     "text": "idaholab/EMRALD",
@@ -764,7 +764,7 @@
    "key": "llnl/STAT",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-30T02:48:12Z",
+    "date": "2026-11-30T22:58:16Z",
     "description": "STAT - the Stack Trace Analysis Tool",
     "stars": "74",
     "text": "llnl/STAT",
@@ -776,7 +776,7 @@
    "key": "llnl/Spindle",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-13T19:02:51Z",
+    "date": "2026-12-01T07:31:49Z",
     "description": "Scalable dynamic library and python loading in HPC environments",
     "stars": "111",
     "text": "llnl/Spindle",
@@ -800,7 +800,7 @@
    "key": "llnl/conduit",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-30T18:50:11Z",
+    "date": "2026-12-01T02:03:01Z",
     "description": "Simplified Data Exchange for HPC Simulations",
     "stars": "253",
     "text": "llnl/conduit",
@@ -848,7 +848,7 @@
    "key": "llnl/RAJA",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-11-30T16:22:09Z",
+    "date": "2026-12-01T01:30:49Z",
     "description": "RAJA Performance Portability Layer (C++)",
     "stars": "608",
     "text": "llnl/RAJA",
@@ -931,7 +931,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-11-30T17:03:04Z",
+    "date": "2026-12-01T02:47:08Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "87",
     "text": "mitre/vulcan",
@@ -979,9 +979,9 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-11-30T17:33:21Z",
+    "date": "2026-11-30T21:32:32Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
-    "stars": "186",
+    "stars": "187",
     "text": "nasa/trick",
     "title": "nasa/trick",
     "url": "https://github.com/nasa/trick"
@@ -1003,7 +1003,7 @@
    "key": "nasa/earthdata-search",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-11-30T18:38:21Z",
+    "date": "2026-11-30T21:29:05Z",
     "description": "Earthdata Search is a web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.",
     "stars": "828",
     "text": "nasa/earthdata-search",
@@ -1171,7 +1171,7 @@
    "key": "nsacyber/HIRS",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-11-30T16:39:27Z",
+    "date": "2026-11-30T23:18:06Z",
     "description": "Trusted Computing based services supporting TPM provisioning and supply chain validation concepts. #nsacyber",
     "stars": "220",
     "text": "nsacyber/HIRS",
@@ -1183,7 +1183,7 @@
    "key": "nsacyber/paccor",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-11-12T13:14:10Z",
+    "date": "2026-12-01T00:11:34Z",
     "description": "The Platform Attribute Certificate Creator can gather component details, create, sign, and validate the TCG-defined Platform Certificate. #nsacyber",
     "stars": "81",
     "text": "nsacyber/paccor",
@@ -1195,7 +1195,7 @@
    "key": "nsacyber/RIM-Tool",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-11-24T20:25:38Z",
+    "date": "2026-11-30T20:34:09Z",
     "description": "A tool to create TCG Reference Integrity Manifest (RIM) files for use with attestation verifiers like HIRS.",
     "stars": "11",
     "text": "nsacyber/RIM-Tool",
@@ -1326,7 +1326,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-11-29T16:09:10Z",
+    "date": "2026-12-01T07:13:48Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
