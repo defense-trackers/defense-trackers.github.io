@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-02T02:45:35Z",
+ "fetched_at": "2026-12-02T15:17:51Z",
  "schema_version": 1,
  "records": [
   {
@@ -9,7 +9,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.2049219574e+08",
+    "amount": "1.2101419574e+08",
     "description": "RESEARCH AND DEVELOPMENT EFFORT TO DESIGN AND DEVELOP PROTOTYPES TO ARTIFICIAL INTELLIGENCE/MACHINE LEARNING ALGORITHMS.",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
@@ -21,7 +21,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "8.34986952e+07",
+    "amount": "8.39986952e+07",
     "description": "CONTRACT TO RESEARCH, DEVELOP, MODIFY, DEPLOY, OPERATE, AND MAINTAIN ARTIFICIAL INTELLIGENCE/MACHINE LEARNING (AI/ML) ALGORITHMS AND MODELS.",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
@@ -77,6 +77,18 @@
    }
   },
   {
+   "key": "CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "2.083435964e+07",
+    "description": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING-ENABLING TECHNOLOGIES FOR EXPEDITIONARY MANEUVER AND AIR/GROUND RECONNAISSANCE TITLED SPOONMAN UNDER BAA TOPIC ID: ARL-BAA-0037",
+    "text": "EXPEDITION TECHNOLOGY, LLC",
+    "title": "EXPEDITION TECHNOLOGY, LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_HQ003425CE092_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -86,6 +98,30 @@
     "text": "LEISNOI PROFESSIONAL SERVICES, LLC",
     "title": "LEISNOI PROFESSIONAL SERVICES, LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003425CE092_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.984411223e+07",
+    "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T\u0026E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
+    "text": "MORSECORP, INC",
+    "title": "MORSECORP, INC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700/"
+   }
+  },
+  {
+   "key": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "19572098",
+    "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
+    "text": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -101,23 +137,11 @@
    }
   },
   {
-   "key": "CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.799135964e+07",
-    "description": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING-ENABLING TECHNOLOGIES FOR EXPEDITIONARY MANEUVER AND AIR/GROUND RECONNAISSANCE TITLED SPOONMAN UNDER BAA TOPIC ID: ARL-BAA-0037",
-    "text": "EXPEDITION TECHNOLOGY, LLC",
-    "title": "EXPEDITION TECHNOLOGY, LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_FA239125CB010_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.65356334e+07",
+    "amount": "1.61605734e+07",
     "description": "HYBRID ARTIFICIAL INTELLIGENCE AND AUTONOMY RESEARCH AND DEVELOPMENT CONSIDERED OPERATIONALLY RELEVANT AND EXPLAINABLE (HAARDCORE)",
     "text": "UNIVERSITY OF DAYTON",
     "title": "UNIVERSITY OF DAYTON",
@@ -125,27 +149,27 @@
    }
   },
   {
-   "key": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
+   "key": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "15915495",
-    "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
-    "text": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-    "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-/"
+    "amount": "1.35690528e+07",
+    "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
+    "text": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+    "title": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-/"
    }
   },
   {
-   "key": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
+   "key": "CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.427961407e+07",
-    "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T\u0026E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
-    "text": "MORSECORP, INC",
-    "title": "MORSECORP, INC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700/"
+    "amount": "13555592",
+    "description": "FRAMEWORK FOR ARTIFICIAL INTELLIGENCE TRUSTWORTHINESS IN HUMAN-MACHINE DELEGATION (FAITH-MD)",
+    "text": "CACI, INC. - FEDERAL",
+    "title": "CACI, INC. - FEDERAL",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -161,18 +185,6 @@
    }
   },
   {
-   "key": "CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "12809769",
-    "description": "FRAMEWORK FOR ARTIFICIAL INTELLIGENCE TRUSTWORTHINESS IN HUMAN-MACHINE DELEGATION (FAITH-MD)",
-    "text": "CACI, INC. - FEDERAL",
-    "title": "CACI, INC. - FEDERAL",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_W912HZ26CA026_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -182,18 +194,6 @@
     "text": "HEWLETT PACKARD ENTERPRISE CO",
     "title": "HEWLETT PACKARD ENTERPRISE CO",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W912HZ26CA026_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "11364624",
-    "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
-    "text": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-    "title": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -254,6 +254,18 @@
     "text": "SYSTEMS \u0026 TECHNOLOGY RESEARCH LLC",
     "title": "SYSTEMS \u0026 TECHNOLOGY RESEARCH LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0309_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "9769133",
+    "description": "ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY",
+    "text": "SCALE AI, INC.",
+    "title": "SCALE AI, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700/"
    }
   },
   {
@@ -341,6 +353,18 @@
    }
   },
   {
+   "key": "CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "6.4141584e+06",
+    "description": "ARTIFICIAL INTELLIGENCE (AI) RAPID SUPPORT (AIRS) IN SUPPORT OF DEPUTY TO THE CHIEF DIGITAL ARTIFICIAL INTELLIGENCE OFFICE (CDAO) ENTERPRISE PROGRAMS (FORMERLY AI RAPID CAPABILITIES CELL)",
+    "text": "KONIAG EMERGING TECHNOLOGIES LLC",
+    "title": "KONIAG EMERGING TECHNOLOGIES LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0002420F8032_9700_N0002413D6400_9700",
    "source": "ai-spending-contracts",
    "fields": {
@@ -350,30 +374,6 @@
     "text": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
     "title": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0002420F8032_9700_N0002413D6400_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "5.72130872e+06",
-    "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
-    "text": "KONIAG IT SYSTEMS, LLC",
-    "title": "KONIAG IT SYSTEMS, LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "5.2672448e+06",
-    "description": "ARTIFICIAL INTELLIGENCE (AI) RAPID SUPPORT (AIRS) IN SUPPORT OF DEPUTY TO THE CHIEF DIGITAL ARTIFICIAL INTELLIGENCE OFFICE (CDAO) ENTERPRISE PROGRAMS (FORMERLY AI RAPID CAPABILITIES CELL)",
-    "text": "KONIAG EMERGING TECHNOLOGIES LLC",
-    "title": "KONIAG EMERGING TECHNOLOGIES LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -425,6 +425,42 @@
    }
   },
   {
+   "key": "CONT_AWD_HR001122C0007_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4.72359519e+06",
+    "description": "EO14042  PERCEPTUALLY-ENABLED TASK GUIDANCE (PTG) PROGRAM TECHNICAL AREA 1 FOUNDATIONAL KNOWLEDGE IN ARTIFICIAL INTELLIGENCE ASSISTANTS",
+    "text": "KITWARE INC",
+    "title": "KITWARE INC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001122C0007_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_HR001122C0009_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4.45245606e+06",
+    "description": "EO14042 PERCEPTUALLY-ENABLED TASK GUIDANCE (PTG)- DEVELOP ARTIFICIAL INTELLIGENCE (AI) TECHNOLOGIES TO HELP USERS PERFORM COMPLEX PHYSICAL TASKS",
+    "text": "SRI INTERNATIONAL",
+    "title": "SRI INTERNATIONAL",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001122C0009_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4.42027672e+06",
+    "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
+    "text": "KONIAG IT SYSTEMS, LLC",
+    "title": "KONIAG IT SYSTEMS, LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_FA860924CB002_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -441,7 +477,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "3.81768207e+06",
+    "amount": "3.9978898e+06",
     "description": "ARTIFICIAL INTELLIGENCE FOR MODELING AND SIMULATION",
     "text": "ACCELINT AI, LLC",
     "title": "ACCELINT AI, LLC",
@@ -461,27 +497,27 @@
    }
   },
   {
-   "key": "CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "3165964",
-    "description": "PLANNING AND ARTIFICIAL INTELLIGENCE MODEL SHARING",
-    "text": "CACI, INC. - FEDERAL",
-    "title": "CACI, INC. - FEDERAL",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_W911QX23C0003_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "3.10805756e+06",
+    "amount": "3.25625756e+06",
     "description": "ARTIFICIAL INTELLIGENCE/MACHINE LEARNING - BASE YEAR PLUS THREE (3) OPTION YEARS",
     "text": "CALNET INC",
     "title": "CALNET INC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX23C0003_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "3245964",
+    "description": "PLANNING AND ARTIFICIAL INTELLIGENCE MODEL SHARING",
+    "text": "CACI, INC. - FEDERAL",
+    "title": "CACI, INC. - FEDERAL",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -497,15 +533,27 @@
    }
   },
   {
-   "key": "CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700",
+   "key": "CONT_AWD_FA864923P1095_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "2882872",
-    "description": "ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY",
-    "text": "SCALE AI, INC.",
-    "title": "SCALE AI, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700/"
+    "amount": "2.92304876e+06",
+    "description": "ARTIFICIAL INTELLIGENCE (AI) ASSISTANCE FOR DERIVATIVE CLASSIFICATION AND REDACTION",
+    "text": "CONDUCTORAI CORPORATION",
+    "title": "CONDUCTORAI CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA864923P1095_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "2.80016936e+06",
+    "description": "HUMAN SYSTEMS INTEGRATION CONSIDERATIONS WITH ARTIFICIAL INTELLIGENCE / MACHINE LEARNING TECHNOLOGIES",
+    "text": "STRATEGIC ANALYSIS, INC.",
+    "title": "STRATEGIC ANALYSIS, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -557,58 +605,10 @@
    }
   },
   {
-   "key": "CONT_AWD_FA875025CB072_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2486663",
-    "description": "NEXT GENERATION COMMAND AND CONTROL (NGC2) WILL ADVANCE (DAF) CAPABILITIES IN COMMAND AND CONTROL (C2) BY LEVERAGING ARTIFICIAL INTELLIGENCE (AI) TECHNOLOGIES AND EMBRACING A DISTRIBUTED OPERATIONAL MODEL.",
-    "text": "BLACK RIVER SYSTEMS COMPANY, INC.",
-    "title": "BLACK RIVER SYSTEMS COMPANY, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875025CB072_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W9128Z25C5002_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2410000",
-    "description": "ARTIFICIAL INTELLIGENCE SMART CONTRACTING INITIATIVE PILOT",
-    "text": "TRENCHANT ANALYTICS LLC",
-    "title": "TRENCHANT ANALYTICS LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W9128Z25C5002_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W56KGU24C0023_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2391033",
-    "description": "CPFF BAA AWARD FOR COLLABORATIVE ARTIFICIAL INTELLIGENCE TASK EXECUTION ENGINE FOR DISTRIBUTED ELECTRONIC WARFARE (CAITEE-DEW)",
-    "text": "SYSTEMS \u0026 TECHNOLOGY RESEARCH LLC",
-    "title": "SYSTEMS \u0026 TECHNOLOGY RESEARCH LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU24C0023_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2.35174063e+06",
-    "description": "HUMAN SYSTEMS INTEGRATION CONSIDERATIONS WITH ARTIFICIAL INTELLIGENCE / MACHINE LEARNING TECHNOLOGIES",
-    "text": "STRATEGIC ANALYSIS, INC.",
-    "title": "STRATEGIC ANALYSIS, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "806026852",
    "source": "ai-spending-recipients",
    "fields": {
-    "amount": "9.81010742e+07",
+    "amount": "9.91230742e+07",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
     "url": "https://www.usaspending.gov/search"
