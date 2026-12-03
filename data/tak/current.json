@@ -1,9 +1,21 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-03T07:35:38Z",
+ "fetched_at": "2026-12-03T20:00:23Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "Audrey-cn/universal-agent-embedding-kit",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-03T10:23:57Z",
+    "description": "Model-agnostic, embeddable agent kit — verification, adaptive context, effort routing, cache-aware cost model, cross-platform graded benchmarks. Evidence-first: every metric is red-teamed and tagged on an evidence-strength ladder with honest caveats.",
+    "stars": "0",
+    "text": "Audrey-cn/universal-agent-embedding-kit",
+    "title": "Audrey-cn/universal-agent-embedding-kit",
+    "url": "https://github.com/Audrey-cn/universal-agent-embedding-kit"
+   }
+  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
@@ -20,7 +32,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-03T06:48:45Z",
+    "date": "2026-12-03T16:23:12Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "102",
     "text": "takwerx/infra-TAK",
@@ -32,7 +44,7 @@
    "key": "engindearing-projects/OmniTAK-iOS",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-03T07:10:57Z",
+    "date": "2026-12-03T08:16:01Z",
     "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
     "stars": "11",
     "text": "engindearing-projects/OmniTAK-iOS",
@@ -44,7 +56,7 @@
    "key": "engindearing-projects/OmniTAK-Android",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-01T01:57:41Z",
+    "date": "2026-12-03T08:18:32Z",
     "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
     "stars": "23",
     "text": "engindearing-projects/OmniTAK-Android",
@@ -98,18 +110,6 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "Audrey-cn/universal-agent-embedding-kit",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-27T10:22:48Z",
-    "description": "Model-agnostic, embeddable agent kit — verification, adaptive context, effort routing, cache-aware cost model, cross-platform graded benchmarks. Evidence-first: every metric is red-teamed and tagged on an evidence-strength ladder with honest caveats.",
-    "stars": "0",
-    "text": "Audrey-cn/universal-agent-embedding-kit",
-    "title": "Audrey-cn/universal-agent-embedding-kit",
-    "url": "https://github.com/Audrey-cn/universal-agent-embedding-kit"
    }
   },
   {
@@ -570,7 +570,7 @@
    "key": "FreeTAKTeam/DigitalArchitectureFramework",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-01T17:30:59Z",
+    "date": "2026-12-03T17:36:23Z",
     "description": "The Digital Architecture Framework (DAF),  is a set modeling tools for Digital Engineering. ",
     "stars": "8",
     "text": "FreeTAKTeam/DigitalArchitectureFramework",
@@ -628,7 +628,7 @@
    "key": "FreeTAKTeam/Reticulum-Community-Hub",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-30T18:04:54Z",
+    "date": "2026-12-03T12:32:59Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
     "stars": "114",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
@@ -863,7 +863,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-03T03:34:18Z",
+    "date": "2026-12-03T19:53:49Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
@@ -887,7 +887,7 @@
    "key": "Chicago-Offline/atak-transit",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-03T04:44:18Z",
+    "date": "2026-12-03T19:55:45Z",
     "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
     "stars": "0",
     "text": "Chicago-Offline/atak-transit",
@@ -917,6 +917,18 @@
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "Argus-Defense-Systems-Base/EMCON-Sentinel",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T03:06:31Z",
+    "description": "EMCON Sentinel — ATAK-CIV plugin that warns drone operators when adversary RF direction-finding assets are about to fix their position. Three-tier sensing (phone, MAVLink C2, RTL-SDR) + Friis path-loss + dwell-time composite risk + directional displacement candidates. Army xTech 2026.",
+    "stars": "2",
+    "text": "Argus-Defense-Systems-Base/EMCON-Sentinel",
+    "title": "Argus-Defense-Systems-Base/EMCON-Sentinel",
+    "url": "https://github.com/Argus-Defense-Systems-Base/EMCON-Sentinel"
    }
   },
   {
@@ -1229,18 +1241,6 @@
     "text": "takwerx/mast",
     "title": "takwerx/mast",
     "url": "https://github.com/takwerx/mast"
-   }
-  },
-  {
-   "key": "cmlaird/atak-plugin-cfs-viewer",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-22T21:04:14Z",
-    "description": "ATAK plugin that lists calls for service from CoT markers, with details and Go to.",
-    "stars": "0",
-    "text": "cmlaird/atak-plugin-cfs-viewer",
-    "title": "cmlaird/atak-plugin-cfs-viewer",
-    "url": "https://github.com/cmlaird/atak-plugin-cfs-viewer"
    }
   },
   {
