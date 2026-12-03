@@ -1,14 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-02T15:19:52Z",
+ "fetched_at": "2026-12-03T07:35:38Z",
  "schema_version": 1,
  "records": [
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-02T07:51:49Z",
+    "date": "2026-12-03T03:35:59Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -17,27 +17,27 @@
    }
   },
   {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-03T06:48:45Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "102",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
    "key": "engindearing-projects/OmniTAK-iOS",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-02T06:54:20Z",
+    "date": "2026-12-03T07:10:57Z",
     "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
     "stars": "11",
     "text": "engindearing-projects/OmniTAK-iOS",
     "title": "engindearing-projects/OmniTAK-iOS",
     "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-02T14:38:49Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "101",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -418,7 +418,7 @@
    "fields": {
     "date": "2022-08-06T13:17:21Z",
     "description": "a list of hardware and software to be used in conjunction with ATAK platform",
-    "stars": "306",
+    "stars": "307",
     "text": "FreeTAKTeam/openTAKpickList",
     "title": "FreeTAKTeam/openTAKpickList",
     "url": "https://github.com/FreeTAKTeam/openTAKpickList"
@@ -863,7 +863,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-02T14:36:09Z",
+    "date": "2026-12-03T03:34:18Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
@@ -884,6 +884,54 @@
    }
   },
   {
+   "key": "Chicago-Offline/atak-transit",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T04:44:18Z",
+    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
+    "stars": "0",
+    "text": "Chicago-Offline/atak-transit",
+    "title": "Chicago-Offline/atak-transit",
+    "url": "https://github.com/Chicago-Offline/atak-transit"
+   }
+  },
+  {
+   "key": "BubsGarage/APRS2TAK",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T04:10:08Z",
+    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
+    "stars": "5",
+    "text": "BubsGarage/APRS2TAK",
+    "title": "BubsGarage/APRS2TAK",
+    "url": "https://github.com/BubsGarage/APRS2TAK"
+   }
+  },
+  {
+   "key": "takwerx/takwerx-market",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T04:03:48Z",
+    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
+    "stars": "25",
+    "text": "takwerx/takwerx-market",
+    "title": "takwerx/takwerx-market",
+    "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "carlosgt91/aerozona",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-02T18:22:23Z",
+    "description": "AeroZona: plugin ATAK para pilotos de UAS en España (zonas UAS ENAIRE, NOTAM, espacio aéreo, METAR/TAF, AEMET). Fork de TAKWERX AirAware.",
+    "stars": "0",
+    "text": "carlosgt91/aerozona",
+    "title": "carlosgt91/aerozona",
+    "url": "https://github.com/carlosgt91/aerozona"
+   }
+  },
+  {
    "key": "Chicago-Offline/dmr-cot",
    "source": "tak-github",
    "fields": {
@@ -893,18 +941,6 @@
     "text": "Chicago-Offline/dmr-cot",
     "title": "Chicago-Offline/dmr-cot",
     "url": "https://github.com/Chicago-Offline/dmr-cot"
-   }
-  },
-  {
-   "key": "takwerx/takwerx-market",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-02T00:49:30Z",
-    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "24",
-    "text": "takwerx/takwerx-market",
-    "title": "takwerx/takwerx-market",
-    "url": "https://github.com/takwerx/takwerx-market"
    }
   },
   {
@@ -995,7 +1031,7 @@
    "key": "takwerx/cloudtak-crosstak-plugin",
    "source": "tak-github",
    "fields": {
-    "date": "2026-11-30T14:44:30Z",
+    "date": "2026-12-02T16:08:53Z",
     "description": "CloudTAK plugin: see other agencies' TAK Servers on your CloudTAK map, with your own account on each (send, Data Sync, your position)",
     "stars": "0",
     "text": "takwerx/cloudtak-crosstak-plugin",
@@ -1013,18 +1049,6 @@
     "text": "takwerx/atak-plugins",
     "title": "takwerx/atak-plugins",
     "url": "https://github.com/takwerx/atak-plugins"
-   }
-  },
-  {
-   "key": "BubsGarage/APRS2TAK",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T06:07:30Z",
-    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
-    "stars": "5",
-    "text": "BubsGarage/APRS2TAK",
-    "title": "BubsGarage/APRS2TAK",
-    "url": "https://github.com/BubsGarage/APRS2TAK"
    }
   },
   {
@@ -1217,30 +1241,6 @@
     "text": "cmlaird/atak-plugin-cfs-viewer",
     "title": "cmlaird/atak-plugin-cfs-viewer",
     "url": "https://github.com/cmlaird/atak-plugin-cfs-viewer"
-   }
-  },
-  {
-   "key": "takwerx/atak-plugin-pipeline",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T07:04:10Z",
-    "description": "How takwerx builds ATAK plugins and gets them through TAK's third-party signing pipeline, as a Claude Code skill. No SDK included.",
-    "stars": "10",
-    "text": "takwerx/atak-plugin-pipeline",
-    "title": "takwerx/atak-plugin-pipeline",
-    "url": "https://github.com/takwerx/atak-plugin-pipeline"
-   }
-  },
-  {
-   "key": "takwerx/traffic",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-22T02:17:10Z",
-    "description": "ATAK Plugin: Traffic — live traffic overlay drawn over your own base map, kept refreshing while the map sits still. Downloads, guide and issues here.",
-    "stars": "16",
-    "text": "takwerx/traffic",
-    "title": "takwerx/traffic",
-    "url": "https://github.com/takwerx/traffic"
    }
   },
   {
