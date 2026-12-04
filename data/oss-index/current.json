@@ -1,14 +1,14 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-03T19:59:47Z",
+ "fetched_at": "2026-12-04T14:57:42Z",
  "schema_version": 1,
  "records": [
   {
    "key": "cisagov/pshtt",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-02T18:50:59Z",
+    "date": "2026-12-04T02:06:19Z",
     "description": "Scan domains and return data based on HTTPS best practices",
     "stars": "693",
     "text": "cisagov/pshtt",
@@ -260,9 +260,9 @@
    "key": "cisagov/Malcolm",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-03T17:25:31Z",
+    "date": "2026-12-03T22:31:52Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2625",
+    "stars": "2627",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-03T18:34:16Z",
+    "date": "2026-12-04T10:29:18Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2428",
+    "stars": "2431",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -620,9 +620,9 @@
    "key": "idaholab/Malcolm",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-03T17:24:50Z",
+    "date": "2026-12-03T22:32:44Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "498",
+    "stars": "499",
     "text": "idaholab/Malcolm",
     "title": "idaholab/Malcolm",
     "url": "https://github.com/idaholab/Malcolm"
@@ -668,7 +668,7 @@
    "key": "idaholab/isopod",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-03T02:01:43Z",
+    "date": "2026-12-04T10:13:41Z",
     "description": "isopod, a MOOSE based app for multiphysics PDE constrained optimization",
     "stars": "9",
     "text": "idaholab/isopod",
@@ -680,7 +680,7 @@
    "key": "idaholab/malamute",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-03T02:36:15Z",
+    "date": "2026-12-04T10:58:43Z",
     "description": "Advanced manufacturing modeling and simulation",
     "stars": "23",
     "text": "idaholab/malamute",
@@ -692,7 +692,7 @@
    "key": "idaholab/salamander",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-03T03:13:32Z",
+    "date": "2026-12-04T11:22:41Z",
     "description": "SALAMANDER is an application for performing system-level, engineering scale (i.e., at the scale of centimeters and meters), and microstructure-scale (i.e., at the scale of microns) multiphysics calculations related to magnetic confinement fusion energy systems.",
     "stars": "31",
     "text": "idaholab/salamander",
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-12-03T12:33:24Z",
+    "date": "2026-12-04T07:30:02Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -764,7 +764,7 @@
    "key": "llnl/STAT",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-03T13:08:50Z",
+    "date": "2026-12-04T14:06:47Z",
     "description": "STAT - the Stack Trace Analysis Tool",
     "stars": "74",
     "text": "llnl/STAT",
@@ -800,7 +800,7 @@
    "key": "llnl/conduit",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-03T16:43:14Z",
+    "date": "2026-12-03T22:45:04Z",
     "description": "Simplified Data Exchange for HPC Simulations",
     "stars": "253",
     "text": "llnl/conduit",
@@ -814,7 +814,7 @@
    "fields": {
     "date": "2026-12-03T01:03:59Z",
     "description": "Caliper is an instrumentation and performance profiling library",
-    "stars": "425",
+    "stars": "426",
     "text": "llnl/Caliper",
     "title": "llnl/Caliper",
     "url": "https://github.com/llnl/Caliper"
@@ -850,7 +850,7 @@
    "fields": {
     "date": "2026-12-03T17:32:40Z",
     "description": "RAJA Performance Portability Layer (C++)",
-    "stars": "608",
+    "stars": "609",
     "text": "llnl/RAJA",
     "title": "llnl/RAJA",
     "url": "https://github.com/llnl/RAJA"
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-03T15:40:35Z",
+    "date": "2026-12-04T05:05:16Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -943,7 +943,7 @@
    "key": "mitre/apache-tomcat-7-cis-baseline",
    "source": "oss-mitre",
    "fields": {
-    "date": "2025-12-14T21:09:29Z",
+    "date": "2026-12-04T02:03:46Z",
     "description": "(WIP) (ALPHA) InSpec Profile for the CIS Apache Tomcat v7 Benchmark",
     "stars": "3",
     "text": "mitre/apache-tomcat-7-cis-baseline",
@@ -955,7 +955,7 @@
    "key": "mitre/apache-tomcat-8-cis-baseline",
    "source": "oss-mitre",
    "fields": {
-    "date": "2025-12-15T02:53:28Z",
+    "date": "2026-12-04T02:04:04Z",
     "description": "(WIP) (Alpha) InSpec profile for CIS Apache Tomcat v8 Benchmark",
     "stars": "6",
     "text": "mitre/apache-tomcat-8-cis-baseline",
@@ -979,9 +979,9 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-02T23:20:39Z",
+    "date": "2026-12-03T23:14:28Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
-    "stars": "188",
+    "stars": "189",
     "text": "nasa/trick",
     "title": "nasa/trick",
     "url": "https://github.com/nasa/trick"
@@ -991,9 +991,9 @@
    "key": "nasa/openmct",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-02T21:26:34Z",
+    "date": "2026-12-04T14:36:06Z",
     "description": "A web based mission control framework. ",
-    "stars": "13238",
+    "stars": "13240",
     "text": "nasa/openmct",
     "title": "nasa/openmct",
     "url": "https://github.com/nasa/openmct"
@@ -1003,7 +1003,7 @@
    "key": "nasa/earthdata-search",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-03T18:54:44Z",
+    "date": "2026-12-04T01:55:24Z",
     "description": "Earthdata Search is a web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.",
     "stars": "829",
     "text": "nasa/earthdata-search",
@@ -1051,7 +1051,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-03T18:55:42Z",
+    "date": "2026-12-03T22:06:31Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1171,9 +1171,9 @@
    "key": "nsacyber/HIRS",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-12-03T18:57:15Z",
+    "date": "2026-12-03T23:01:49Z",
     "description": "Trusted Computing based services supporting TPM provisioning and supply chain validation concepts. #nsacyber",
-    "stars": "220",
+    "stars": "221",
     "text": "nsacyber/HIRS",
     "title": "nsacyber/HIRS",
     "url": "https://github.com/nsacyber/HIRS"
@@ -1185,7 +1185,7 @@
    "fields": {
     "date": "2026-12-01T00:11:34Z",
     "description": "The Platform Attribute Certificate Creator can gather component details, create, sign, and validate the TCG-defined Platform Certificate. #nsacyber",
-    "stars": "81",
+    "stars": "82",
     "text": "nsacyber/paccor",
     "title": "nsacyber/paccor",
     "url": "https://github.com/nsacyber/paccor"
@@ -1195,7 +1195,7 @@
    "key": "nsacyber/RIM-Tool",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-12-02T20:01:44Z",
+    "date": "2026-12-03T21:41:45Z",
     "description": "A tool to create TCG Reference Integrity Manifest (RIM) files for use with attestation verifiers like HIRS.",
     "stars": "11",
     "text": "nsacyber/RIM-Tool",
@@ -1316,7 +1316,7 @@
    "fields": {
     "date": "2026-11-23T13:43:17Z",
     "description": "A continuum physics code for additive manufacturing built on OpenFOAM",
-    "stars": "83",
+    "stars": "84",
     "text": "ORNL/AdditiveFOAM",
     "title": "ORNL/AdditiveFOAM",
     "url": "https://github.com/ORNL/AdditiveFOAM"
@@ -1326,7 +1326,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-03T19:01:44Z",
+    "date": "2026-12-04T10:09:02Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
