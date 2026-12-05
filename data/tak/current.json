@@ -1,14 +1,26 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-05T01:23:22Z",
+ "fetched_at": "2026-12-05T15:43:55Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T04:04:03Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "102",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-04T05:46:06Z",
+    "date": "2026-12-05T02:08:19Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -26,18 +38,6 @@
     "text": "trakbridge/trakbridge",
     "title": "trakbridge/trakbridge",
     "url": "https://github.com/trakbridge/trakbridge"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T00:01:54Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "102",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -896,22 +896,10 @@
    }
   },
   {
-   "key": "Chicago-Offline/atak-transit",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-04T23:59:18Z",
-    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
-    "stars": "0",
-    "text": "Chicago-Offline/atak-transit",
-    "title": "Chicago-Offline/atak-transit",
-    "url": "https://github.com/Chicago-Offline/atak-transit"
-   }
-  },
-  {
    "key": "takwerx/atak-plugins",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-05T00:49:08Z",
+    "date": "2026-12-05T14:44:09Z",
     "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
     "stars": "8",
     "text": "takwerx/atak-plugins",
@@ -923,12 +911,24 @@
    "key": "takwerx/takwerx-market",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-04T23:49:25Z",
+    "date": "2026-12-05T14:39:10Z",
     "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
     "stars": "25",
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "Chicago-Offline/atak-transit",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-05T01:38:35Z",
+    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
+    "stars": "0",
+    "text": "Chicago-Offline/atak-transit",
+    "title": "Chicago-Offline/atak-transit",
+    "url": "https://github.com/Chicago-Offline/atak-transit"
    }
   },
   {
