@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-04T14:58:11Z",
+ "fetched_at": "2026-12-05T01:23:22Z",
  "schema_version": 1,
  "records": [
   {
@@ -32,7 +32,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-04T14:57:00Z",
+    "date": "2026-12-05T00:01:54Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "102",
     "text": "takwerx/infra-TAK",
@@ -350,6 +350,18 @@
     "text": "coreywagehoft/go-tak",
     "title": "coreywagehoft/go-tak",
     "url": "https://github.com/coreywagehoft/go-tak"
+   }
+  },
+  {
+   "key": "veil-protocol/BTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-03-27T20:59:20Z",
+    "description": "BTAK or Blue Team Awareness Kit is a mapping product aimed to provide realtime insight similar to global attack maps but at the network level",
+    "stars": "1",
+    "text": "veil-protocol/BTAK",
+    "title": "veil-protocol/BTAK",
+    "url": "https://github.com/veil-protocol/BTAK"
    }
   },
   {
@@ -724,7 +736,7 @@
    "fields": {
     "date": "2026-12-01T15:09:03Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
-    "stars": "44",
+    "stars": "45",
     "text": "FreeTAKTeam/LXMF-rs",
     "title": "FreeTAKTeam/LXMF-rs",
     "url": "https://github.com/FreeTAKTeam/LXMF-rs"
@@ -887,12 +899,48 @@
    "key": "Chicago-Offline/atak-transit",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-04T00:25:39Z",
+    "date": "2026-12-04T23:59:18Z",
     "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
     "stars": "0",
     "text": "Chicago-Offline/atak-transit",
     "title": "Chicago-Offline/atak-transit",
     "url": "https://github.com/Chicago-Offline/atak-transit"
+   }
+  },
+  {
+   "key": "takwerx/atak-plugins",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-05T00:49:08Z",
+    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
+    "stars": "8",
+    "text": "takwerx/atak-plugins",
+    "title": "takwerx/atak-plugins",
+    "url": "https://github.com/takwerx/atak-plugins"
+   }
+  },
+  {
+   "key": "takwerx/takwerx-market",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-04T23:49:25Z",
+    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
+    "stars": "25",
+    "text": "takwerx/takwerx-market",
+    "title": "takwerx/takwerx-market",
+    "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "BubsGarage/APRS2TAK",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-04T23:02:38Z",
+    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
+    "stars": "6",
+    "text": "BubsGarage/APRS2TAK",
+    "title": "BubsGarage/APRS2TAK",
+    "url": "https://github.com/BubsGarage/APRS2TAK"
    }
   },
   {
@@ -905,30 +953,6 @@
     "text": "RyanR3/MeshRelayTAK",
     "title": "RyanR3/MeshRelayTAK",
     "url": "https://github.com/RyanR3/MeshRelayTAK"
-   }
-  },
-  {
-   "key": "BubsGarage/APRS2TAK",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-03T04:10:08Z",
-    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
-    "stars": "6",
-    "text": "BubsGarage/APRS2TAK",
-    "title": "BubsGarage/APRS2TAK",
-    "url": "https://github.com/BubsGarage/APRS2TAK"
-   }
-  },
-  {
-   "key": "takwerx/takwerx-market",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-03T04:03:48Z",
-    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "25",
-    "text": "takwerx/takwerx-market",
-    "title": "takwerx/takwerx-market",
-    "url": "https://github.com/takwerx/takwerx-market"
    }
   },
   {
@@ -1049,18 +1073,6 @@
     "text": "takwerx/cloudtak-crosstak-plugin",
     "title": "takwerx/cloudtak-crosstak-plugin",
     "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
-   }
-  },
-  {
-   "key": "takwerx/atak-plugins",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-03T21:43:21Z",
-    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
-    "stars": "8",
-    "text": "takwerx/atak-plugins",
-    "title": "takwerx/atak-plugins",
-    "url": "https://github.com/takwerx/atak-plugins"
    }
   },
   {
