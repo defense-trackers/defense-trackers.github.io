@@ -1,31 +1,67 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-05T15:43:55Z",
+ "fetched_at": "2026-12-06T00:35:16Z",
  "schema_version": 1,
  "records": [
   {
-   "key": "takwerx/infra-TAK",
+   "key": "NorthXLabs/tak-stack",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-05T04:04:03Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "102",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
+    "date": "2026-12-05T23:52:21Z",
+    "description": "Open source tooling and examples for the TAK (Team Awareness Kit) ecosystem, from Cursor on Target basics to a working TAK Server. Companion code for the NorthX Labs TAK article series: https://northxlabs.com/articles/tak/",
+    "stars": "1",
+    "text": "NorthXLabs/tak-stack",
+    "title": "NorthXLabs/tak-stack",
+    "url": "https://github.com/NorthXLabs/tak-stack"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-iOS",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:44:06Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
+    "stars": "11",
+    "text": "engindearing-projects/OmniTAK-iOS",
+    "title": "engindearing-projects/OmniTAK-iOS",
+    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:25:23Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "23",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
    }
   },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-05T02:08:19Z",
+    "date": "2026-12-06T00:28:48Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
     "title": "matteskes/macTAK",
     "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:50:24Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "102",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -53,30 +89,6 @@
    }
   },
   {
-   "key": "engindearing-projects/OmniTAK-iOS",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-03T08:16:01Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
-    "stars": "11",
-    "text": "engindearing-projects/OmniTAK-iOS",
-    "title": "engindearing-projects/OmniTAK-iOS",
-    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-03T08:18:32Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "23",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
    "key": "ruishinor/CoRe-Awareness",
    "source": "tak-cot",
    "fields": {
@@ -92,7 +104,7 @@
    "key": "mattronix/FT-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-30T18:47:11Z",
+    "date": "2026-12-05T23:44:50Z",
     "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
     "stars": "0",
     "text": "mattronix/FT-TAK",
@@ -110,18 +122,6 @@
     "text": "nathano123/classifieropen",
     "title": "nathano123/classifieropen",
     "url": "https://github.com/nathano123/classifieropen"
-   }
-  },
-  {
-   "key": "NorthXLabs/tak-stack",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-28T22:26:09Z",
-    "description": "Open source tooling and examples for the TAK (Team Awareness Kit) ecosystem, from Cursor on Target basics to a working TAK Server. Companion code for the NorthX Labs TAK article series: https://northxlabs.com/articles/tak/",
-    "stars": "1",
-    "text": "NorthXLabs/tak-stack",
-    "title": "NorthXLabs/tak-stack",
-    "url": "https://github.com/NorthXLabs/tak-stack"
    }
   },
   {
@@ -875,7 +875,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-03T22:28:37Z",
+    "date": "2026-12-05T23:43:09Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
