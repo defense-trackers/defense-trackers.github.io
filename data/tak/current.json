@@ -1,9 +1,21 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-06T00:35:16Z",
+ "fetched_at": "2026-12-06T15:45:52Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-06T01:40:51Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
   {
    "key": "NorthXLabs/tak-stack",
    "source": "tak-cot",
@@ -14,6 +26,30 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:50:24Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "103",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "mattronix/FT-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:44:50Z",
+    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
+    "stars": "0",
+    "text": "mattronix/FT-TAK",
+    "title": "mattronix/FT-TAK",
+    "url": "https://github.com/mattronix/FT-TAK"
    }
   },
   {
@@ -38,30 +74,6 @@
     "text": "engindearing-projects/OmniTAK-Android",
     "title": "engindearing-projects/OmniTAK-Android",
     "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-06T00:28:48Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:50:24Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "102",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -98,18 +110,6 @@
     "text": "ruishinor/CoRe-Awareness",
     "title": "ruishinor/CoRe-Awareness",
     "url": "https://github.com/ruishinor/CoRe-Awareness"
-   }
-  },
-  {
-   "key": "mattronix/FT-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:44:50Z",
-    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
-    "stars": "0",
-    "text": "mattronix/FT-TAK",
-    "title": "mattronix/FT-TAK",
-    "url": "https://github.com/mattronix/FT-TAK"
    }
   },
   {
@@ -310,7 +310,7 @@
    "fields": {
     "date": "2026-07-19T19:11:47Z",
     "description": "High-performance Rust kernel for the TAK (Team Awareness Kit) ecosystem — drop-in replacement for the messaging core of the Java TAK Server. Cursor-on-Target (CoT) over mTLS, single-node firehose at 10k+ concurrent clients. Compatible with ATAK, iTAK, WinTAK.",
-    "stars": "5",
+    "stars": "6",
     "text": "copyleftdev/tak-rs",
     "title": "copyleftdev/tak-rs",
     "url": "https://github.com/copyleftdev/tak-rs"
@@ -769,7 +769,7 @@
    "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-28T19:33:36Z",
+    "date": "2026-12-06T12:32:09Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
     "stars": "37",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
@@ -896,12 +896,60 @@
    }
   },
   {
+   "key": "fearmikey/TAKwave",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-06T14:29:12Z",
+    "description": "Companion app that carries ATAK positions, GeoChat, markers and emergency alerts over ordinary VHF/UHF radios. It acts as a local TAK server and sends compact CoT packets as 1200-baud AFSK/AX.25 (with FX.25), or over KISS TNCs, P25, DMR, D-STAR and NXDN data. No cell service, no plugin. 100% FOSS, offline, GPL-3.0.",
+    "stars": "8",
+    "text": "fearmikey/TAKwave",
+    "title": "fearmikey/TAKwave",
+    "url": "https://github.com/fearmikey/TAKwave"
+   }
+  },
+  {
+   "key": "cfd2474/DriveTAK-issues",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-06T08:21:42Z",
+    "description": "DriveTAK issues: bug reports and feedback for DriveTAK and the ATAK Plugin Edition",
+    "stars": "0",
+    "text": "cfd2474/DriveTAK-issues",
+    "title": "cfd2474/DriveTAK-issues",
+    "url": "https://github.com/cfd2474/DriveTAK-issues"
+   }
+  },
+  {
+   "key": "BubsGarage/APRS2TAK",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-06T06:51:46Z",
+    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
+    "stars": "6",
+    "text": "BubsGarage/APRS2TAK",
+    "title": "BubsGarage/APRS2TAK",
+    "url": "https://github.com/BubsGarage/APRS2TAK"
+   }
+  },
+  {
+   "key": "TX-TAK/TAK-XVoice",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-06T02:45:24Z",
+    "description": "ATAK voice plugin — Mumble + multicast bridge with hardware PTT integration, Bluetooth audio routing, and emergency UX",
+    "stars": "19",
+    "text": "TX-TAK/TAK-XVoice",
+    "title": "TX-TAK/TAK-XVoice",
+    "url": "https://github.com/TX-TAK/TAK-XVoice"
+   }
+  },
+  {
    "key": "takwerx/atak-plugins",
    "source": "tak-github",
    "fields": {
     "date": "2026-12-05T14:44:09Z",
     "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
-    "stars": "8",
+    "stars": "9",
     "text": "takwerx/atak-plugins",
     "title": "takwerx/atak-plugins",
     "url": "https://github.com/takwerx/atak-plugins"
@@ -913,7 +961,7 @@
    "fields": {
     "date": "2026-12-05T14:39:10Z",
     "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "25",
+    "stars": "26",
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
@@ -929,18 +977,6 @@
     "text": "Chicago-Offline/atak-transit",
     "title": "Chicago-Offline/atak-transit",
     "url": "https://github.com/Chicago-Offline/atak-transit"
-   }
-  },
-  {
-   "key": "BubsGarage/APRS2TAK",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-04T23:02:38Z",
-    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
-    "stars": "6",
-    "text": "BubsGarage/APRS2TAK",
-    "title": "BubsGarage/APRS2TAK",
-    "url": "https://github.com/BubsGarage/APRS2TAK"
    }
   },
   {
@@ -1004,18 +1040,6 @@
    }
   },
   {
-   "key": "TX-TAK/TAK-XVoice",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-02T05:15:15Z",
-    "description": "ATAK voice plugin — Mumble + multicast bridge with hardware PTT integration, Bluetooth audio routing, and emergency UX",
-    "stars": "19",
-    "text": "TX-TAK/TAK-XVoice",
-    "title": "TX-TAK/TAK-XVoice",
-    "url": "https://github.com/TX-TAK/TAK-XVoice"
-   }
-  },
-  {
    "key": "clptak/cloudtak-plugin-search-containment",
    "source": "tak-github",
    "fields": {
@@ -1073,6 +1097,18 @@
     "text": "takwerx/cloudtak-crosstak-plugin",
     "title": "takwerx/cloudtak-crosstak-plugin",
     "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
+   }
+  },
+  {
+   "key": "takwerx/atak-plugin-pipeline",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-11-30T07:04:10Z",
+    "description": "How takwerx builds ATAK plugins and gets them through TAK's third-party signing pipeline, as a Claude Code skill. No SDK included.",
+    "stars": "11",
+    "text": "takwerx/atak-plugin-pipeline",
+    "title": "takwerx/atak-plugin-pipeline",
+    "url": "https://github.com/takwerx/atak-plugin-pipeline"
    }
   },
   {
@@ -1160,18 +1196,6 @@
    }
   },
   {
-   "key": "fearmikey/TAKwave",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-27T03:49:55Z",
-    "description": "Companion app that carries ATAK positions, GeoChat, markers and emergency alerts over ordinary VHF/UHF radios. It acts as a local TAK server and sends compact CoT packets as 1200-baud AFSK/AX.25 (with FX.25), or over KISS TNCs, P25, DMR, D-STAR and NXDN data. No cell service, no plugin. 100% FOSS, offline, GPL-3.0.",
-    "stars": "7",
-    "text": "fearmikey/TAKwave",
-    "title": "fearmikey/TAKwave",
-    "url": "https://github.com/fearmikey/TAKwave"
-   }
-  },
-  {
    "key": "stpleb/openmanet-field-extension",
    "source": "tak-github",
    "fields": {
@@ -1229,30 +1253,6 @@
     "text": "pnazarewski-gmail/AutoTAK-plugin",
     "title": "pnazarewski-gmail/AutoTAK-plugin",
     "url": "https://github.com/pnazarewski-gmail/AutoTAK-plugin"
-   }
-  },
-  {
-   "key": "sheldon-st/takdata",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-23T12:17:32Z",
-    "description": "TAK Manager API — streams live ADS-B, AIS and synthetic tracks into a TAK Server as Cursor-on-Target. FastAPI + pytak, plugin-based.",
-    "stars": "0",
-    "text": "sheldon-st/takdata",
-    "title": "sheldon-st/takdata",
-    "url": "https://github.com/sheldon-st/takdata"
-   }
-  },
-  {
-   "key": "takwerx/mast",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-23T05:25:31Z",
-    "description": "ATAK Plugin: MAST — pick the mission, get its ATAK tools and plugins one tap away; pages an MDM can set and lock. Downloads, guide and issues here.",
-    "stars": "2",
-    "text": "takwerx/mast",
-    "title": "takwerx/mast",
-    "url": "https://github.com/takwerx/mast"
    }
   },
   {
