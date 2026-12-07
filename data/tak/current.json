@@ -1,9 +1,45 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-07T00:40:24Z",
+ "fetched_at": "2026-12-07T19:46:26Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "engindearing-projects/OmniTAK-iOS",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-07T19:38:31Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
+    "stars": "12",
+    "text": "engindearing-projects/OmniTAK-iOS",
+    "title": "engindearing-projects/OmniTAK-iOS",
+    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-07T19:13:28Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
+   }
+  },
+  {
+   "key": "trakbridge/trakbridge",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-07T04:57:07Z",
+    "description": "A comprehensive web application for bridging tracking devices and services to TAK (Team Awareness Kit) servers.",
+    "stars": "42",
+    "text": "trakbridge/trakbridge",
+    "title": "trakbridge/trakbridge",
+    "url": "https://github.com/trakbridge/trakbridge"
+   }
+  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
@@ -22,7 +58,7 @@
    "fields": {
     "date": "2026-12-05T23:52:21Z",
     "description": "Open source tooling and examples for the TAK (Team Awareness Kit) ecosystem, from Cursor on Target basics to a working TAK Server. Companion code for the NorthX Labs TAK article series: https://northxlabs.com/articles/tak/",
-    "stars": "1",
+    "stars": "2",
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
@@ -32,7 +68,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-05T23:50:24Z",
+    "date": "2026-12-07T19:45:16Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "103",
     "text": "takwerx/infra-TAK",
@@ -50,42 +86,6 @@
     "text": "mattronix/FT-TAK",
     "title": "mattronix/FT-TAK",
     "url": "https://github.com/mattronix/FT-TAK"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-iOS",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:44:06Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
-    "stars": "11",
-    "text": "engindearing-projects/OmniTAK-iOS",
-    "title": "engindearing-projects/OmniTAK-iOS",
-    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:25:23Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "23",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
-   "key": "trakbridge/trakbridge",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-04T07:01:28Z",
-    "description": "A comprehensive web application for bridging tracking devices and services to TAK (Team Awareness Kit) servers.",
-    "stars": "42",
-    "text": "trakbridge/trakbridge",
-    "title": "trakbridge/trakbridge",
-    "url": "https://github.com/trakbridge/trakbridge"
    }
   },
   {
@@ -122,6 +122,18 @@
     "text": "nathano123/classifieropen",
     "title": "nathano123/classifieropen",
     "url": "https://github.com/nathano123/classifieropen"
+   }
+  },
+  {
+   "key": "rixau/atak-reactive",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-20T23:14:38Z",
+    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
+    "stars": "3",
+    "text": "rixau/atak-reactive",
+    "title": "rixau/atak-reactive",
+    "url": "https://github.com/rixau/atak-reactive"
    }
   },
   {
@@ -173,24 +185,12 @@
    }
   },
   {
-   "key": "rixau/atak-reactive",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-20T23:14:38Z",
-    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
-    "stars": "2",
-    "text": "rixau/atak-reactive",
-    "title": "rixau/atak-reactive",
-    "url": "https://github.com/rixau/atak-reactive"
-   }
-  },
-  {
    "key": "snstac/pytak",
    "source": "tak-cot",
    "fields": {
     "date": "2026-11-02T04:38:31Z",
     "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
-    "stars": "260",
+    "stars": "261",
     "text": "snstac/pytak",
     "title": "snstac/pytak",
     "url": "https://github.com/snstac/pytak"
@@ -202,7 +202,7 @@
    "fields": {
     "date": "2026-10-28T02:19:46Z",
     "description": "Progressive Web App to download and package SRTM elevation data for ATAK (Android Team Awareness Kit). Features offline caching, concurrent downloads, and automatic ZIP packaging for direct import into ATAK.",
-    "stars": "14",
+    "stars": "15",
     "text": "joshuafuller/SRTM2TAK",
     "title": "joshuafuller/SRTM2TAK",
     "url": "https://github.com/joshuafuller/SRTM2TAK"
@@ -370,7 +370,7 @@
    "fields": {
     "date": "2024-10-29T11:52:00Z",
     "description": "Situational Awareness Server compatible with TAK clients",
-    "stars": "968",
+    "stars": "969",
     "text": "FreeTAKTeam/FreeTakServer",
     "title": "FreeTAKTeam/FreeTakServer",
     "url": "https://github.com/FreeTAKTeam/FreeTakServer"
@@ -382,7 +382,7 @@
    "fields": {
     "date": "2025-05-30T12:09:19Z",
     "description": "FreeTAKServer Web User Interface project",
-    "stars": "40",
+    "stars": "41",
     "text": "FreeTAKTeam/UI",
     "title": "FreeTAKTeam/UI",
     "url": "https://github.com/FreeTAKTeam/UI"
@@ -454,7 +454,7 @@
    "fields": {
     "date": "2022-11-06T13:11:28Z",
     "description": "DJI drone flying app with integrations for FreeTAKServer. Looking for a maitainer!",
-    "stars": "130",
+    "stars": "131",
     "text": "FreeTAKTeam/FreeTAKUAS",
     "title": "FreeTAKTeam/FreeTAKUAS",
     "url": "https://github.com/FreeTAKTeam/FreeTAKUAS"
@@ -526,7 +526,7 @@
    "fields": {
     "date": "2022-06-21T14:36:33Z",
     "description": "TelegramTAK: Connects telegram to FTS ",
-    "stars": "6",
+    "stars": "7",
     "text": "FreeTAKTeam/FreeTAK_Hub_Telegram",
     "title": "FreeTAKTeam/FreeTAK_Hub_Telegram",
     "url": "https://github.com/FreeTAKTeam/FreeTAK_Hub_Telegram"
@@ -549,7 +549,7 @@
    "fields": {
     "date": "2026-05-21T19:32:24Z",
     "description": "A project that host a ATAK plugin that display a PPT button for Mumla Android ",
-    "stars": "31",
+    "stars": "32",
     "text": "FreeTAKTeam/FreeTAKMumla_Plugin",
     "title": "FreeTAKTeam/FreeTAKMumla_Plugin",
     "url": "https://github.com/FreeTAKTeam/FreeTAKMumla_Plugin"
@@ -642,7 +642,7 @@
    "fields": {
     "date": "2026-12-03T12:32:59Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
-    "stars": "114",
+    "stars": "115",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
     "title": "FreeTAKTeam/Reticulum-Community-Hub",
     "url": "https://github.com/FreeTAKTeam/Reticulum-Community-Hub"
@@ -699,7 +699,7 @@
    "key": "FreeTAKTeam/staged-recipes",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-23T21:53:09Z",
+    "date": "2026-12-07T14:55:28Z",
     "description": "A place to submit conda recipes before they become fully fledged conda-forge feedstocks",
     "stars": "0",
     "text": "FreeTAKTeam/staged-recipes",
@@ -875,7 +875,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-05T23:43:09Z",
+    "date": "2026-12-07T18:42:33Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
@@ -893,6 +893,30 @@
     "text": "FreeTAKTeam/archgraph",
     "title": "FreeTAKTeam/archgraph",
     "url": "https://github.com/FreeTAKTeam/archgraph"
+   }
+  },
+  {
+   "key": "Chicago-Offline/atak-transit",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-07T19:05:43Z",
+    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
+    "stars": "0",
+    "text": "Chicago-Offline/atak-transit",
+    "title": "Chicago-Offline/atak-transit",
+    "url": "https://github.com/Chicago-Offline/atak-transit"
+   }
+  },
+  {
+   "key": "sheldon-st/takdata",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-07T11:20:15Z",
+    "description": "TAK Manager API — streams live ADS-B, AIS and synthetic tracks into a TAK Server as Cursor-on-Target. FastAPI + pytak, plugin-based.",
+    "stars": "1",
+    "text": "sheldon-st/takdata",
+    "title": "sheldon-st/takdata",
+    "url": "https://github.com/sheldon-st/takdata"
    }
   },
   {
@@ -935,7 +959,7 @@
    "key": "TX-TAK/TAK-XVoice",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-06T02:45:24Z",
+    "date": "2026-12-07T06:34:33Z",
     "description": "ATAK voice plugin — Mumble + multicast bridge with hardware PTT integration, Bluetooth audio routing, and emergency UX",
     "stars": "19",
     "text": "TX-TAK/TAK-XVoice",
@@ -961,22 +985,10 @@
    "fields": {
     "date": "2026-12-05T14:39:10Z",
     "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "26",
+    "stars": "27",
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
-   }
-  },
-  {
-   "key": "Chicago-Offline/atak-transit",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-05T01:38:35Z",
-    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
-    "stars": "0",
-    "text": "Chicago-Offline/atak-transit",
-    "title": "Chicago-Offline/atak-transit",
-    "url": "https://github.com/Chicago-Offline/atak-transit"
    }
   },
   {
@@ -985,10 +997,34 @@
    "fields": {
     "date": "2026-12-03T20:42:27Z",
     "description": "MeshRelay ATAK Plugin: push-to-talk voice, channels, shared channels and map-marker controls inside ATAK, for MeshRelay servers",
-    "stars": "4",
+    "stars": "5",
     "text": "RyanR3/MeshRelayTAK",
     "title": "RyanR3/MeshRelayTAK",
     "url": "https://github.com/RyanR3/MeshRelayTAK"
+   }
+  },
+  {
+   "key": "takwerx/evac-zone",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T05:39:35Z",
+    "description": "ATAK Plugin: Evac Zone — evacuation zones from the agencies that publish them, drawn in one status color language. Downloads, guide and issues here.",
+    "stars": "4",
+    "text": "takwerx/evac-zone",
+    "title": "takwerx/evac-zone",
+    "url": "https://github.com/takwerx/evac-zone"
+   }
+  },
+  {
+   "key": "takwerx/comms",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-03T05:24:41Z",
+    "description": "ATAK Plugin: Comms — mountaintop radio sites, the nets on each and the tone that opens them. Downloads, guide and issues here.",
+    "stars": "7",
+    "text": "takwerx/comms",
+    "title": "takwerx/comms",
+    "url": "https://github.com/takwerx/comms"
    }
   },
   {
@@ -1009,10 +1045,22 @@
    "fields": {
     "date": "2026-12-02T18:22:23Z",
     "description": "AeroZona: plugin ATAK para pilotos de UAS en España (zonas UAS ENAIRE, NOTAM, espacio aéreo, METAR/TAF, AEMET). Fork de TAKWERX AirAware.",
-    "stars": "0",
+    "stars": "1",
     "text": "carlosgt91/aerozona",
     "title": "carlosgt91/aerozona",
     "url": "https://github.com/carlosgt91/aerozona"
+   }
+  },
+  {
+   "key": "takwerx/cloudtak-crosstak-plugin",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-02T16:08:53Z",
+    "description": "CloudTAK plugin: see other agencies' TAK Servers on your CloudTAK map, with your own account on each (send, Data Sync, your position)",
+    "stars": "1",
+    "text": "takwerx/cloudtak-crosstak-plugin",
+    "title": "takwerx/cloudtak-crosstak-plugin",
+    "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
    }
   },
   {
@@ -1033,7 +1081,7 @@
    "fields": {
     "date": "2026-12-01T20:36:05Z",
     "description": "ICU NG: camera streaming plugin for ATAK (RTSP/RTSPS/SRT + MISB 0601 KLV) and its companion app ICU NG Capture",
-    "stars": "1",
+    "stars": "2",
     "text": "carlosgt91/icu-ng",
     "title": "carlosgt91/icu-ng",
     "url": "https://github.com/carlosgt91/icu-ng"
@@ -1057,7 +1105,7 @@
    "fields": {
     "date": "2026-11-30T20:04:29Z",
     "description": "MarshalWatch: Glove-friendly tactical quick-action Wear OS app, WearTAK plugin, and Watch Face Format face for Samsung Galaxy Watch 4 + ATAK-CIV",
-    "stars": "0",
+    "stars": "1",
     "text": "joshjamesff-lab/aug-watch",
     "title": "joshjamesff-lab/aug-watch",
     "url": "https://github.com/joshjamesff-lab/aug-watch"
@@ -1069,7 +1117,7 @@
    "fields": {
     "date": "2026-11-30T19:11:12Z",
     "description": "MeshRelay Lite: ATAK plugin that controls the MeshRelay push-to-talk app from inside ATAK (APK releases)",
-    "stars": "2",
+    "stars": "3",
     "text": "RyanR3/MeshRelayLite",
     "title": "RyanR3/MeshRelayLite",
     "url": "https://github.com/RyanR3/MeshRelayLite"
@@ -1081,22 +1129,10 @@
    "fields": {
     "date": "2026-11-30T16:05:28Z",
     "description": "ATAK Plugin: Map Depot — download elevation, base maps and offline public-lands maps from inside ATAK. Downloads, guide and issues here.",
-    "stars": "16",
+    "stars": "17",
     "text": "takwerx/map-depot",
     "title": "takwerx/map-depot",
     "url": "https://github.com/takwerx/map-depot"
-   }
-  },
-  {
-   "key": "takwerx/cloudtak-crosstak-plugin",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-02T16:08:53Z",
-    "description": "CloudTAK plugin: see other agencies' TAK Servers on your CloudTAK map, with your own account on each (send, Data Sync, your position)",
-    "stars": "0",
-    "text": "takwerx/cloudtak-crosstak-plugin",
-    "title": "takwerx/cloudtak-crosstak-plugin",
-    "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
    }
   },
   {
@@ -1105,7 +1141,7 @@
    "fields": {
     "date": "2026-11-30T07:04:10Z",
     "description": "How takwerx builds ATAK plugins and gets them through TAK's third-party signing pipeline, as a Claude Code skill. No SDK included.",
-    "stars": "11",
+    "stars": "12",
     "text": "takwerx/atak-plugin-pipeline",
     "title": "takwerx/atak-plugin-pipeline",
     "url": "https://github.com/takwerx/atak-plugin-pipeline"
@@ -1117,7 +1153,7 @@
    "fields": {
     "date": "2026-11-29T07:53:45Z",
     "description": "ATAK Plugin: Atmosphere — fire and hazmat weather on the map: the forecast at a point, radar, satellite, wind, rain, smoke, rivers and the sea. Downloads, guide and issues here.",
-    "stars": "6",
+    "stars": "7",
     "text": "takwerx/atmosphere",
     "title": "takwerx/atmosphere",
     "url": "https://github.com/takwerx/atmosphere"
@@ -1129,7 +1165,7 @@
    "fields": {
     "date": "2026-11-29T07:08:46Z",
     "description": "ATAK Plugin: Sit Rep — a one-shot situation report for any area from public agency data. Downloads, guide and issues here.",
-    "stars": "1",
+    "stars": "2",
     "text": "takwerx/sit-rep",
     "title": "takwerx/sit-rep",
     "url": "https://github.com/takwerx/sit-rep"
@@ -1189,7 +1225,7 @@
    "fields": {
     "date": "2026-11-27T11:29:33Z",
     "description": "ATAK plugin for casualty reporting: TCCC card (DD1380) with tappable body diagram, MARCH treatments, vitals alerts, status map markers, MIST and 9-line MEDEVAC over CoT",
-    "stars": "5",
+    "stars": "6",
     "text": "vipersq/Casualty_kit_TAK_CIV",
     "title": "vipersq/Casualty_kit_TAK_CIV",
     "url": "https://github.com/vipersq/Casualty_kit_TAK_CIV"
@@ -1217,42 +1253,6 @@
     "text": "boberbyte/OTS-Skanetrafiken-Plugin",
     "title": "boberbyte/OTS-Skanetrafiken-Plugin",
     "url": "https://github.com/boberbyte/OTS-Skanetrafiken-Plugin"
-   }
-  },
-  {
-   "key": "RyanR3/TakVideoWall",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-25T20:23:26Z",
-    "description": "ATAK plugin for simultaneous multi-stream video monitoring: adaptive 2×2 paged grid, CoT-based feed discovery, snap-to-sender map integration.",
-    "stars": "5",
-    "text": "RyanR3/TakVideoWall",
-    "title": "RyanR3/TakVideoWall",
-    "url": "https://github.com/RyanR3/TakVideoWall"
-   }
-  },
-  {
-   "key": "DrLexus11/reticulum-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-25T10:30:10Z",
-    "description": "ATAK reticulum mesh plugin",
-    "stars": "0",
-    "text": "DrLexus11/reticulum-atak",
-    "title": "DrLexus11/reticulum-atak",
-    "url": "https://github.com/DrLexus11/reticulum-atak"
-   }
-  },
-  {
-   "key": "pnazarewski-gmail/AutoTAK-plugin",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-24T21:47:08Z",
-    "description": "ATAK plugin that passes the ATAK picture to the AutoTAK app (Android Auto). Read-only public copy of the sources, GPL-3.",
-    "stars": "0",
-    "text": "pnazarewski-gmail/AutoTAK-plugin",
-    "title": "pnazarewski-gmail/AutoTAK-plugin",
-    "url": "https://github.com/pnazarewski-gmail/AutoTAK-plugin"
    }
   },
   {
