@@ -1,9 +1,45 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-07T19:46:26Z",
+ "fetched_at": "2026-12-08T06:17:17Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-08T06:15:15Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-08T06:14:15Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "104",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-07T19:54:00Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
+   }
+  },
   {
    "key": "engindearing-projects/OmniTAK-iOS",
    "source": "tak-cot",
@@ -14,18 +50,6 @@
     "text": "engindearing-projects/OmniTAK-iOS",
     "title": "engindearing-projects/OmniTAK-iOS",
     "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-07T19:13:28Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "24",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
    }
   },
   {
@@ -41,18 +65,6 @@
    }
   },
   {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-06T23:12:36Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
    "key": "NorthXLabs/tak-stack",
    "source": "tak-cot",
    "fields": {
@@ -62,18 +74,6 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-07T19:45:16Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "103",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -875,7 +875,7 @@
    "key": "FreeTAKTeam/DigitalRust",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-07T18:42:33Z",
+    "date": "2026-12-07T23:15:32Z",
     "description": "Rust framework intended to conform to Aphrodites 3.0",
     "stars": "0",
     "text": "FreeTAKTeam/DigitalRust",
@@ -893,6 +893,29 @@
     "text": "FreeTAKTeam/archgraph",
     "title": "FreeTAKTeam/archgraph",
     "url": "https://github.com/FreeTAKTeam/archgraph"
+   }
+  },
+  {
+   "key": "takwerx/takwerx-market",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-08T02:37:03Z",
+    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
+    "stars": "27",
+    "text": "takwerx/takwerx-market",
+    "title": "takwerx/takwerx-market",
+    "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
+   "key": "johnmeissner/rf-atak-plugin",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-08T02:13:13Z",
+    "stars": "0",
+    "text": "johnmeissner/rf-atak-plugin",
+    "title": "johnmeissner/rf-atak-plugin",
+    "url": "https://github.com/johnmeissner/rf-atak-plugin"
    }
   },
   {
@@ -977,18 +1000,6 @@
     "text": "takwerx/atak-plugins",
     "title": "takwerx/atak-plugins",
     "url": "https://github.com/takwerx/atak-plugins"
-   }
-  },
-  {
-   "key": "takwerx/takwerx-market",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-05T14:39:10Z",
-    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "27",
-    "text": "takwerx/takwerx-market",
-    "title": "takwerx/takwerx-market",
-    "url": "https://github.com/takwerx/takwerx-market"
    }
   },
   {
@@ -1241,18 +1252,6 @@
     "text": "stpleb/openmanet-field-extension",
     "title": "stpleb/openmanet-field-extension",
     "url": "https://github.com/stpleb/openmanet-field-extension"
-   }
-  },
-  {
-   "key": "boberbyte/OTS-Skanetrafiken-Plugin",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-26T09:16:18Z",
-    "description": "OpenTAKServer plugin: Skånetrafiken public transport (Trafiklab GTFS Regional Realtime) as live markers in ATAK, iTAK and WinTAK",
-    "stars": "1",
-    "text": "boberbyte/OTS-Skanetrafiken-Plugin",
-    "title": "boberbyte/OTS-Skanetrafiken-Plugin",
-    "url": "https://github.com/boberbyte/OTS-Skanetrafiken-Plugin"
    }
   },
   {
