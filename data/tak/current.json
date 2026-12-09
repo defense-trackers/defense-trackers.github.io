@@ -1,14 +1,26 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-08T18:39:09Z",
+ "fetched_at": "2026-12-09T03:57:19Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "engindearing-projects/OmniTAK-iOS",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-08T21:13:42Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
+    "stars": "12",
+    "text": "engindearing-projects/OmniTAK-iOS",
+    "title": "engindearing-projects/OmniTAK-iOS",
+    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
+   }
+  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-08T18:31:11Z",
+    "date": "2026-12-09T01:20:41Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -20,7 +32,7 @@
    "key": "trakbridge/trakbridge",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-08T16:38:54Z",
+    "date": "2026-12-08T23:42:31Z",
     "description": "A comprehensive web application for bridging tracking devices and services to TAK (Team Awareness Kit) servers.",
     "stars": "42",
     "text": "trakbridge/trakbridge",
@@ -44,7 +56,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-08T18:30:07Z",
+    "date": "2026-12-09T03:13:17Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "104",
     "text": "takwerx/infra-TAK",
@@ -62,18 +74,6 @@
     "text": "engindearing-projects/OmniTAK-Android",
     "title": "engindearing-projects/OmniTAK-Android",
     "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-iOS",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-07T19:38:31Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
-    "stars": "12",
-    "text": "engindearing-projects/OmniTAK-iOS",
-    "title": "engindearing-projects/OmniTAK-iOS",
-    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
    }
   },
   {
@@ -756,7 +756,7 @@
    "key": "FreeTAKTeam/YARA",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-01T12:35:07Z",
+    "date": "2026-12-08T20:36:00Z",
     "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
     "stars": "2",
     "text": "FreeTAKTeam/YARA",
@@ -804,7 +804,7 @@
    "key": "johnmeissner/rf-atak-plugin",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-08T15:46:36Z",
+    "date": "2026-12-08T22:05:33Z",
     "stars": "0",
     "text": "johnmeissner/rf-atak-plugin",
     "title": "johnmeissner/rf-atak-plugin",
@@ -815,7 +815,7 @@
    "key": "takwerx/takwerx-market",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-08T02:37:03Z",
+    "date": "2026-12-09T03:39:10Z",
     "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
     "stars": "27",
     "text": "takwerx/takwerx-market",
@@ -899,7 +899,7 @@
    "key": "takwerx/atak-plugins",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-05T14:44:09Z",
+    "date": "2026-12-09T03:41:18Z",
     "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
     "stars": "9",
     "text": "takwerx/atak-plugins",

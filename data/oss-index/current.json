@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-08T18:38:38Z",
+ "fetched_at": "2026-12-09T03:56:48Z",
  "schema_version": 1,
  "records": [
   {
@@ -262,7 +262,7 @@
    "fields": {
     "date": "2026-12-08T17:13:57Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2652",
+    "stars": "2653",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -584,7 +584,7 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-08T18:07:48Z",
+    "date": "2026-12-08T20:32:22Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
     "stars": "2437",
     "text": "idaholab/moose",
@@ -596,7 +596,7 @@
    "key": "idaholab/raven",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-07T16:17:19Z",
+    "date": "2026-12-09T02:50:27Z",
     "description": "RAVEN is a flexible and multi-purpose probabilistic risk analysis, validation and uncertainty quantification, parameter optimization, model reduction and data knowledge-discovering framework.",
     "stars": "277",
     "text": "idaholab/raven",
@@ -764,7 +764,7 @@
    "key": "llnl/STAT",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-07T13:47:51Z",
+    "date": "2026-12-09T02:02:56Z",
     "description": "STAT - the Stack Trace Analysis Tool",
     "stars": "74",
     "text": "llnl/STAT",
@@ -812,7 +812,7 @@
    "key": "llnl/Caliper",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-05T00:40:36Z",
+    "date": "2026-12-08T19:55:57Z",
     "description": "Caliper is an instrumentation and performance profiling library",
     "stars": "427",
     "text": "llnl/Caliper",
@@ -848,7 +848,7 @@
    "key": "llnl/RAJA",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-08T01:28:35Z",
+    "date": "2026-12-08T23:34:27Z",
     "description": "RAJA Performance Portability Layer (C++)",
     "stars": "609",
     "text": "llnl/RAJA",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-08T17:42:06Z",
+    "date": "2026-12-08T22:32:18Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -897,7 +897,7 @@
    "fields": {
     "date": "2026-11-05T16:33:31Z",
     "description": "Cyber Threat Intelligence Repository expressed in STIX 2.0",
-    "stars": "2177",
+    "stars": "2178",
     "text": "mitre/cti",
     "title": "mitre/cti",
     "url": "https://github.com/mitre/cti"
@@ -909,7 +909,7 @@
    "fields": {
     "date": "2026-12-03T19:43:00Z",
     "description": "InSpec profile to validate your VPC to the standards of the CIS Amazon Web Services Foundations Benchmark",
-    "stars": "75",
+    "stars": "76",
     "text": "mitre/aws-foundations-cis-baseline",
     "title": "mitre/aws-foundations-cis-baseline",
     "url": "https://github.com/mitre/aws-foundations-cis-baseline"
@@ -979,7 +979,7 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-08T17:02:24Z",
+    "date": "2026-12-08T23:17:45Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "189",
     "text": "nasa/trick",
@@ -1003,7 +1003,7 @@
    "key": "nasa/earthdata-search",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-08T15:16:45Z",
+    "date": "2026-12-08T21:51:35Z",
     "description": "Earthdata Search is a web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.",
     "stars": "830",
     "text": "nasa/earthdata-search",
@@ -1051,7 +1051,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-08T16:29:07Z",
+    "date": "2026-12-08T21:14:06Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1231,7 +1231,7 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-08T16:24:58Z",
+    "date": "2026-12-09T02:00:50Z",
     "stars": "310",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
@@ -1326,7 +1326,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-08T18:11:02Z",
+    "date": "2026-12-09T03:02:51Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",

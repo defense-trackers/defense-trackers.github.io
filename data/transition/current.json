@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-08T18:39:12Z",
+ "fetched_at": "2026-12-09T03:57:23Z",
  "schema_version": 1,
  "records": [
   {
@@ -865,6 +865,19 @@
    }
   },
   {
+   "key": "CONT_AWD_N0002496F4060_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "10559429879",
+    "award_id": "N0002496F4060",
+    "description": "199712!1700!1276!BZ004!NAVAL SEA SYSTEMS COMMAND       !N0002496F4060  !A!*!P00005             !19961104!20060930!087689394!161906078!161906193!Y!0C2Y9!ENERGY, UNITED STATES DEPT OF !1000 INDEPENDENCE AVE SW  !WASHINGTON          !DC!20585!50000!001!11!WASHINGTON          !DISTRICT OF COLUMBIA  !D.C.      !0001!+000169262376!N!N!000000000000!4470!NUCLEAR REACTORS                                  !A3 !SHIPS                         !2000!NOT DISCERNABLE OR CLASSIFIED !3559!8!*!*!C!B!*!*!B !*!*!0!000!*!* !*!*!*!* !* !*!*!*!*!*!*!*!*!*!*  !*!*!*!*!*!*!*!*!*!*!",
+    "text": "ENERGY, DEPARTMENT OF",
+    "title": "ENERGY, DEPARTMENT OF",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N0002496F4060_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0001915C0003_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -1238,19 +1251,6 @@
     "text": "HUNTINGTON INGALLS INCORPORATED",
     "title": "HUNTINGTON INGALLS INCORPORATED",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0002418C2307_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_N0002423C2305_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "6.8555105935e+09",
-    "award_id": "N0002423C2305",
-    "description": "CONSTRUCTION OF DDG 51 SHIPS FY23-27",
-    "text": "BATH IRON WORKS CORPORATION",
-    "title": "BATH IRON WORKS CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0002423C2305_9700_-NONE-_-NONE-/"
    }
   }
  ]
