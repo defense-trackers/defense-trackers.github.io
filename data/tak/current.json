@@ -1,14 +1,50 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-09T03:57:19Z",
+ "fetched_at": "2026-12-09T21:12:25Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-09T20:27:44Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-09T21:09:32Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "105",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "mattronix/FT-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-09T15:00:19Z",
+    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
+    "stars": "1",
+    "text": "mattronix/FT-TAK",
+    "title": "mattronix/FT-TAK",
+    "url": "https://github.com/mattronix/FT-TAK"
+   }
+  },
   {
    "key": "engindearing-projects/OmniTAK-iOS",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-08T21:13:42Z",
+    "date": "2026-12-09T18:35:37Z",
     "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
     "stars": "12",
     "text": "engindearing-projects/OmniTAK-iOS",
@@ -17,15 +53,15 @@
    }
   },
   {
-   "key": "matteskes/macTAK",
+   "key": "engindearing-projects/OmniTAK-Android",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-09T01:20:41Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
+    "date": "2026-12-09T07:42:53Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
    }
   },
   {
@@ -53,30 +89,6 @@
    }
   },
   {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-09T03:13:17Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "104",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-07T19:54:00Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "24",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
    "key": "NorthXLabs/tak-stack",
    "source": "tak-cot",
    "fields": {
@@ -86,18 +98,6 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "mattronix/FT-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:44:50Z",
-    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
-    "stars": "1",
-    "text": "mattronix/FT-TAK",
-    "title": "mattronix/FT-TAK",
-    "url": "https://github.com/mattronix/FT-TAK"
    }
   },
   {
@@ -113,34 +113,10 @@
    }
   },
   {
-   "key": "ruishinor/CoRe-Awareness",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-01T11:52:33Z",
-    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
-    "stars": "0",
-    "text": "ruishinor/CoRe-Awareness",
-    "title": "ruishinor/CoRe-Awareness",
-    "url": "https://github.com/ruishinor/CoRe-Awareness"
-   }
-  },
-  {
-   "key": "nathano123/classifieropen",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-30T14:20:21Z",
-    "description": "Agent-aware git secret guard, AI coding-agent detection, chunked detection for huge input, and a red-team kit (evasion, ReDoS, stress) for any PII/secret detector. Node + Swift, zero dependencies.",
-    "stars": "0",
-    "text": "nathano123/classifieropen",
-    "title": "nathano123/classifieropen",
-    "url": "https://github.com/nathano123/classifieropen"
-   }
-  },
-  {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-20T23:14:38Z",
+    "date": "2026-12-09T13:41:00Z",
     "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
     "stars": "3",
     "text": "rixau/atak-reactive",
@@ -362,6 +338,30 @@
     "text": "veil-protocol/BTAK",
     "title": "veil-protocol/BTAK",
     "url": "https://github.com/veil-protocol/BTAK"
+   }
+  },
+  {
+   "key": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-03-26T22:29:34Z",
+    "description": "RTAK V2 brings the decentralized versatility of the Reticulum Network Stack to the Android Team Awareness Kit by serving as a bridge between it and RNS' secure heterogenous mesh networking stack.",
+    "stars": "15",
+    "text": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+    "title": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+    "url": "https://github.com/C2A2-at-Florida-Atlantic-University/RTAK-V2"
+   }
+  },
+  {
+   "key": "xuha233/project-team-kit",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-02-23T19:13:35Z",
+    "description": "A complete, context-aware project handoff and 4-member AI agent team collaboration system with MCP-like interface",
+    "stars": "0",
+    "text": "xuha233/project-team-kit",
+    "title": "xuha233/project-team-kit",
+    "url": "https://github.com/xuha233/project-team-kit"
    }
   },
   {
@@ -801,6 +801,18 @@
    }
   },
   {
+   "key": "takwerx/takwerx-market",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-09T05:17:15Z",
+    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
+    "stars": "27",
+    "text": "takwerx/takwerx-market",
+    "title": "takwerx/takwerx-market",
+    "url": "https://github.com/takwerx/takwerx-market"
+   }
+  },
+  {
    "key": "johnmeissner/rf-atak-plugin",
    "source": "tak-github",
    "fields": {
@@ -809,18 +821,6 @@
     "text": "johnmeissner/rf-atak-plugin",
     "title": "johnmeissner/rf-atak-plugin",
     "url": "https://github.com/johnmeissner/rf-atak-plugin"
-   }
-  },
-  {
-   "key": "takwerx/takwerx-market",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-09T03:39:10Z",
-    "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "27",
-    "text": "takwerx/takwerx-market",
-    "title": "takwerx/takwerx-market",
-    "url": "https://github.com/takwerx/takwerx-market"
    }
   },
   {
@@ -899,7 +899,7 @@
    "key": "takwerx/atak-plugins",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-09T03:41:18Z",
+    "date": "2026-12-09T06:00:19Z",
     "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
     "stars": "9",
     "text": "takwerx/atak-plugins",
@@ -1057,7 +1057,7 @@
    "fields": {
     "date": "2026-11-30T07:04:10Z",
     "description": "How takwerx builds ATAK plugins and gets them through TAK's third-party signing pipeline, as a Claude Code skill. No SDK included.",
-    "stars": "12",
+    "stars": "13",
     "text": "takwerx/atak-plugin-pipeline",
     "title": "takwerx/atak-plugin-pipeline",
     "url": "https://github.com/takwerx/atak-plugin-pipeline"
