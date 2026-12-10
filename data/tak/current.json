@@ -1,14 +1,26 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-09T21:12:25Z",
+ "fetched_at": "2026-12-10T07:56:14Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-10T00:46:07Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
+   }
+  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-09T20:27:44Z",
+    "date": "2026-12-10T00:02:00Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -20,7 +32,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-09T21:09:32Z",
+    "date": "2026-12-10T06:04:30Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -50,18 +62,6 @@
     "text": "engindearing-projects/OmniTAK-iOS",
     "title": "engindearing-projects/OmniTAK-iOS",
     "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-09T07:42:53Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "24",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
    }
   },
   {
@@ -430,7 +430,7 @@
    "fields": {
     "date": "2022-08-06T13:17:21Z",
     "description": "a list of hardware and software to be used in conjunction with ATAK platform",
-    "stars": "307",
+    "stars": "308",
     "text": "FreeTAKTeam/openTAKpickList",
     "title": "FreeTAKTeam/openTAKpickList",
     "url": "https://github.com/FreeTAKTeam/openTAKpickList"
@@ -698,7 +698,7 @@
    "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-06T12:32:09Z",
+    "date": "2026-12-10T02:41:23Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
     "stars": "37",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
@@ -801,6 +801,30 @@
    }
   },
   {
+   "key": "besteffortdev/openfire-SAMessage",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-10T06:51:18Z",
+    "description": "Plugins for Openfire 5.0.5 and up that enable communication between openfire user and atak client over multicast.",
+    "stars": "0",
+    "text": "besteffortdev/openfire-SAMessage",
+    "title": "besteffortdev/openfire-SAMessage",
+    "url": "https://github.com/besteffortdev/openfire-SAMessage"
+   }
+  },
+  {
+   "key": "Chicago-Offline/atak-transit",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-09T23:36:32Z",
+    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
+    "stars": "0",
+    "text": "Chicago-Offline/atak-transit",
+    "title": "Chicago-Offline/atak-transit",
+    "url": "https://github.com/Chicago-Offline/atak-transit"
+   }
+  },
+  {
    "key": "takwerx/takwerx-market",
    "source": "tak-github",
    "fields": {
@@ -821,18 +845,6 @@
     "text": "johnmeissner/rf-atak-plugin",
     "title": "johnmeissner/rf-atak-plugin",
     "url": "https://github.com/johnmeissner/rf-atak-plugin"
-   }
-  },
-  {
-   "key": "Chicago-Offline/atak-transit",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-07T19:05:43Z",
-    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
-    "stars": "0",
-    "text": "Chicago-Offline/atak-transit",
-    "title": "Chicago-Offline/atak-transit",
-    "url": "https://github.com/Chicago-Offline/atak-transit"
    }
   },
   {
@@ -1145,18 +1157,6 @@
     "text": "vipersq/Casualty_kit_TAK_CIV",
     "title": "vipersq/Casualty_kit_TAK_CIV",
     "url": "https://github.com/vipersq/Casualty_kit_TAK_CIV"
-   }
-  },
-  {
-   "key": "stpleb/openmanet-field-extension",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-26T22:26:31Z",
-    "description": "Field add-ons for plain OpenMANET nodes: status light, PiSugar power, LoRa fallback, ATAK plugin",
-    "stars": "0",
-    "text": "stpleb/openmanet-field-extension",
-    "title": "stpleb/openmanet-field-extension",
-    "url": "https://github.com/stpleb/openmanet-field-extension"
    }
   },
   {
