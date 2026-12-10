@@ -1,26 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-10T07:56:14Z",
+ "fetched_at": "2026-12-10T22:56:23Z",
  "schema_version": 1,
  "records": [
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-10T00:46:07Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "24",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-10T00:02:00Z",
+    "date": "2026-12-10T20:56:47Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -29,10 +17,22 @@
    }
   },
   {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-10T22:46:54Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
+   }
+  },
+  {
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-10T06:04:30Z",
+    "date": "2026-12-10T22:29:20Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -166,7 +166,7 @@
    "fields": {
     "date": "2026-11-10T19:58:30Z",
     "description": "A lightweight, mesh-federated TAK (Team Awareness Kit) server written in Rust",
-    "stars": "0",
+    "stars": "1",
     "text": "microtak/microtak-server",
     "title": "microtak/microtak-server",
     "url": "https://github.com/microtak/microtak-server"
@@ -305,18 +305,6 @@
    }
   },
   {
-   "key": "Youssefzdb/CloneKit",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-05-13T19:35:22Z",
-    "description": "Red Team tool — clone any login page for authorized phishing simulations and security awareness campaigns",
-    "stars": "0",
-    "text": "Youssefzdb/CloneKit",
-    "title": "Youssefzdb/CloneKit",
-    "url": "https://github.com/Youssefzdb/CloneKit"
-   }
-  },
-  {
    "key": "coreywagehoft/go-tak",
    "source": "tak-cot",
    "fields": {
@@ -362,6 +350,18 @@
     "text": "xuha233/project-team-kit",
     "title": "xuha233/project-team-kit",
     "url": "https://github.com/xuha233/project-team-kit"
+   }
+  },
+  {
+   "key": "5hay196/reticulum-atak-tango",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-02-23T00:45:51Z",
+    "description": "Reticulum mesh networking integration with ATAK (Android Team Awareness Kit) and Project Tango devices — hardware compatibility, CoT bridging, plugin architecture, and 3D sensor fusion for off-grid situational awareness.",
+    "stars": "2",
+    "text": "5hay196/reticulum-atak-tango",
+    "title": "5hay196/reticulum-atak-tango",
+    "url": "https://github.com/5hay196/reticulum-atak-tango"
    }
   },
   {
@@ -663,7 +663,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-01T15:09:03Z",
+    "date": "2026-12-10T15:45:24Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "45",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -698,7 +698,7 @@
    "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-10T02:41:23Z",
+    "date": "2026-12-10T20:16:27Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
     "stars": "37",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
@@ -801,6 +801,41 @@
    }
   },
   {
+   "key": "Chicago-Offline/atak-transit",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-10T21:53:46Z",
+    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
+    "stars": "0",
+    "text": "Chicago-Offline/atak-transit",
+    "title": "Chicago-Offline/atak-transit",
+    "url": "https://github.com/Chicago-Offline/atak-transit"
+   }
+  },
+  {
+   "key": "SyracuseUniversity/PET",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-10T20:14:00Z",
+    "description": "Provable Evidence Tracing (PET): A two-part system, ATAK plugin plus ledger gateway, that fingerprints forestry supply chain data with SHA-256 and anchors it to a blockchain for tamper-evident chain of custody. Research prototype, Dynamic Sustainability Lab, Syracuse University.",
+    "stars": "0",
+    "text": "SyracuseUniversity/PET",
+    "title": "SyracuseUniversity/PET",
+    "url": "https://github.com/SyracuseUniversity/PET"
+   }
+  },
+  {
+   "key": "swim-fish/atak_tw_coord_plugin",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-10T15:52:33Z",
+    "stars": "4",
+    "text": "swim-fish/atak_tw_coord_plugin",
+    "title": "swim-fish/atak_tw_coord_plugin",
+    "url": "https://github.com/swim-fish/atak_tw_coord_plugin"
+   }
+  },
+  {
    "key": "besteffortdev/openfire-SAMessage",
    "source": "tak-github",
    "fields": {
@@ -813,24 +848,12 @@
    }
   },
   {
-   "key": "Chicago-Offline/atak-transit",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-09T23:36:32Z",
-    "description": "ATAK plugin (pre-upstream): live public transit vehicles on the map from GTFS-Realtime, BusTime and OneBusAway feeds, with an evidence-backed agency registry",
-    "stars": "0",
-    "text": "Chicago-Offline/atak-transit",
-    "title": "Chicago-Offline/atak-transit",
-    "url": "https://github.com/Chicago-Offline/atak-transit"
-   }
-  },
-  {
    "key": "takwerx/takwerx-market",
    "source": "tak-github",
    "fields": {
     "date": "2026-12-09T05:17:15Z",
     "description": "ATAK Plugin: TAKwerx Market — install and update takwerx plugins from inside ATAK. Downloads, guide and issues here.",
-    "stars": "27",
+    "stars": "28",
     "text": "takwerx/takwerx-market",
     "title": "takwerx/takwerx-market",
     "url": "https://github.com/takwerx/takwerx-market"
@@ -1133,30 +1156,6 @@
     "text": "getdars/dars-atak-plugin",
     "title": "getdars/dars-atak-plugin",
     "url": "https://github.com/getdars/dars-atak-plugin"
-   }
-  },
-  {
-   "key": "vipersq/TakRequest",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-27T11:29:37Z",
-    "description": "ATAK plugin: a request and reporting board for transport (air/sea/land), resupply, SITREP and ACE, shared over CoT with an approval workflow and exercise/MILSIM modes. Not a targeting or fire-support tool.",
-    "stars": "1",
-    "text": "vipersq/TakRequest",
-    "title": "vipersq/TakRequest",
-    "url": "https://github.com/vipersq/TakRequest"
-   }
-  },
-  {
-   "key": "vipersq/Casualty_kit_TAK_CIV",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-27T11:29:33Z",
-    "description": "ATAK plugin for casualty reporting: TCCC card (DD1380) with tappable body diagram, MARCH treatments, vitals alerts, status map markers, MIST and 9-line MEDEVAC over CoT",
-    "stars": "6",
-    "text": "vipersq/Casualty_kit_TAK_CIV",
-    "title": "vipersq/Casualty_kit_TAK_CIV",
-    "url": "https://github.com/vipersq/Casualty_kit_TAK_CIV"
    }
   },
   {
