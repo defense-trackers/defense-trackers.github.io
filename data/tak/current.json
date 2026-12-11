@@ -1,14 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-10T22:56:23Z",
+ "fetched_at": "2026-12-11T09:27:13Z",
  "schema_version": 1,
  "records": [
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-10T20:56:47Z",
+    "date": "2026-12-11T06:52:59Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -32,7 +32,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-10T22:29:20Z",
+    "date": "2026-12-11T09:25:01Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -801,6 +801,30 @@
    }
   },
   {
+   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-11T04:59:39Z",
+    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
+   }
+  },
+  {
+   "key": "aegorsuch/atak-plugin-weartak-companion",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-11T02:59:12Z",
+    "description": "Public mirror of TAK.gov atak-plugin-weartak-companion",
+    "stars": "4",
+    "text": "aegorsuch/atak-plugin-weartak-companion",
+    "title": "aegorsuch/atak-plugin-weartak-companion",
+    "url": "https://github.com/aegorsuch/atak-plugin-weartak-companion"
+   }
+  },
+  {
    "key": "Chicago-Offline/atak-transit",
    "source": "tak-github",
    "fields": {
@@ -1132,30 +1156,6 @@
     "text": "RemArrow/geronimo-ecoti",
     "title": "RemArrow/geronimo-ecoti",
     "url": "https://github.com/RemArrow/geronimo-ecoti"
-   }
-  },
-  {
-   "key": "aegorsuch/atak-plugin-weartak-companion",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T15:09:01Z",
-    "description": "Public mirror of TAK.gov atak-plugin-weartak-companion",
-    "stars": "4",
-    "text": "aegorsuch/atak-plugin-weartak-companion",
-    "title": "aegorsuch/atak-plugin-weartak-companion",
-    "url": "https://github.com/aegorsuch/atak-plugin-weartak-companion"
-   }
-  },
-  {
-   "key": "getdars/dars-atak-plugin",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T08:59:45Z",
-    "description": "D.A.R.S. Remote ID plugin for ATAK-CIV: drones and pilots on the map, from the phone's radios or a D.A.R.S. receiver.",
-    "stars": "0",
-    "text": "getdars/dars-atak-plugin",
-    "title": "getdars/dars-atak-plugin",
-    "url": "https://github.com/getdars/dars-atak-plugin"
    }
   },
   {
