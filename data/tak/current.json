@@ -1,14 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-11T09:27:13Z",
+ "fetched_at": "2026-12-11T23:39:55Z",
  "schema_version": 1,
  "records": [
   {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-11T06:52:59Z",
+    "date": "2026-12-11T21:10:57Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -32,7 +32,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-11T09:25:01Z",
+    "date": "2026-12-11T23:03:26Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -178,7 +178,7 @@
    "fields": {
     "date": "2026-11-02T04:38:31Z",
     "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
-    "stars": "261",
+    "stars": "262",
     "text": "snstac/pytak",
     "title": "snstac/pytak",
     "url": "https://github.com/snstac/pytak"
@@ -593,7 +593,7 @@
    "key": "FreeTAKTeam/Reticulum-Community-Hub",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-03T12:32:59Z",
+    "date": "2026-12-11T21:44:27Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
     "stars": "115",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
@@ -801,10 +801,22 @@
    }
   },
   {
+   "key": "EasyEasy228/tak-cad",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-11T18:31:00Z",
+    "description": "TAK CAD — Cross-platform Computer-Aided Dispatch (CAD) plugins for ATAK-CIV 5.8.0, WinTAK 5.8.0, and TAKX 5.8.0 over CoT",
+    "stars": "1",
+    "text": "EasyEasy228/tak-cad",
+    "title": "EasyEasy228/tak-cad",
+    "url": "https://github.com/EasyEasy228/tak-cad"
+   }
+  },
+  {
    "key": "tacticalfitnesshk/hk-cad-rfz-atak",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-11T04:59:39Z",
+    "date": "2026-12-11T22:53:58Z",
     "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
     "stars": "0",
     "text": "tacticalfitnesshk/hk-cad-rfz-atak",
@@ -1144,18 +1156,6 @@
     "text": "takwerx/sit-rep",
     "title": "takwerx/sit-rep",
     "url": "https://github.com/takwerx/sit-rep"
-   }
-  },
-  {
-   "key": "RemArrow/geronimo-ecoti",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-28T20:14:47Z",
-    "description": "ECOTI Thermal Fusion for Geronimo (VR): thermal-fusion night vision and a panoramic fusion goggle with an ATAK HUD. A GML plugin.",
-    "stars": "0",
-    "text": "RemArrow/geronimo-ecoti",
-    "title": "RemArrow/geronimo-ecoti",
-    "url": "https://github.com/RemArrow/geronimo-ecoti"
    }
   },
   {
