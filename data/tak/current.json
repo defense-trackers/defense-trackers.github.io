@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-12T09:56:51Z",
+ "fetched_at": "2026-12-12T22:20:35Z",
  "schema_version": 1,
  "records": [
   {
@@ -44,7 +44,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-12T09:03:14Z",
+    "date": "2026-12-12T19:02:52Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -166,7 +166,7 @@
    "fields": {
     "date": "2026-11-10T19:58:30Z",
     "description": "A lightweight, mesh-federated TAK (Team Awareness Kit) server written in Rust",
-    "stars": "1",
+    "stars": "2",
     "text": "microtak/microtak-server",
     "title": "microtak/microtak-server",
     "url": "https://github.com/microtak/microtak-server"
@@ -237,7 +237,7 @@
    "source": "tak-cot",
    "fields": {
     "date": "2026-09-30T20:59:01Z",
-    "description": "Spec-driven development with GitHub Spec Kit on a brownfield .NET app: live demo, team playbook, and a state-aware Spec Kit workflow.",
+    "description": "Spec-driven development with GitHub Spec Kit on a brownfield .NET app: live demo, team playbook and a state-aware workflow.",
     "stars": "0",
     "text": "hkaanturgut/spec-kit-fleetwise",
     "title": "hkaanturgut/spec-kit-fleetwise",
@@ -370,7 +370,7 @@
    "fields": {
     "date": "2024-10-29T11:52:00Z",
     "description": "Situational Awareness Server compatible with TAK clients",
-    "stars": "969",
+    "stars": "970",
     "text": "FreeTAKTeam/FreeTakServer",
     "title": "FreeTAKTeam/FreeTakServer",
     "url": "https://github.com/FreeTAKTeam/FreeTakServer"
@@ -442,7 +442,7 @@
    "fields": {
     "date": "2023-05-08T12:34:35Z",
     "description": "the FreeTAKHub is a component to integrate FreeTAKServer with other systems. It's based on Node Red.",
-    "stars": "25",
+    "stars": "26",
     "text": "FreeTAKTeam/FreeTAKHub",
     "title": "FreeTAKTeam/FreeTAKHub",
     "url": "https://github.com/FreeTAKTeam/FreeTAKHub"
@@ -595,7 +595,7 @@
    "fields": {
     "date": "2026-12-11T21:44:27Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
-    "stars": "115",
+    "stars": "116",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
     "title": "FreeTAKTeam/Reticulum-Community-Hub",
     "url": "https://github.com/FreeTAKTeam/Reticulum-Community-Hub"
@@ -665,7 +665,7 @@
    "fields": {
     "date": "2026-12-10T15:45:24Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
-    "stars": "45",
+    "stars": "46",
     "text": "FreeTAKTeam/LXMF-rs",
     "title": "FreeTAKTeam/LXMF-rs",
     "url": "https://github.com/FreeTAKTeam/LXMF-rs"
@@ -700,7 +700,7 @@
    "fields": {
     "date": "2026-12-10T20:16:27Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
-    "stars": "37",
+    "stars": "38",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "title": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "url": "https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management"
@@ -801,10 +801,22 @@
    }
   },
   {
+   "key": "Webtoaster/TAK-Signals",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-12T20:07:09Z",
+    "description": "Plugin Development for an ATAK plugin that is used to send signals to Incident Commanders.",
+    "stars": "0",
+    "text": "Webtoaster/TAK-Signals",
+    "title": "Webtoaster/TAK-Signals",
+    "url": "https://github.com/Webtoaster/TAK-Signals"
+   }
+  },
+  {
    "key": "ApokalypsisCo/SkyWatch",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-12T03:51:29Z",
+    "date": "2026-12-12T18:00:57Z",
     "description": "SkyWatch: ATAK-CIV plugin that maps live ADS-B aircraft from an SDR dongle, a network receiver or free online feeds, with an offline aircraft database, geofence rings and approach alerts.",
     "stars": "0",
     "text": "ApokalypsisCo/SkyWatch",
@@ -1144,18 +1156,6 @@
     "text": "takwerx/map-depot",
     "title": "takwerx/map-depot",
     "url": "https://github.com/takwerx/map-depot"
-   }
-  },
-  {
-   "key": "takwerx/atak-plugin-pipeline",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T07:04:10Z",
-    "description": "How takwerx builds ATAK plugins and gets them through TAK's third-party signing pipeline, as a Claude Code skill. No SDK included.",
-    "stars": "13",
-    "text": "takwerx/atak-plugin-pipeline",
-    "title": "takwerx/atak-plugin-pipeline",
-    "url": "https://github.com/takwerx/atak-plugin-pipeline"
    }
   },
   {
