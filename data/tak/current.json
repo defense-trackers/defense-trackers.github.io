@@ -1,9 +1,21 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-13T07:46:02Z",
+ "fetched_at": "2026-12-13T21:47:45Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "rixau/atak-reactive",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-13T21:42:23Z",
+    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
+    "stars": "3",
+    "text": "rixau/atak-reactive",
+    "title": "rixau/atak-reactive",
+    "url": "https://github.com/rixau/atak-reactive"
+   }
+  },
   {
    "key": "Audrey-cn/universal-agent-embedding-kit",
    "source": "tak-cot",
@@ -44,7 +56,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-12T19:02:52Z",
+    "date": "2026-12-13T19:12:30Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -110,18 +122,6 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "rixau/atak-reactive",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-09T13:41:00Z",
-    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
-    "stars": "3",
-    "text": "rixau/atak-reactive",
-    "title": "rixau/atak-reactive",
-    "url": "https://github.com/rixau/atak-reactive"
    }
   },
   {
@@ -801,6 +801,54 @@
    }
   },
   {
+   "key": "GUMMIIII/takserver_ota",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T21:05:03Z",
+    "description": "Generate product.inf + product.infz from ATAK plugin APKs for civTAK OTA updates. Companion to TAKSERVER_MDM.",
+    "stars": "12",
+    "text": "GUMMIIII/takserver_ota",
+    "title": "GUMMIIII/takserver_ota",
+    "url": "https://github.com/GUMMIIII/takserver_ota"
+   }
+  },
+  {
+   "key": "TAK-NZ/cloudtak-plugin-excheck",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T21:25:15Z",
+    "description": "CloudTAK plugin: ExCheck execution checklists, shared with ATAK and WinTAK through the TAK Server",
+    "stars": "0",
+    "text": "TAK-NZ/cloudtak-plugin-excheck",
+    "title": "TAK-NZ/cloudtak-plugin-excheck",
+    "url": "https://github.com/TAK-NZ/cloudtak-plugin-excheck"
+   }
+  },
+  {
+   "key": "besteffortdev/openfire-SAMessage",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T19:15:56Z",
+    "description": "Plugins for Openfire 5.0.5 and up that enable communication between openfire user and atak client over multicast.",
+    "stars": "0",
+    "text": "besteffortdev/openfire-SAMessage",
+    "title": "besteffortdev/openfire-SAMessage",
+    "url": "https://github.com/besteffortdev/openfire-SAMessage"
+   }
+  },
+  {
+   "key": "tacticalfitnesshk/hk-drone-map-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T17:26:26Z",
+    "description": "HK Drone Map ATAK-CIV 5.7.0 plugin (CAD RFZ + 2.5km Prohibition Geofence, Helipads KML, Overhead Cables/Towers, Paragliding Areas, HKO Sunrise/Sunset), MacBook browser preview \u0026 daily synced databases",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-drone-map-atak",
+    "title": "tacticalfitnesshk/hk-drone-map-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-drone-map-atak"
+   }
+  },
+  {
    "key": "tacticalfitnesshk/hktak-org",
    "source": "tak-github",
    "fields": {
@@ -810,30 +858,6 @@
     "text": "tacticalfitnesshk/hktak-org",
     "title": "tacticalfitnesshk/hktak-org",
     "url": "https://github.com/tacticalfitnesshk/hktak-org"
-   }
-  },
-  {
-   "key": "tacticalfitnesshk/hk-drone-map-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-13T07:34:51Z",
-    "description": "HK Drone Map ATAK-CIV 5.7.0 plugin (CAD RFZ + 2.5km Prohibition Geofence, Helipads KML, Overhead Cables/Towers, Paragliding Areas, HKO Sunrise/Sunset), MacBook browser preview \u0026 daily synced databases",
-    "stars": "0",
-    "text": "tacticalfitnesshk/hk-drone-map-atak",
-    "title": "tacticalfitnesshk/hk-drone-map-atak",
-    "url": "https://github.com/tacticalfitnesshk/hk-drone-map-atak"
-   }
-  },
-  {
-   "key": "TAK-NZ/cloudtak-plugin-excheck",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-13T07:34:45Z",
-    "description": "CloudTAK plugin: ExCheck execution checklists, shared with ATAK and WinTAK through the TAK Server",
-    "stars": "0",
-    "text": "TAK-NZ/cloudtak-plugin-excheck",
-    "title": "TAK-NZ/cloudtak-plugin-excheck",
-    "url": "https://github.com/TAK-NZ/cloudtak-plugin-excheck"
    }
   },
   {
@@ -941,18 +965,6 @@
     "text": "swim-fish/atak_tw_coord_plugin",
     "title": "swim-fish/atak_tw_coord_plugin",
     "url": "https://github.com/swim-fish/atak_tw_coord_plugin"
-   }
-  },
-  {
-   "key": "besteffortdev/openfire-SAMessage",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-10T06:51:18Z",
-    "description": "Plugins for Openfire 5.0.5 and up that enable communication between openfire user and atak client over multicast.",
-    "stars": "0",
-    "text": "besteffortdev/openfire-SAMessage",
-    "title": "besteffortdev/openfire-SAMessage",
-    "url": "https://github.com/besteffortdev/openfire-SAMessage"
    }
   },
   {
@@ -1132,30 +1144,6 @@
     "text": "Chicago-Offline/dmr-cot",
     "title": "Chicago-Offline/dmr-cot",
     "url": "https://github.com/Chicago-Offline/dmr-cot"
-   }
-  },
-  {
-   "key": "carlosgt91/icu-ng",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-01T20:36:05Z",
-    "description": "ICU NG: camera streaming plugin for ATAK (RTSP/RTSPS/SRT + MISB 0601 KLV) and its companion app ICU NG Capture",
-    "stars": "2",
-    "text": "carlosgt91/icu-ng",
-    "title": "carlosgt91/icu-ng",
-    "url": "https://github.com/carlosgt91/icu-ng"
-   }
-  },
-  {
-   "key": "clptak/cloudtak-plugin-search-containment",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-01T14:30:53Z",
-    "description": "Plugin to behave similar to ATAK's Chokepoint.  Leverages OSM  layer in CloudTAK to identify containment points at travel corridors to contain a search area.",
-    "stars": "1",
-    "text": "clptak/cloudtak-plugin-search-containment",
-    "title": "clptak/cloudtak-plugin-search-containment",
-    "url": "https://github.com/clptak/cloudtak-plugin-search-containment"
    }
   },
   {
