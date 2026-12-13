@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-12T22:20:35Z",
+ "fetched_at": "2026-12-13T07:46:02Z",
  "schema_version": 1,
  "records": [
   {
@@ -801,6 +801,54 @@
    }
   },
   {
+   "key": "tacticalfitnesshk/hktak-org",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T07:36:02Z",
+    "description": "HK_TAK_Network — Hong Kong ATAK Plugin Suite (hktak.org)",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hktak-org",
+    "title": "tacticalfitnesshk/hktak-org",
+    "url": "https://github.com/tacticalfitnesshk/hktak-org"
+   }
+  },
+  {
+   "key": "tacticalfitnesshk/hk-drone-map-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T07:34:51Z",
+    "description": "HK Drone Map ATAK-CIV 5.7.0 plugin (CAD RFZ + 2.5km Prohibition Geofence, Helipads KML, Overhead Cables/Towers, Paragliding Areas, HKO Sunrise/Sunset), MacBook browser preview \u0026 daily synced databases",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-drone-map-atak",
+    "title": "tacticalfitnesshk/hk-drone-map-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-drone-map-atak"
+   }
+  },
+  {
+   "key": "TAK-NZ/cloudtak-plugin-excheck",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T07:34:45Z",
+    "description": "CloudTAK plugin: ExCheck execution checklists, shared with ATAK and WinTAK through the TAK Server",
+    "stars": "0",
+    "text": "TAK-NZ/cloudtak-plugin-excheck",
+    "title": "TAK-NZ/cloudtak-plugin-excheck",
+    "url": "https://github.com/TAK-NZ/cloudtak-plugin-excheck"
+   }
+  },
+  {
+   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-12T22:51:11Z",
+    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
+   }
+  },
+  {
    "key": "Webtoaster/TAK-Signals",
    "source": "tak-github",
    "fields": {
@@ -834,18 +882,6 @@
     "text": "TAK-NZ/cloudtak-plugin-wasp",
     "title": "TAK-NZ/cloudtak-plugin-wasp",
     "url": "https://github.com/TAK-NZ/cloudtak-plugin-wasp"
-   }
-  },
-  {
-   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-11T22:53:58Z",
-    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
-    "stars": "0",
-    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
    }
   },
   {
@@ -1120,42 +1156,6 @@
     "text": "clptak/cloudtak-plugin-search-containment",
     "title": "clptak/cloudtak-plugin-search-containment",
     "url": "https://github.com/clptak/cloudtak-plugin-search-containment"
-   }
-  },
-  {
-   "key": "joshjamesff-lab/aug-watch",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T20:04:29Z",
-    "description": "MarshalWatch: Glove-friendly tactical quick-action Wear OS app, WearTAK plugin, and Watch Face Format face for Samsung Galaxy Watch 4 + ATAK-CIV",
-    "stars": "1",
-    "text": "joshjamesff-lab/aug-watch",
-    "title": "joshjamesff-lab/aug-watch",
-    "url": "https://github.com/joshjamesff-lab/aug-watch"
-   }
-  },
-  {
-   "key": "RyanR3/MeshRelayLite",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T19:11:12Z",
-    "description": "MeshRelay Lite: ATAK plugin that controls the MeshRelay push-to-talk app from inside ATAK (APK releases)",
-    "stars": "3",
-    "text": "RyanR3/MeshRelayLite",
-    "title": "RyanR3/MeshRelayLite",
-    "url": "https://github.com/RyanR3/MeshRelayLite"
-   }
-  },
-  {
-   "key": "takwerx/map-depot",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-11-30T16:05:28Z",
-    "description": "ATAK Plugin: Map Depot — download elevation, base maps and offline public-lands maps from inside ATAK. Downloads, guide and issues here.",
-    "stars": "17",
-    "text": "takwerx/map-depot",
-    "title": "takwerx/map-depot",
-    "url": "https://github.com/takwerx/map-depot"
    }
   },
   {
