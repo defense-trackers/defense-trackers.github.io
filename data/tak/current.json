@@ -1,14 +1,14 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-13T21:47:45Z",
+ "fetched_at": "2026-12-14T08:18:04Z",
  "schema_version": 1,
  "records": [
   {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-13T21:42:23Z",
+    "date": "2026-12-14T00:47:24Z",
     "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
     "stars": "3",
     "text": "rixau/atak-reactive",
@@ -56,7 +56,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-13T19:12:30Z",
+    "date": "2026-12-14T08:16:24Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -801,27 +801,75 @@
    }
   },
   {
-   "key": "GUMMIIII/takserver_ota",
+   "key": "ksk-lizdeika/lss-atak-plugins",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-13T21:05:03Z",
-    "description": "Generate product.inf + product.infz from ATAK plugin APKs for civTAK OTA updates. Companion to TAKSERVER_MDM.",
-    "stars": "12",
-    "text": "GUMMIIII/takserver_ota",
-    "title": "GUMMIIII/takserver_ota",
-    "url": "https://github.com/GUMMIIII/takserver_ota"
+    "date": "2026-12-14T08:08:57Z",
+    "description": "ATAK plugins for LSS",
+    "stars": "0",
+    "text": "ksk-lizdeika/lss-atak-plugins",
+    "title": "ksk-lizdeika/lss-atak-plugins",
+    "url": "https://github.com/ksk-lizdeika/lss-atak-plugins"
+   }
+  },
+  {
+   "key": "TAK-NZ/cloudtak-plugin-wasp",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T05:16:44Z",
+    "description": "CloudTAK plugin: WASP (Wide Area Search) reports, victims and hazards, shared with ATAK through a Data Sync",
+    "stars": "0",
+    "text": "TAK-NZ/cloudtak-plugin-wasp",
+    "title": "TAK-NZ/cloudtak-plugin-wasp",
+    "url": "https://github.com/TAK-NZ/cloudtak-plugin-wasp"
    }
   },
   {
    "key": "TAK-NZ/cloudtak-plugin-excheck",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-13T21:25:15Z",
+    "date": "2026-12-14T05:13:50Z",
     "description": "CloudTAK plugin: ExCheck execution checklists, shared with ATAK and WinTAK through the TAK Server",
     "stars": "0",
     "text": "TAK-NZ/cloudtak-plugin-excheck",
     "title": "TAK-NZ/cloudtak-plugin-excheck",
     "url": "https://github.com/TAK-NZ/cloudtak-plugin-excheck"
+   }
+  },
+  {
+   "key": "BubsGarage/APRS2TAK",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T01:04:32Z",
+    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
+    "stars": "6",
+    "text": "BubsGarage/APRS2TAK",
+    "title": "BubsGarage/APRS2TAK",
+    "url": "https://github.com/BubsGarage/APRS2TAK"
+   }
+  },
+  {
+   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T22:52:49Z",
+    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
+   }
+  },
+  {
+   "key": "GUMMIIII/takserver_ota",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-13T21:54:58Z",
+    "description": "Generate product.inf + product.infz from ATAK plugin APKs for civTAK OTA updates. Companion to TAKSERVER_MDM.",
+    "stars": "12",
+    "text": "GUMMIIII/takserver_ota",
+    "title": "GUMMIIII/takserver_ota",
+    "url": "https://github.com/GUMMIIII/takserver_ota"
    }
   },
   {
@@ -861,18 +909,6 @@
    }
   },
   {
-   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-12T22:51:11Z",
-    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
-    "stars": "0",
-    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
-   }
-  },
-  {
    "key": "Webtoaster/TAK-Signals",
    "source": "tak-github",
    "fields": {
@@ -894,18 +930,6 @@
     "text": "ApokalypsisCo/SkyWatch",
     "title": "ApokalypsisCo/SkyWatch",
     "url": "https://github.com/ApokalypsisCo/SkyWatch"
-   }
-  },
-  {
-   "key": "TAK-NZ/cloudtak-plugin-wasp",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-12T02:30:58Z",
-    "description": "CloudTAK plugin: WASP (Wide Area Search) reports, victims and hazards, shared with ATAK through a Data Sync",
-    "stars": "0",
-    "text": "TAK-NZ/cloudtak-plugin-wasp",
-    "title": "TAK-NZ/cloudtak-plugin-wasp",
-    "url": "https://github.com/TAK-NZ/cloudtak-plugin-wasp"
    }
   },
   {
@@ -1027,18 +1051,6 @@
    }
   },
   {
-   "key": "BubsGarage/APRS2TAK",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-06T06:51:46Z",
-    "description": "Show APRSdroid stations on the ATAK map with real APRS symbols. No plugin needed.",
-    "stars": "6",
-    "text": "BubsGarage/APRS2TAK",
-    "title": "BubsGarage/APRS2TAK",
-    "url": "https://github.com/BubsGarage/APRS2TAK"
-   }
-  },
-  {
    "key": "TX-TAK/TAK-XVoice",
    "source": "tak-github",
    "fields": {
@@ -1126,24 +1138,12 @@
    "key": "takwerx/cloudtak-crosstak-plugin",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-02T16:08:53Z",
+    "date": "2026-12-14T08:10:53Z",
     "description": "CloudTAK plugin: see other agencies' TAK Servers on your CloudTAK map, with your own account on each (send, Data Sync, your position)",
     "stars": "1",
     "text": "takwerx/cloudtak-crosstak-plugin",
     "title": "takwerx/cloudtak-crosstak-plugin",
     "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
-   }
-  },
-  {
-   "key": "Chicago-Offline/dmr-cot",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-02T00:52:23Z",
-    "description": "Cursor-on-Target over DMR packet data, via RadioFoundry's IP gateway. Open source, no ATAK plugin required.",
-    "stars": "0",
-    "text": "Chicago-Offline/dmr-cot",
-    "title": "Chicago-Offline/dmr-cot",
-    "url": "https://github.com/Chicago-Offline/dmr-cot"
    }
   },
   {
