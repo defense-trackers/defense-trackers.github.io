@@ -1,805 +1,9 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-15T01:58:42Z",
+ "fetched_at": "2026-12-15T14:26:42Z",
  "schema_version": 1,
  "records": [
-  {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-15T01:05:27Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
-   "key": "rixau/atak-reactive",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-14T00:47:24Z",
-    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
-    "stars": "3",
-    "text": "rixau/atak-reactive",
-    "title": "rixau/atak-reactive",
-    "url": "https://github.com/rixau/atak-reactive"
-   }
-  },
-  {
-   "key": "Audrey-cn/universal-agent-embedding-kit",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-12T05:23:05Z",
-    "description": "Model-agnostic, embeddable agent kit — verification, adaptive context, effort routing, cache-aware cost model, cross-platform graded benchmarks. Evidence-first: every metric is red-teamed and tagged on an evidence-strength ladder with honest caveats.",
-    "stars": "0",
-    "text": "Audrey-cn/universal-agent-embedding-kit",
-    "title": "Audrey-cn/universal-agent-embedding-kit",
-    "url": "https://github.com/Audrey-cn/universal-agent-embedding-kit"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-Android",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-10T22:46:54Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "24",
-    "text": "engindearing-projects/OmniTAK-Android",
-    "title": "engindearing-projects/OmniTAK-Android",
-    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-15T01:16:56Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "105",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
-   }
-  },
-  {
-   "key": "mattronix/FT-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-09T15:00:19Z",
-    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
-    "stars": "1",
-    "text": "mattronix/FT-TAK",
-    "title": "mattronix/FT-TAK",
-    "url": "https://github.com/mattronix/FT-TAK"
-   }
-  },
-  {
-   "key": "engindearing-projects/OmniTAK-iOS",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-09T18:35:37Z",
-    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
-    "stars": "12",
-    "text": "engindearing-projects/OmniTAK-iOS",
-    "title": "engindearing-projects/OmniTAK-iOS",
-    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
-   }
-  },
-  {
-   "key": "trakbridge/trakbridge",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-08T23:42:31Z",
-    "description": "A comprehensive web application for bridging tracking devices and services to TAK (Team Awareness Kit) servers.",
-    "stars": "42",
-    "text": "trakbridge/trakbridge",
-    "title": "trakbridge/trakbridge",
-    "url": "https://github.com/trakbridge/trakbridge"
-   }
-  },
-  {
-   "key": "joshuafuller/SRTM2TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-08T07:55:05Z",
-    "description": "Progressive Web App to download and package SRTM elevation data for ATAK (Android Team Awareness Kit). Features offline caching, concurrent downloads, and automatic ZIP packaging for direct import into ATAK.",
-    "stars": "15",
-    "text": "joshuafuller/SRTM2TAK",
-    "title": "joshuafuller/SRTM2TAK",
-    "url": "https://github.com/joshuafuller/SRTM2TAK"
-   }
-  },
-  {
-   "key": "NorthXLabs/tak-stack",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-05T23:52:21Z",
-    "description": "Open source tooling and examples for the TAK (Team Awareness Kit) ecosystem, from Cursor on Target basics to a working TAK Server. Companion code for the NorthX Labs TAK article series: https://northxlabs.com/articles/tak/",
-    "stars": "2",
-    "text": "NorthXLabs/tak-stack",
-    "title": "NorthXLabs/tak-stack",
-    "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "ruishinor/CoRe-Awareness",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-01T11:52:33Z",
-    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
-    "stars": "0",
-    "text": "ruishinor/CoRe-Awareness",
-    "title": "ruishinor/CoRe-Awareness",
-    "url": "https://github.com/ruishinor/CoRe-Awareness"
-   }
-  },
-  {
-   "key": "TAK-NZ/tak-deploy",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-19T05:08:43Z",
-    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
-    "stars": "1",
-    "text": "TAK-NZ/tak-deploy",
-    "title": "TAK-NZ/tak-deploy",
-    "url": "https://github.com/TAK-NZ/tak-deploy"
-   }
-  },
-  {
-   "key": "m3lixir/minimum-viable-phishing-training",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-17T02:26:10Z",
-    "description": "A lightweight, open-source security awareness training kit for small teams, with practical phishing exercises and facilitator guidance.",
-    "stars": "0",
-    "text": "m3lixir/minimum-viable-phishing-training",
-    "title": "m3lixir/minimum-viable-phishing-training",
-    "url": "https://github.com/m3lixir/minimum-viable-phishing-training"
-   }
-  },
-  {
-   "key": "DByte308/AirTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-11T09:30:57Z",
-    "description": "Fork/mirror of https://git.crashcat.net/3phedra/AirTAK — Airsoft Team Awareness Kit (LoRa mesh firmware + Android app), GPL-3.0-or-later",
-    "stars": "1",
-    "text": "DByte308/AirTAK",
-    "title": "DByte308/AirTAK",
-    "url": "https://github.com/DByte308/AirTAK"
-   }
-  },
-  {
-   "key": "microtak/microtak-server",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-10T19:58:30Z",
-    "description": "A lightweight, mesh-federated TAK (Team Awareness Kit) server written in Rust",
-    "stars": "2",
-    "text": "microtak/microtak-server",
-    "title": "microtak/microtak-server",
-    "url": "https://github.com/microtak/microtak-server"
-   }
-  },
-  {
-   "key": "snstac/pytak",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-11-02T04:38:31Z",
-    "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
-    "stars": "260",
-    "text": "snstac/pytak",
-    "title": "snstac/pytak",
-    "url": "https://github.com/snstac/pytak"
-   }
-  },
-  {
-   "key": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-10-26T04:06:37Z",
-    "description": "Zero-dependency LLM red-team scanner: 24 attack probes across 9 classes (44/20 in PRO), honest refusal-aware verdicts, Markdown report, x402 USDC + Nano paid tiers",
-    "stars": "0",
-    "text": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
-    "title": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
-    "url": "https://github.com/manhliemcn4euwlu-source/llm-red-team-starter-kit"
-   }
-  },
-  {
-   "key": "flighttactics/SwiftTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-10-14T05:26:06Z",
-    "description": "SwiftTAK (Team Awareness Kit) is a Swift Package for exchanging information with TAK Products",
-    "stars": "31",
-    "text": "flighttactics/SwiftTAK",
-    "title": "flighttactics/SwiftTAK",
-    "url": "https://github.com/flighttactics/SwiftTAK"
-   }
-  },
-  {
-   "key": "yanxiang223/government-tak-server",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-10-13T07:28:42Z",
-    "description": "This solution demonstrates how to deploy a serverless TAK Server (Team Awareness Kit) on Huawei Cloud, achieving high availability, auto-scaling, and cost-optimized collaboration platform.",
-    "stars": "1",
-    "text": "yanxiang223/government-tak-server",
-    "title": "yanxiang223/government-tak-server",
-    "url": "https://github.com/yanxiang223/government-tak-server"
-   }
-  },
-  {
-   "key": "Exonical/tak-rs",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-10-04T20:50:17Z",
-    "description": "Rust implementation of Team Awareness Kit",
-    "stars": "0",
-    "text": "Exonical/tak-rs",
-    "title": "Exonical/tak-rs",
-    "url": "https://github.com/Exonical/tak-rs"
-   }
-  },
-  {
-   "key": "hkaanturgut/spec-kit-fleetwise",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-09-30T20:59:01Z",
-    "description": "Spec-driven development with GitHub Spec Kit on a brownfield .NET app: live demo, team playbook and a state-aware workflow.",
-    "stars": "0",
-    "text": "hkaanturgut/spec-kit-fleetwise",
-    "title": "hkaanturgut/spec-kit-fleetwise",
-    "url": "https://github.com/hkaanturgut/spec-kit-fleetwise"
-   }
-  },
-  {
-   "key": "huaweicloud-samples/government-tak-server",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-09-09T09:29:33Z",
-    "description": "This solution demonstrates how to deploy a serverless TAK Server (Team Awareness Kit) on Huawei Cloud, achieving high availability, auto-scaling, and cost-optimized collaboration platform.",
-    "stars": "0",
-    "text": "huaweicloud-samples/government-tak-server",
-    "title": "huaweicloud-samples/government-tak-server",
-    "url": "https://github.com/huaweicloud-samples/government-tak-server"
-   }
-  },
-  {
-   "key": "joshuafuller/dronecot",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-09-05T00:40:31Z",
-    "description": "DroneCOT is software for monitoring and analyzing Direct Remote Identification (DRI), Remote ID (RID) or Open Drone ID (ODID) broadcasts from Uncrewed Aircraft (UA) via the Team Awareness Kit (TAK) ecosystem of products.",
-    "stars": "4",
-    "text": "joshuafuller/dronecot",
-    "title": "joshuafuller/dronecot",
-    "url": "https://github.com/joshuafuller/dronecot"
-   }
-  },
-  {
-   "key": "valmojr/Loki",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-08-24T20:34:59Z",
-    "description": "Simulation Suit for Team Awareness Kit environments",
-    "stars": "0",
-    "text": "valmojr/Loki",
-    "title": "valmojr/Loki",
-    "url": "https://github.com/valmojr/Loki"
-   }
-  },
-  {
-   "key": "copyleftdev/tak-rs",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-07-19T19:11:47Z",
-    "description": "High-performance Rust kernel for the TAK (Team Awareness Kit) ecosystem — drop-in replacement for the messaging core of the Java TAK Server. Cursor-on-Target (CoT) over mTLS, single-node firehose at 10k+ concurrent clients. Compatible with ATAK, iTAK, WinTAK.",
-    "stars": "6",
-    "text": "copyleftdev/tak-rs",
-    "title": "copyleftdev/tak-rs",
-    "url": "https://github.com/copyleftdev/tak-rs"
-   }
-  },
-  {
-   "key": "SauceTaster/TAK-ATK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-06-20T23:51:04Z",
-    "description": "AI Generated: Defensive, detection-first research catalog of post-compromise TAK (Team Awareness Kit) misuse — civilian-scope, assume-breach, with conceptual detections.",
-    "stars": "0",
-    "text": "SauceTaster/TAK-ATK",
-    "title": "SauceTaster/TAK-ATK",
-    "url": "https://github.com/SauceTaster/TAK-ATK"
-   }
-  },
-  {
-   "key": "coreywagehoft/go-tak",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-04-23T23:15:36Z",
-    "description": "Go package for Team Awareness Kit (TAK) integration",
-    "stars": "1",
-    "text": "coreywagehoft/go-tak",
-    "title": "coreywagehoft/go-tak",
-    "url": "https://github.com/coreywagehoft/go-tak"
-   }
-  },
-  {
-   "key": "veil-protocol/BTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-03-27T20:59:20Z",
-    "description": "BTAK or Blue Team Awareness Kit is a mapping product aimed to provide realtime insight similar to global attack maps but at the network level",
-    "stars": "1",
-    "text": "veil-protocol/BTAK",
-    "title": "veil-protocol/BTAK",
-    "url": "https://github.com/veil-protocol/BTAK"
-   }
-  },
-  {
-   "key": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-03-26T22:29:34Z",
-    "description": "RTAK V2 brings the decentralized versatility of the Reticulum Network Stack to the Android Team Awareness Kit by serving as a bridge between it and RNS' secure heterogenous mesh networking stack.",
-    "stars": "15",
-    "text": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-    "title": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
-    "url": "https://github.com/C2A2-at-Florida-Atlantic-University/RTAK-V2"
-   }
-  },
-  {
-   "key": "xuha233/project-team-kit",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-02-23T19:13:35Z",
-    "description": "A complete, context-aware project handoff and 4-member AI agent team collaboration system with MCP-like interface",
-    "stars": "0",
-    "text": "xuha233/project-team-kit",
-    "title": "xuha233/project-team-kit",
-    "url": "https://github.com/xuha233/project-team-kit"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTakServer",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-10-29T11:52:00Z",
-    "description": "Situational Awareness Server compatible with TAK clients",
-    "stars": "970",
-    "text": "FreeTAKTeam/FreeTakServer",
-    "title": "FreeTAKTeam/FreeTakServer",
-    "url": "https://github.com/FreeTAKTeam/FreeTakServer"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/UI",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2025-05-30T12:09:19Z",
-    "description": "FreeTAKServer Web User Interface project",
-    "stars": "41",
-    "text": "FreeTAKTeam/UI",
-    "title": "FreeTAKTeam/UI",
-    "url": "https://github.com/FreeTAKTeam/UI"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKServer-User-Docs",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2025-09-22T00:48:17Z",
-    "description": "FreeTAKServer documentation for end users",
-    "stars": "82",
-    "text": "FreeTAKTeam/FreeTAKServer-User-Docs",
-    "title": "FreeTAKTeam/FreeTAKServer-User-Docs",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-User-Docs"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKServer-Simulator",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2021-02-02T23:33:09Z",
-    "description": "Tool for Simulating moving objects in ATAK",
-    "stars": "15",
-    "text": "FreeTAKTeam/FreeTAKServer-Simulator",
-    "title": "FreeTAKTeam/FreeTAKServer-Simulator",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-Simulator"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2021-01-29T12:18:29Z",
-    "description": "Web App example for FreeTAKServer-Simulator",
-    "stars": "4",
-    "text": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
-    "title": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-Simulator-UI-Example"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/openTAKpickList",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2022-08-06T13:17:21Z",
-    "description": "a list of hardware and software to be used in conjunction with ATAK platform",
-    "stars": "308",
-    "text": "FreeTAKTeam/openTAKpickList",
-    "title": "FreeTAKTeam/openTAKpickList",
-    "url": "https://github.com/FreeTAKTeam/openTAKpickList"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2023-05-08T12:34:35Z",
-    "description": "the FreeTAKHub is a component to integrate FreeTAKServer with other systems. It's based on Node Red.",
-    "stars": "26",
-    "text": "FreeTAKTeam/FreeTAKHub",
-    "title": "FreeTAKTeam/FreeTAKHub",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKUAS",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2022-11-06T13:11:28Z",
-    "description": "DJI drone flying app with integrations for FreeTAKServer. Looking for a maitainer!",
-    "stars": "131",
-    "text": "FreeTAKTeam/FreeTAKUAS",
-    "title": "FreeTAKTeam/FreeTAKUAS",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKUAS"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/rtsp-simple-server",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2021-07-04T00:18:22Z",
-    "description": "ready-to-use RTSP / RTMP / HLS server and proxy that allows to read, publish and proxy video and audio streams",
-    "stars": "4",
-    "text": "FreeTAKTeam/rtsp-simple-server",
-    "title": "FreeTAKTeam/rtsp-simple-server",
-    "url": "https://github.com/FreeTAKTeam/rtsp-simple-server"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub-Installation",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2025-02-04T19:39:23Z",
-    "description": "this repository contains the Ansible code that is used by the ZeroTouch installer",
-    "stars": "44",
-    "text": "FreeTAKTeam/FreeTAKHub-Installation",
-    "title": "FreeTAKTeam/FreeTAKHub-Installation",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub-Installation"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub-Webmap",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-10-17T17:13:39Z",
-    "description": "a webmap that can show and create messages for FreeTAKServer",
-    "stars": "5",
-    "text": "FreeTAKTeam/FreeTAKHub-Webmap",
-    "title": "FreeTAKTeam/FreeTAKHub-Webmap",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub-Webmap"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2023-07-14T11:16:09Z",
-    "description": "Create a Salute report in FreeTAK Server",
-    "stars": "3",
-    "text": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
-    "title": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_Forms_SALUTE"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub_VideoChecker",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2023-06-25T20:46:05Z",
-    "description": "integrates the Media server with TAK server and connected clients",
-    "stars": "7",
-    "text": "FreeTAKTeam/FreeTAKHub_VideoChecker",
-    "title": "FreeTAKTeam/FreeTAKHub_VideoChecker",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_VideoChecker"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAK_Hub_Telegram",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2022-06-21T14:36:33Z",
-    "description": "TelegramTAK: Connects telegram to FTS ",
-    "stars": "7",
-    "text": "FreeTAKTeam/FreeTAK_Hub_Telegram",
-    "title": "FreeTAKTeam/FreeTAK_Hub_Telegram",
-    "url": "https://github.com/FreeTAKTeam/FreeTAK_Hub_Telegram"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/ansible-role-freetakserver",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2022-03-20T22:59:26Z",
-    "stars": "0",
-    "text": "FreeTAKTeam/ansible-role-freetakserver",
-    "title": "FreeTAKTeam/ansible-role-freetakserver",
-    "url": "https://github.com/FreeTAKTeam/ansible-role-freetakserver"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKMumla_Plugin",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-05-21T19:32:24Z",
-    "description": "A project that host a ATAK plugin that display a PPT button for Mumla Android ",
-    "stars": "32",
-    "text": "FreeTAKTeam/FreeTAKMumla_Plugin",
-    "title": "FreeTAKTeam/FreeTAKMumla_Plugin",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKMumla_Plugin"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKTeam.github.io",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-04-02T16:34:45Z",
-    "stars": "1",
-    "text": "FreeTAKTeam/FreeTAKTeam.github.io",
-    "title": "FreeTAKTeam/FreeTAKTeam.github.io",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKTeam.github.io"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/.github",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-12-08T14:04:24Z",
-    "stars": "0",
-    "text": "FreeTAKTeam/.github",
-    "title": "FreeTAKTeam/.github",
-    "url": "https://github.com/FreeTAKTeam/.github"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKTest",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-01-18T20:17:01Z",
-    "description": "this repository contains data and utilities to test TAK servers and clients",
-    "stars": "1",
-    "text": "FreeTAKTeam/FreeTAKTest",
-    "title": "FreeTAKTeam/FreeTAKTest",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKTest"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/Reticulum-Community-Hub",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-12-11T21:44:27Z",
-    "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
-    "stars": "116",
-    "text": "FreeTAKTeam/Reticulum-Community-Hub",
-    "title": "FreeTAKTeam/Reticulum-Community-Hub",
-    "url": "https://github.com/FreeTAKTeam/Reticulum-Community-Hub"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/Reticulum",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-10-17T12:33:44Z",
-    "description": "The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between.",
-    "stars": "0",
-    "text": "FreeTAKTeam/Reticulum",
-    "title": "FreeTAKTeam/Reticulum",
-    "url": "https://github.com/FreeTAKTeam/Reticulum"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/DOD_TAK_Server",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-09-08T22:25:38Z",
-    "description": "TAK Server",
-    "stars": "1",
-    "text": "FreeTAKTeam/DOD_TAK_Server",
-    "title": "FreeTAKTeam/DOD_TAK_Server",
-    "url": "https://github.com/FreeTAKTeam/DOD_TAK_Server"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2024-10-18T15:00:36Z",
-    "stars": "1",
-    "text": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
-    "title": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
-    "url": "https://github.com/FreeTAKTeam/AndroidTacticalAssaultKit-CIV"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/FreeTAKHub_meshtastic",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2025-02-02T20:34:54Z",
-    "description": "integration between FreeTAKServer and Meshtastic using MQTT and Node red ",
-    "stars": "15",
-    "text": "FreeTAKTeam/FreeTAKHub_meshtastic",
-    "title": "FreeTAKTeam/FreeTAKHub_meshtastic",
-    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_meshtastic"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/R3AKT",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-28T18:31:04Z",
-    "stars": "0",
-    "text": "FreeTAKTeam/R3AKT",
-    "title": "FreeTAKTeam/R3AKT",
-    "url": "https://github.com/FreeTAKTeam/R3AKT"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/LXMF-rs",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-12-10T15:45:24Z",
-    "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
-    "stars": "46",
-    "text": "FreeTAKTeam/LXMF-rs",
-    "title": "FreeTAKTeam/LXMF-rs",
-    "url": "https://github.com/FreeTAKTeam/LXMF-rs"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-02-15T15:33:46Z",
-    "stars": "21",
-    "text": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
-    "title": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
-    "url": "https://github.com/FreeTAKTeam/Reticulum_Meshtastic_Integration"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-02-16T17:47:11Z",
-    "description": "AsyncAPI-first Reticulum/LXMF framework in Rust",
-    "stars": "3",
-    "text": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
-    "title": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
-    "url": "https://github.com/FreeTAKTeam/Reticulum_AsyncAPI_rs"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-12-10T20:16:27Z",
-    "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
-    "stars": "37",
-    "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
-    "title": "FreeTAKTeam/reticulum_mobile_emergency_management",
-    "url": "https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/R3AKTClient",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-10-25T17:18:47Z",
-    "stars": "1",
-    "text": "FreeTAKTeam/R3AKTClient",
-    "title": "FreeTAKTeam/R3AKTClient",
-    "url": "https://github.com/FreeTAKTeam/R3AKTClient"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/rem-tactical-trex2",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-10-30T19:50:07Z",
-    "description": "REM Tactical Zepp OS watch face for Amazfit T-Rex 2 with live compass heading",
-    "stars": "0",
-    "text": "FreeTAKTeam/rem-tactical-trex2",
-    "title": "FreeTAKTeam/rem-tactical-trex2",
-    "url": "https://github.com/FreeTAKTeam/rem-tactical-trex2"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/ReticulumDistributedObject",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-19T13:35:27Z",
-    "stars": "1",
-    "text": "FreeTAKTeam/ReticulumDistributedObject",
-    "title": "FreeTAKTeam/ReticulumDistributedObject",
-    "url": "https://github.com/FreeTAKTeam/ReticulumDistributedObject"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/rreticulum-package-protocol",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-19T13:42:01Z",
-    "description": "Normative specification for the Reticulum Package Protocol",
-    "stars": "1",
-    "text": "FreeTAKTeam/rreticulum-package-protocol",
-    "title": "FreeTAKTeam/rreticulum-package-protocol",
-    "url": "https://github.com/FreeTAKTeam/rreticulum-package-protocol"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/YARA",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-12-08T20:36:00Z",
-    "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
-    "stars": "2",
-    "text": "FreeTAKTeam/YARA",
-    "title": "FreeTAKTeam/YARA",
-    "url": "https://github.com/FreeTAKTeam/YARA"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/atn-rangefinder",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-16T21:57:54Z",
-    "description": "ATN rangefinder protocol research, REM integration planning, and synthetic fixtures",
-    "stars": "0",
-    "text": "FreeTAKTeam/atn-rangefinder",
-    "title": "FreeTAKTeam/atn-rangefinder",
-    "url": "https://github.com/FreeTAKTeam/atn-rangefinder"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/r3akt-uas",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-23T17:32:23Z",
-    "description": "Independent R3AKT DJI flying application using shared Rust libraries, RCH telemetry, REM-compatible radar and markers, and separate video streaming.",
-    "stars": "0",
-    "text": "FreeTAKTeam/r3akt-uas",
-    "title": "FreeTAKTeam/r3akt-uas",
-    "url": "https://github.com/FreeTAKTeam/r3akt-uas"
-   }
-  },
-  {
-   "key": "FreeTAKTeam/sigil",
-   "source": "tak-freetak",
-   "fields": {
-    "date": "2026-11-25T19:21:18Z",
-    "description": "R3AKT Sigil: offline NFM voice transcription and BSS radio ID/position gateway for RCH over LXMF",
-    "stars": "0",
-    "text": "FreeTAKTeam/sigil",
-    "title": "FreeTAKTeam/sigil",
-    "url": "https://github.com/FreeTAKTeam/sigil"
-   }
-  },
   {
    "key": "tacticalfitnesshk/hk-cad-rfz-atak",
    "source": "tak-github",
@@ -1144,6 +348,802 @@
     "text": "takwerx/cloudtak-crosstak-plugin",
     "title": "takwerx/cloudtak-crosstak-plugin",
     "url": "https://github.com/takwerx/cloudtak-crosstak-plugin"
+   }
+  },
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-15T06:55:46Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
+   "key": "rixau/atak-reactive",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-14T00:47:24Z",
+    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
+    "stars": "3",
+    "text": "rixau/atak-reactive",
+    "title": "rixau/atak-reactive",
+    "url": "https://github.com/rixau/atak-reactive"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-Android",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-10T22:46:54Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
+    "stars": "24",
+    "text": "engindearing-projects/OmniTAK-Android",
+    "title": "engindearing-projects/OmniTAK-Android",
+    "url": "https://github.com/engindearing-projects/OmniTAK-Android"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-15T14:14:12Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "105",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "mattronix/FT-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-09T15:00:19Z",
+    "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
+    "stars": "1",
+    "text": "mattronix/FT-TAK",
+    "title": "mattronix/FT-TAK",
+    "url": "https://github.com/mattronix/FT-TAK"
+   }
+  },
+  {
+   "key": "engindearing-projects/OmniTAK-iOS",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-09T18:35:37Z",
+    "description": "Open-source TAK (Team Awareness Kit) client for iPhone and iPad. Swift + SwiftUI. Apache 2.0.",
+    "stars": "12",
+    "text": "engindearing-projects/OmniTAK-iOS",
+    "title": "engindearing-projects/OmniTAK-iOS",
+    "url": "https://github.com/engindearing-projects/OmniTAK-iOS"
+   }
+  },
+  {
+   "key": "trakbridge/trakbridge",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-08T23:42:31Z",
+    "description": "A comprehensive web application for bridging tracking devices and services to TAK (Team Awareness Kit) servers.",
+    "stars": "42",
+    "text": "trakbridge/trakbridge",
+    "title": "trakbridge/trakbridge",
+    "url": "https://github.com/trakbridge/trakbridge"
+   }
+  },
+  {
+   "key": "joshuafuller/SRTM2TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-08T07:55:05Z",
+    "description": "Progressive Web App to download and package SRTM elevation data for ATAK (Android Team Awareness Kit). Features offline caching, concurrent downloads, and automatic ZIP packaging for direct import into ATAK.",
+    "stars": "15",
+    "text": "joshuafuller/SRTM2TAK",
+    "title": "joshuafuller/SRTM2TAK",
+    "url": "https://github.com/joshuafuller/SRTM2TAK"
+   }
+  },
+  {
+   "key": "NorthXLabs/tak-stack",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-05T23:52:21Z",
+    "description": "Open source tooling and examples for the TAK (Team Awareness Kit) ecosystem, from Cursor on Target basics to a working TAK Server. Companion code for the NorthX Labs TAK article series: https://northxlabs.com/articles/tak/",
+    "stars": "2",
+    "text": "NorthXLabs/tak-stack",
+    "title": "NorthXLabs/tak-stack",
+    "url": "https://github.com/NorthXLabs/tak-stack"
+   }
+  },
+  {
+   "key": "ruishinor/CoRe-Awareness",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-01T11:52:33Z",
+    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
+    "stars": "0",
+    "text": "ruishinor/CoRe-Awareness",
+    "title": "ruishinor/CoRe-Awareness",
+    "url": "https://github.com/ruishinor/CoRe-Awareness"
+   }
+  },
+  {
+   "key": "TAK-NZ/tak-deploy",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-19T05:08:43Z",
+    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
+    "stars": "1",
+    "text": "TAK-NZ/tak-deploy",
+    "title": "TAK-NZ/tak-deploy",
+    "url": "https://github.com/TAK-NZ/tak-deploy"
+   }
+  },
+  {
+   "key": "m3lixir/minimum-viable-phishing-training",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-17T02:26:10Z",
+    "description": "A lightweight, open-source security awareness training kit for small teams, with practical phishing exercises and facilitator guidance.",
+    "stars": "0",
+    "text": "m3lixir/minimum-viable-phishing-training",
+    "title": "m3lixir/minimum-viable-phishing-training",
+    "url": "https://github.com/m3lixir/minimum-viable-phishing-training"
+   }
+  },
+  {
+   "key": "DByte308/AirTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-11T09:30:57Z",
+    "description": "Fork/mirror of https://git.crashcat.net/3phedra/AirTAK — Airsoft Team Awareness Kit (LoRa mesh firmware + Android app), GPL-3.0-or-later",
+    "stars": "1",
+    "text": "DByte308/AirTAK",
+    "title": "DByte308/AirTAK",
+    "url": "https://github.com/DByte308/AirTAK"
+   }
+  },
+  {
+   "key": "microtak/microtak-server",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-10T19:58:30Z",
+    "description": "A lightweight, mesh-federated TAK (Team Awareness Kit) server written in Rust",
+    "stars": "2",
+    "text": "microtak/microtak-server",
+    "title": "microtak/microtak-server",
+    "url": "https://github.com/microtak/microtak-server"
+   }
+  },
+  {
+   "key": "snstac/pytak",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-11-02T04:38:31Z",
+    "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
+    "stars": "260",
+    "text": "snstac/pytak",
+    "title": "snstac/pytak",
+    "url": "https://github.com/snstac/pytak"
+   }
+  },
+  {
+   "key": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-10-26T04:06:37Z",
+    "description": "Zero-dependency LLM red-team scanner: 24 attack probes across 9 classes (44/20 in PRO), honest refusal-aware verdicts, Markdown report, x402 USDC + Nano paid tiers",
+    "stars": "0",
+    "text": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
+    "title": "manhliemcn4euwlu-source/llm-red-team-starter-kit",
+    "url": "https://github.com/manhliemcn4euwlu-source/llm-red-team-starter-kit"
+   }
+  },
+  {
+   "key": "flighttactics/SwiftTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-10-14T05:26:06Z",
+    "description": "SwiftTAK (Team Awareness Kit) is a Swift Package for exchanging information with TAK Products",
+    "stars": "31",
+    "text": "flighttactics/SwiftTAK",
+    "title": "flighttactics/SwiftTAK",
+    "url": "https://github.com/flighttactics/SwiftTAK"
+   }
+  },
+  {
+   "key": "yanxiang223/government-tak-server",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-10-13T07:28:42Z",
+    "description": "This solution demonstrates how to deploy a serverless TAK Server (Team Awareness Kit) on Huawei Cloud, achieving high availability, auto-scaling, and cost-optimized collaboration platform.",
+    "stars": "1",
+    "text": "yanxiang223/government-tak-server",
+    "title": "yanxiang223/government-tak-server",
+    "url": "https://github.com/yanxiang223/government-tak-server"
+   }
+  },
+  {
+   "key": "Exonical/tak-rs",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-10-04T20:50:17Z",
+    "description": "Rust implementation of Team Awareness Kit",
+    "stars": "0",
+    "text": "Exonical/tak-rs",
+    "title": "Exonical/tak-rs",
+    "url": "https://github.com/Exonical/tak-rs"
+   }
+  },
+  {
+   "key": "hkaanturgut/spec-kit-fleetwise",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-09-30T20:59:01Z",
+    "description": "Spec-driven development with GitHub Spec Kit on a brownfield .NET app: live demo, team playbook and a state-aware workflow.",
+    "stars": "0",
+    "text": "hkaanturgut/spec-kit-fleetwise",
+    "title": "hkaanturgut/spec-kit-fleetwise",
+    "url": "https://github.com/hkaanturgut/spec-kit-fleetwise"
+   }
+  },
+  {
+   "key": "huaweicloud-samples/government-tak-server",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-09-09T09:29:33Z",
+    "description": "This solution demonstrates how to deploy a serverless TAK Server (Team Awareness Kit) on Huawei Cloud, achieving high availability, auto-scaling, and cost-optimized collaboration platform.",
+    "stars": "0",
+    "text": "huaweicloud-samples/government-tak-server",
+    "title": "huaweicloud-samples/government-tak-server",
+    "url": "https://github.com/huaweicloud-samples/government-tak-server"
+   }
+  },
+  {
+   "key": "joshuafuller/dronecot",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-09-05T00:40:31Z",
+    "description": "DroneCOT is software for monitoring and analyzing Direct Remote Identification (DRI), Remote ID (RID) or Open Drone ID (ODID) broadcasts from Uncrewed Aircraft (UA) via the Team Awareness Kit (TAK) ecosystem of products.",
+    "stars": "4",
+    "text": "joshuafuller/dronecot",
+    "title": "joshuafuller/dronecot",
+    "url": "https://github.com/joshuafuller/dronecot"
+   }
+  },
+  {
+   "key": "valmojr/Loki",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-08-24T20:34:59Z",
+    "description": "Simulation Suit for Team Awareness Kit environments",
+    "stars": "0",
+    "text": "valmojr/Loki",
+    "title": "valmojr/Loki",
+    "url": "https://github.com/valmojr/Loki"
+   }
+  },
+  {
+   "key": "copyleftdev/tak-rs",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-07-19T19:11:47Z",
+    "description": "High-performance Rust kernel for the TAK (Team Awareness Kit) ecosystem — drop-in replacement for the messaging core of the Java TAK Server. Cursor-on-Target (CoT) over mTLS, single-node firehose at 10k+ concurrent clients. Compatible with ATAK, iTAK, WinTAK.",
+    "stars": "6",
+    "text": "copyleftdev/tak-rs",
+    "title": "copyleftdev/tak-rs",
+    "url": "https://github.com/copyleftdev/tak-rs"
+   }
+  },
+  {
+   "key": "SauceTaster/TAK-ATK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-06-20T23:51:04Z",
+    "description": "AI Generated: Defensive, detection-first research catalog of post-compromise TAK (Team Awareness Kit) misuse — civilian-scope, assume-breach, with conceptual detections.",
+    "stars": "0",
+    "text": "SauceTaster/TAK-ATK",
+    "title": "SauceTaster/TAK-ATK",
+    "url": "https://github.com/SauceTaster/TAK-ATK"
+   }
+  },
+  {
+   "key": "coreywagehoft/go-tak",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-04-23T23:15:36Z",
+    "description": "Go package for Team Awareness Kit (TAK) integration",
+    "stars": "1",
+    "text": "coreywagehoft/go-tak",
+    "title": "coreywagehoft/go-tak",
+    "url": "https://github.com/coreywagehoft/go-tak"
+   }
+  },
+  {
+   "key": "veil-protocol/BTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-03-27T20:59:20Z",
+    "description": "BTAK or Blue Team Awareness Kit is a mapping product aimed to provide realtime insight similar to global attack maps but at the network level",
+    "stars": "1",
+    "text": "veil-protocol/BTAK",
+    "title": "veil-protocol/BTAK",
+    "url": "https://github.com/veil-protocol/BTAK"
+   }
+  },
+  {
+   "key": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-03-26T22:29:34Z",
+    "description": "RTAK V2 brings the decentralized versatility of the Reticulum Network Stack to the Android Team Awareness Kit by serving as a bridge between it and RNS' secure heterogenous mesh networking stack.",
+    "stars": "15",
+    "text": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+    "title": "C2A2-at-Florida-Atlantic-University/RTAK-V2",
+    "url": "https://github.com/C2A2-at-Florida-Atlantic-University/RTAK-V2"
+   }
+  },
+  {
+   "key": "xuha233/project-team-kit",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-02-23T19:13:35Z",
+    "description": "A complete, context-aware project handoff and 4-member AI agent team collaboration system with MCP-like interface",
+    "stars": "0",
+    "text": "xuha233/project-team-kit",
+    "title": "xuha233/project-team-kit",
+    "url": "https://github.com/xuha233/project-team-kit"
+   }
+  },
+  {
+   "key": "5hay196/reticulum-atak-tango",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-02-23T00:45:51Z",
+    "description": "Reticulum mesh networking integration with ATAK (Android Team Awareness Kit) and Project Tango devices — hardware compatibility, CoT bridging, plugin architecture, and 3D sensor fusion for off-grid situational awareness.",
+    "stars": "2",
+    "text": "5hay196/reticulum-atak-tango",
+    "title": "5hay196/reticulum-atak-tango",
+    "url": "https://github.com/5hay196/reticulum-atak-tango"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTakServer",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-10-29T11:52:00Z",
+    "description": "Situational Awareness Server compatible with TAK clients",
+    "stars": "970",
+    "text": "FreeTAKTeam/FreeTakServer",
+    "title": "FreeTAKTeam/FreeTakServer",
+    "url": "https://github.com/FreeTAKTeam/FreeTakServer"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/UI",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2025-05-30T12:09:19Z",
+    "description": "FreeTAKServer Web User Interface project",
+    "stars": "41",
+    "text": "FreeTAKTeam/UI",
+    "title": "FreeTAKTeam/UI",
+    "url": "https://github.com/FreeTAKTeam/UI"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKServer-User-Docs",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2025-09-22T00:48:17Z",
+    "description": "FreeTAKServer documentation for end users",
+    "stars": "82",
+    "text": "FreeTAKTeam/FreeTAKServer-User-Docs",
+    "title": "FreeTAKTeam/FreeTAKServer-User-Docs",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-User-Docs"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKServer-Simulator",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2021-02-02T23:33:09Z",
+    "description": "Tool for Simulating moving objects in ATAK",
+    "stars": "15",
+    "text": "FreeTAKTeam/FreeTAKServer-Simulator",
+    "title": "FreeTAKTeam/FreeTAKServer-Simulator",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-Simulator"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2021-01-29T12:18:29Z",
+    "description": "Web App example for FreeTAKServer-Simulator",
+    "stars": "4",
+    "text": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
+    "title": "FreeTAKTeam/FreeTAKServer-Simulator-UI-Example",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKServer-Simulator-UI-Example"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/openTAKpickList",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2022-08-06T13:17:21Z",
+    "description": "a list of hardware and software to be used in conjunction with ATAK platform",
+    "stars": "308",
+    "text": "FreeTAKTeam/openTAKpickList",
+    "title": "FreeTAKTeam/openTAKpickList",
+    "url": "https://github.com/FreeTAKTeam/openTAKpickList"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2023-05-08T12:34:35Z",
+    "description": "the FreeTAKHub is a component to integrate FreeTAKServer with other systems. It's based on Node Red.",
+    "stars": "26",
+    "text": "FreeTAKTeam/FreeTAKHub",
+    "title": "FreeTAKTeam/FreeTAKHub",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKUAS",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2022-11-06T13:11:28Z",
+    "description": "DJI drone flying app with integrations for FreeTAKServer. Looking for a maitainer!",
+    "stars": "131",
+    "text": "FreeTAKTeam/FreeTAKUAS",
+    "title": "FreeTAKTeam/FreeTAKUAS",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKUAS"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/rtsp-simple-server",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2021-07-04T00:18:22Z",
+    "description": "ready-to-use RTSP / RTMP / HLS server and proxy that allows to read, publish and proxy video and audio streams",
+    "stars": "4",
+    "text": "FreeTAKTeam/rtsp-simple-server",
+    "title": "FreeTAKTeam/rtsp-simple-server",
+    "url": "https://github.com/FreeTAKTeam/rtsp-simple-server"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub-Installation",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2025-02-04T19:39:23Z",
+    "description": "this repository contains the Ansible code that is used by the ZeroTouch installer",
+    "stars": "44",
+    "text": "FreeTAKTeam/FreeTAKHub-Installation",
+    "title": "FreeTAKTeam/FreeTAKHub-Installation",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub-Installation"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub-Webmap",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-10-17T17:13:39Z",
+    "description": "a webmap that can show and create messages for FreeTAKServer",
+    "stars": "5",
+    "text": "FreeTAKTeam/FreeTAKHub-Webmap",
+    "title": "FreeTAKTeam/FreeTAKHub-Webmap",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub-Webmap"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2023-07-14T11:16:09Z",
+    "description": "Create a Salute report in FreeTAK Server",
+    "stars": "3",
+    "text": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
+    "title": "FreeTAKTeam/FreeTAKHub_Forms_SALUTE",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_Forms_SALUTE"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub_VideoChecker",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2023-06-25T20:46:05Z",
+    "description": "integrates the Media server with TAK server and connected clients",
+    "stars": "7",
+    "text": "FreeTAKTeam/FreeTAKHub_VideoChecker",
+    "title": "FreeTAKTeam/FreeTAKHub_VideoChecker",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_VideoChecker"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAK_Hub_Telegram",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2022-06-21T14:36:33Z",
+    "description": "TelegramTAK: Connects telegram to FTS ",
+    "stars": "7",
+    "text": "FreeTAKTeam/FreeTAK_Hub_Telegram",
+    "title": "FreeTAKTeam/FreeTAK_Hub_Telegram",
+    "url": "https://github.com/FreeTAKTeam/FreeTAK_Hub_Telegram"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/ansible-role-freetakserver",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2022-03-20T22:59:26Z",
+    "stars": "0",
+    "text": "FreeTAKTeam/ansible-role-freetakserver",
+    "title": "FreeTAKTeam/ansible-role-freetakserver",
+    "url": "https://github.com/FreeTAKTeam/ansible-role-freetakserver"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKMumla_Plugin",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-05-21T19:32:24Z",
+    "description": "A project that host a ATAK plugin that display a PPT button for Mumla Android ",
+    "stars": "32",
+    "text": "FreeTAKTeam/FreeTAKMumla_Plugin",
+    "title": "FreeTAKTeam/FreeTAKMumla_Plugin",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKMumla_Plugin"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKTeam.github.io",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-04-02T16:34:45Z",
+    "stars": "1",
+    "text": "FreeTAKTeam/FreeTAKTeam.github.io",
+    "title": "FreeTAKTeam/FreeTAKTeam.github.io",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKTeam.github.io"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/.github",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-08T14:04:24Z",
+    "stars": "0",
+    "text": "FreeTAKTeam/.github",
+    "title": "FreeTAKTeam/.github",
+    "url": "https://github.com/FreeTAKTeam/.github"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKTest",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-01-18T20:17:01Z",
+    "description": "this repository contains data and utilities to test TAK servers and clients",
+    "stars": "1",
+    "text": "FreeTAKTeam/FreeTAKTest",
+    "title": "FreeTAKTeam/FreeTAKTest",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKTest"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/Reticulum-Community-Hub",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-11T21:44:27Z",
+    "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
+    "stars": "116",
+    "text": "FreeTAKTeam/Reticulum-Community-Hub",
+    "title": "FreeTAKTeam/Reticulum-Community-Hub",
+    "url": "https://github.com/FreeTAKTeam/Reticulum-Community-Hub"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/Reticulum",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-10-17T12:33:44Z",
+    "description": "The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between.",
+    "stars": "0",
+    "text": "FreeTAKTeam/Reticulum",
+    "title": "FreeTAKTeam/Reticulum",
+    "url": "https://github.com/FreeTAKTeam/Reticulum"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/DOD_TAK_Server",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-09-08T22:25:38Z",
+    "description": "TAK Server",
+    "stars": "1",
+    "text": "FreeTAKTeam/DOD_TAK_Server",
+    "title": "FreeTAKTeam/DOD_TAK_Server",
+    "url": "https://github.com/FreeTAKTeam/DOD_TAK_Server"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2024-10-18T15:00:36Z",
+    "stars": "1",
+    "text": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
+    "title": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
+    "url": "https://github.com/FreeTAKTeam/AndroidTacticalAssaultKit-CIV"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/FreeTAKHub_meshtastic",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2025-02-02T20:34:54Z",
+    "description": "integration between FreeTAKServer and Meshtastic using MQTT and Node red ",
+    "stars": "15",
+    "text": "FreeTAKTeam/FreeTAKHub_meshtastic",
+    "title": "FreeTAKTeam/FreeTAKHub_meshtastic",
+    "url": "https://github.com/FreeTAKTeam/FreeTAKHub_meshtastic"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/R3AKT",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-28T18:31:04Z",
+    "stars": "0",
+    "text": "FreeTAKTeam/R3AKT",
+    "title": "FreeTAKTeam/R3AKT",
+    "url": "https://github.com/FreeTAKTeam/R3AKT"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/LXMF-rs",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-15T13:26:34Z",
+    "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
+    "stars": "46",
+    "text": "FreeTAKTeam/LXMF-rs",
+    "title": "FreeTAKTeam/LXMF-rs",
+    "url": "https://github.com/FreeTAKTeam/LXMF-rs"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-02-15T15:33:46Z",
+    "stars": "21",
+    "text": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
+    "title": "FreeTAKTeam/Reticulum_Meshtastic_Integration",
+    "url": "https://github.com/FreeTAKTeam/Reticulum_Meshtastic_Integration"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-02-16T17:47:11Z",
+    "description": "AsyncAPI-first Reticulum/LXMF framework in Rust",
+    "stars": "3",
+    "text": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
+    "title": "FreeTAKTeam/Reticulum_AsyncAPI_rs",
+    "url": "https://github.com/FreeTAKTeam/Reticulum_AsyncAPI_rs"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-10T20:16:27Z",
+    "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
+    "stars": "37",
+    "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
+    "title": "FreeTAKTeam/reticulum_mobile_emergency_management",
+    "url": "https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/R3AKTClient",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-10-25T17:18:47Z",
+    "stars": "1",
+    "text": "FreeTAKTeam/R3AKTClient",
+    "title": "FreeTAKTeam/R3AKTClient",
+    "url": "https://github.com/FreeTAKTeam/R3AKTClient"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/rem-tactical-trex2",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-10-30T19:50:07Z",
+    "description": "REM Tactical Zepp OS watch face for Amazfit T-Rex 2 with live compass heading",
+    "stars": "0",
+    "text": "FreeTAKTeam/rem-tactical-trex2",
+    "title": "FreeTAKTeam/rem-tactical-trex2",
+    "url": "https://github.com/FreeTAKTeam/rem-tactical-trex2"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/ReticulumDistributedObject",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-19T13:35:27Z",
+    "stars": "1",
+    "text": "FreeTAKTeam/ReticulumDistributedObject",
+    "title": "FreeTAKTeam/ReticulumDistributedObject",
+    "url": "https://github.com/FreeTAKTeam/ReticulumDistributedObject"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/rreticulum-package-protocol",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-19T13:42:01Z",
+    "description": "Normative specification for the Reticulum Package Protocol",
+    "stars": "1",
+    "text": "FreeTAKTeam/rreticulum-package-protocol",
+    "title": "FreeTAKTeam/rreticulum-package-protocol",
+    "url": "https://github.com/FreeTAKTeam/rreticulum-package-protocol"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/YARA",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-08T20:36:00Z",
+    "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
+    "stars": "2",
+    "text": "FreeTAKTeam/YARA",
+    "title": "FreeTAKTeam/YARA",
+    "url": "https://github.com/FreeTAKTeam/YARA"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/atn-rangefinder",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-16T21:57:54Z",
+    "description": "ATN rangefinder protocol research, REM integration planning, and synthetic fixtures",
+    "stars": "0",
+    "text": "FreeTAKTeam/atn-rangefinder",
+    "title": "FreeTAKTeam/atn-rangefinder",
+    "url": "https://github.com/FreeTAKTeam/atn-rangefinder"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/r3akt-uas",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-23T17:32:23Z",
+    "description": "Independent R3AKT DJI flying application using shared Rust libraries, RCH telemetry, REM-compatible radar and markers, and separate video streaming.",
+    "stars": "0",
+    "text": "FreeTAKTeam/r3akt-uas",
+    "title": "FreeTAKTeam/r3akt-uas",
+    "url": "https://github.com/FreeTAKTeam/r3akt-uas"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/sigil",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-11-25T19:21:18Z",
+    "description": "R3AKT Sigil: offline NFM voice transcription and BSS radio ID/position gateway for RCH over LXMF",
+    "stars": "0",
+    "text": "FreeTAKTeam/sigil",
+    "title": "FreeTAKTeam/sigil",
+    "url": "https://github.com/FreeTAKTeam/sigil"
    }
   },
   {
