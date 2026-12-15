@@ -1,9 +1,21 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-14T08:18:04Z",
+ "fetched_at": "2026-12-15T01:58:42Z",
  "schema_version": 1,
  "records": [
+  {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-15T01:05:27Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
   {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
@@ -29,24 +41,12 @@
    }
   },
   {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-12T04:24:41Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
    "key": "engindearing-projects/OmniTAK-Android",
    "source": "tak-cot",
    "fields": {
     "date": "2026-12-10T22:46:54Z",
     "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
-    "stars": "25",
+    "stars": "24",
     "text": "engindearing-projects/OmniTAK-Android",
     "title": "engindearing-projects/OmniTAK-Android",
     "url": "https://github.com/engindearing-projects/OmniTAK-Android"
@@ -56,7 +56,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-14T08:16:24Z",
+    "date": "2026-12-15T01:16:56Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -125,6 +125,18 @@
    }
   },
   {
+   "key": "ruishinor/CoRe-Awareness",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-01T11:52:33Z",
+    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
+    "stars": "0",
+    "text": "ruishinor/CoRe-Awareness",
+    "title": "ruishinor/CoRe-Awareness",
+    "url": "https://github.com/ruishinor/CoRe-Awareness"
+   }
+  },
+  {
    "key": "TAK-NZ/tak-deploy",
    "source": "tak-cot",
    "fields": {
@@ -178,7 +190,7 @@
    "fields": {
     "date": "2026-11-02T04:38:31Z",
     "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
-    "stars": "262",
+    "stars": "260",
     "text": "snstac/pytak",
     "title": "snstac/pytak",
     "url": "https://github.com/snstac/pytak"
@@ -350,18 +362,6 @@
     "text": "xuha233/project-team-kit",
     "title": "xuha233/project-team-kit",
     "url": "https://github.com/xuha233/project-team-kit"
-   }
-  },
-  {
-   "key": "5hay196/reticulum-atak-tango",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-02-23T00:45:51Z",
-    "description": "Reticulum mesh networking integration with ATAK (Android Team Awareness Kit) and Project Tango devices — hardware compatibility, CoT bridging, plugin architecture, and 3D sensor fusion for off-grid situational awareness.",
-    "stars": "2",
-    "text": "5hay196/reticulum-atak-tango",
-    "title": "5hay196/reticulum-atak-tango",
-    "url": "https://github.com/5hay196/reticulum-atak-tango"
    }
   },
   {
@@ -630,7 +630,7 @@
    "source": "tak-freetak",
    "fields": {
     "date": "2024-10-18T15:00:36Z",
-    "stars": "2",
+    "stars": "1",
     "text": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
     "title": "FreeTAKTeam/AndroidTacticalAssaultKit-CIV",
     "url": "https://github.com/FreeTAKTeam/AndroidTacticalAssaultKit-CIV"
@@ -642,7 +642,7 @@
    "fields": {
     "date": "2025-02-02T20:34:54Z",
     "description": "integration between FreeTAKServer and Meshtastic using MQTT and Node red ",
-    "stars": "16",
+    "stars": "15",
     "text": "FreeTAKTeam/FreeTAKHub_meshtastic",
     "title": "FreeTAKTeam/FreeTAKHub_meshtastic",
     "url": "https://github.com/FreeTAKTeam/FreeTAKHub_meshtastic"
@@ -700,7 +700,7 @@
    "fields": {
     "date": "2026-12-10T20:16:27Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
-    "stars": "38",
+    "stars": "37",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "title": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "url": "https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management"
@@ -801,10 +801,58 @@
    }
   },
   {
+   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T23:02:21Z",
+    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
+   }
+  },
+  {
+   "key": "takwerx/atak-plugins",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T23:45:14Z",
+    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
+    "stars": "9",
+    "text": "takwerx/atak-plugins",
+    "title": "takwerx/atak-plugins",
+    "url": "https://github.com/takwerx/atak-plugins"
+   }
+  },
+  {
+   "key": "aegorsuch/atak-plugin-weartak-companion",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T20:17:51Z",
+    "description": "Public mirror of TAK.gov atak-plugin-weartak-companion",
+    "stars": "4",
+    "text": "aegorsuch/atak-plugin-weartak-companion",
+    "title": "aegorsuch/atak-plugin-weartak-companion",
+    "url": "https://github.com/aegorsuch/atak-plugin-weartak-companion"
+   }
+  },
+  {
+   "key": "tacticalfitnesshk/hk-drone-map-atak",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-14T17:51:11Z",
+    "description": "HK Drone Map ATAK-CIV 5.7.0 plugin (CAD RFZ + 2.5km Prohibition Geofence, Helipads KML, Overhead Cables/Towers, Paragliding Areas, HKO Sunrise/Sunset), MacBook browser preview \u0026 daily synced databases",
+    "stars": "0",
+    "text": "tacticalfitnesshk/hk-drone-map-atak",
+    "title": "tacticalfitnesshk/hk-drone-map-atak",
+    "url": "https://github.com/tacticalfitnesshk/hk-drone-map-atak"
+   }
+  },
+  {
    "key": "ksk-lizdeika/lss-atak-plugins",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-14T08:08:57Z",
+    "date": "2026-12-14T13:49:42Z",
     "description": "ATAK plugins for LSS",
     "stars": "0",
     "text": "ksk-lizdeika/lss-atak-plugins",
@@ -849,18 +897,6 @@
    }
   },
   {
-   "key": "tacticalfitnesshk/hk-cad-rfz-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-13T22:52:49Z",
-    "description": "Daily Hong Kong CAD eSUA RFZ/AZ KML/KMZ sync via GitHub Actions + ATAK Data Package \u0026 ATAK-CIV 5.x Kotlin plugin",
-    "stars": "0",
-    "text": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "title": "tacticalfitnesshk/hk-cad-rfz-atak",
-    "url": "https://github.com/tacticalfitnesshk/hk-cad-rfz-atak"
-   }
-  },
-  {
    "key": "GUMMIIII/takserver_ota",
    "source": "tak-github",
    "fields": {
@@ -882,18 +918,6 @@
     "text": "besteffortdev/openfire-SAMessage",
     "title": "besteffortdev/openfire-SAMessage",
     "url": "https://github.com/besteffortdev/openfire-SAMessage"
-   }
-  },
-  {
-   "key": "tacticalfitnesshk/hk-drone-map-atak",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-13T17:26:26Z",
-    "description": "HK Drone Map ATAK-CIV 5.7.0 plugin (CAD RFZ + 2.5km Prohibition Geofence, Helipads KML, Overhead Cables/Towers, Paragliding Areas, HKO Sunrise/Sunset), MacBook browser preview \u0026 daily synced databases",
-    "stars": "0",
-    "text": "tacticalfitnesshk/hk-drone-map-atak",
-    "title": "tacticalfitnesshk/hk-drone-map-atak",
-    "url": "https://github.com/tacticalfitnesshk/hk-drone-map-atak"
    }
   },
   {
@@ -945,18 +969,6 @@
    }
   },
   {
-   "key": "aegorsuch/atak-plugin-weartak-companion",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-11T02:59:12Z",
-    "description": "Public mirror of TAK.gov atak-plugin-weartak-companion",
-    "stars": "4",
-    "text": "aegorsuch/atak-plugin-weartak-companion",
-    "title": "aegorsuch/atak-plugin-weartak-companion",
-    "url": "https://github.com/aegorsuch/atak-plugin-weartak-companion"
-   }
-  },
-  {
    "key": "Chicago-Offline/atak-transit",
    "source": "tak-github",
    "fields": {
@@ -972,7 +984,7 @@
    "key": "SyracuseUniversity/PET",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-10T20:14:00Z",
+    "date": "2026-12-14T21:05:30Z",
     "description": "Provable Evidence Tracing (PET): A two-part system, ATAK plugin plus ledger gateway, that fingerprints forestry supply chain data with SHA-256 and anchors it to a blockchain for tamper-evident chain of custody. Research prototype, Dynamic Sustainability Lab, Syracuse University.",
     "stars": "0",
     "text": "SyracuseUniversity/PET",
@@ -1018,12 +1030,24 @@
    "key": "sheldon-st/takdata",
    "source": "tak-github",
    "fields": {
-    "date": "2026-12-07T11:20:15Z",
+    "date": "2026-12-14T11:18:40Z",
     "description": "TAK Manager API — streams live ADS-B, AIS and synthetic tracks into a TAK Server as Cursor-on-Target. FastAPI + pytak, plugin-based.",
     "stars": "1",
     "text": "sheldon-st/takdata",
     "title": "sheldon-st/takdata",
     "url": "https://github.com/sheldon-st/takdata"
+   }
+  },
+  {
+   "key": "TX-TAK/TAK-XVoice",
+   "source": "tak-github",
+   "fields": {
+    "date": "2026-12-07T06:34:33Z",
+    "description": "ATAK voice plugin — Mumble + multicast bridge with hardware PTT integration, Bluetooth audio routing, and emergency UX",
+    "stars": "18",
+    "text": "TX-TAK/TAK-XVoice",
+    "title": "TX-TAK/TAK-XVoice",
+    "url": "https://github.com/TX-TAK/TAK-XVoice"
    }
   },
   {
@@ -1048,30 +1072,6 @@
     "text": "cfd2474/DriveTAK-issues",
     "title": "cfd2474/DriveTAK-issues",
     "url": "https://github.com/cfd2474/DriveTAK-issues"
-   }
-  },
-  {
-   "key": "TX-TAK/TAK-XVoice",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-07T06:34:33Z",
-    "description": "ATAK voice plugin — Mumble + multicast bridge with hardware PTT integration, Bluetooth audio routing, and emergency UX",
-    "stars": "19",
-    "text": "TX-TAK/TAK-XVoice",
-    "title": "TX-TAK/TAK-XVoice",
-    "url": "https://github.com/TX-TAK/TAK-XVoice"
-   }
-  },
-  {
-   "key": "takwerx/atak-plugins",
-   "source": "tak-github",
-   "fields": {
-    "date": "2026-12-09T06:00:19Z",
-    "description": "ATAK Plugins by takwerx — development workspace. Each plugin is published from its own repo (see README).",
-    "stars": "9",
-    "text": "takwerx/atak-plugins",
-    "title": "takwerx/atak-plugins",
-    "url": "https://github.com/takwerx/atak-plugins"
    }
   },
   {
