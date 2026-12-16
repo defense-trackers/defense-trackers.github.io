@@ -1,7 +1,7 @@
 {
  "source": "model-ops",
  "tracker": "model-ops",
- "fetched_at": "2026-12-16T02:25:08Z",
+ "fetched_at": "2026-12-16T08:50:49Z",
  "schema_version": 1,
  "records": [
   {
@@ -22,25 +22,12 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2022-03-02T23:29:04.000Z",
-    "downloads": "30770515",
+    "downloads": "30644381",
     "likes": "3814",
     "tags": "transformers, pytorch, tf, jax, tflite, rust, onnx, safetensors, gpt2, text-generation, exbert, en, doi:10.57967/hf/0039, license:mit, text-generation-inference, endpoints_compatible, deploy:azure, region:us",
     "text": "openai-community/gpt2",
     "title": "openai-community/gpt2",
     "url": "https://huggingface.co/openai-community/gpt2"
-   }
-  },
-  {
-   "key": "facebook/opt-125m",
-   "source": "model-ops-hf",
-   "fields": {
-    "date": "2022-05-11T08:25:17.000Z",
-    "downloads": "5511389",
-    "likes": "261",
-    "tags": "transformers, pytorch, tf, jax, opt, text-generation, en, arxiv:2205.01068, arxiv:2005.14165, license:other, text-generation-inference, deploy:azure, region:us",
-    "text": "facebook/opt-125m",
-    "title": "facebook/opt-125m",
-    "url": "https://huggingface.co/facebook/opt-125m"
    }
   },
   {
@@ -54,6 +41,19 @@
     "text": "openai/gpt-oss-20b",
     "title": "openai/gpt-oss-20b",
     "url": "https://huggingface.co/openai/gpt-oss-20b"
+   }
+  },
+  {
+   "key": "facebook/opt-125m",
+   "source": "model-ops-hf",
+   "fields": {
+    "date": "2022-05-11T08:25:17.000Z",
+    "downloads": "5429048",
+    "likes": "261",
+    "tags": "transformers, pytorch, tf, jax, opt, text-generation, en, arxiv:2205.01068, arxiv:2005.14165, license:other, text-generation-inference, deploy:azure, region:us",
+    "text": "facebook/opt-125m",
+    "title": "facebook/opt-125m",
+    "url": "https://huggingface.co/facebook/opt-125m"
    }
   },
   {
@@ -87,7 +87,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-07-18T08:56:00.000Z",
-    "downloads": "3453081",
+    "downloads": "3478640",
     "likes": "8413",
     "tags": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149, base_model:meta-llama/Llama-3.1-8B, base_model:finetune:meta-llama/Llama-3.1-8B, license:llama3.1, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
     "text": "meta-llama/Llama-3.1-8B-Instruct",
@@ -126,7 +126,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-03-04T18:03:06.000Z",
-    "downloads": "1922450",
+    "downloads": "1879328",
     "likes": "1445",
     "tags": "transformers, safetensors, moondream1, text-generation, image-text-to-text, custom_code, doi:10.57967/hf/6762, license:apache-2.0, eval-results, endpoints_compatible, region:us",
     "text": "vikhyatk/moondream2",
@@ -153,7 +153,7 @@
    "fields": {
     "date": "2025-08-04T22:33:06.000Z",
     "downloads": "1790644",
-    "likes": "5513",
+    "likes": "5515",
     "tags": "transformers, safetensors, gpt_oss, text-generation, vllm, conversational, arxiv:2508.10925, license:apache-2.0, eval-results, endpoints_compatible, 8-bit, mxfp4, deploy:sagemaker, deploy:azure, region:us",
     "text": "openai/gpt-oss-120b",
     "title": "openai/gpt-oss-120b",
@@ -217,7 +217,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-09-18T15:12:47.000Z",
-    "downloads": "1496403",
+    "downloads": "1514212",
     "likes": "2118",
     "tags": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149, arxiv:2405.16406, license:llama3.2, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
     "text": "meta-llama/Llama-3.2-1B-Instruct",
@@ -230,7 +230,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2022-03-02T23:29:04.000Z",
-    "downloads": "1326512",
+    "downloads": "1340217",
     "likes": "658",
     "tags": "transformers, pytorch, tf, jax, tflite, rust, coreml, safetensors, gpt2, text-generation, exbert, en, dataset:openwebtext, arxiv:1910.01108, arxiv:2201.08542, arxiv:2203.12574, arxiv:1910.09700, arxiv:1503.02531, license:apache-2.0, model-index, co2_eq_emissions, text-generation-inference, endpoints_compatible, deploy:azure, region:us",
     "text": "distilbert/distilgpt2",
@@ -239,11 +239,24 @@
    }
   },
   {
+   "key": "zai-org/GLM-5.2",
+   "source": "model-ops-hf",
+   "fields": {
+    "date": "2026-06-16T07:39:20.000Z",
+    "downloads": "1284432",
+    "likes": "5114",
+    "tags": "transformers, safetensors, glm_moe_dsa, text-generation, conversational, en, zh, arxiv:2602.15763, arxiv:2603.12201, license:mit, eval-results, endpoints_compatible, region:us",
+    "text": "zai-org/GLM-5.2",
+    "title": "zai-org/GLM-5.2",
+    "url": "https://huggingface.co/zai-org/GLM-5.2"
+   }
+  },
+  {
    "key": "openai-community/gpt2-large",
    "source": "model-ops-hf",
    "fields": {
     "date": "2022-03-02T23:29:04.000Z",
-    "downloads": "1290966",
+    "downloads": "1280346",
     "likes": "367",
     "tags": "transformers, pytorch, tf, jax, rust, onnx, safetensors, gpt2, text-generation, en, arxiv:1910.09700, license:mit, text-generation-inference, endpoints_compatible, deploy:azure, region:us",
     "text": "openai-community/gpt2-large",
@@ -252,24 +265,11 @@
    }
   },
   {
-   "key": "zai-org/GLM-5.2",
-   "source": "model-ops-hf",
-   "fields": {
-    "date": "2026-06-16T07:39:20.000Z",
-    "downloads": "1284432",
-    "likes": "5115",
-    "tags": "transformers, safetensors, glm_moe_dsa, text-generation, conversational, en, zh, arxiv:2602.15763, arxiv:2603.12201, license:mit, eval-results, endpoints_compatible, region:us",
-    "text": "zai-org/GLM-5.2",
-    "title": "zai-org/GLM-5.2",
-    "url": "https://huggingface.co/zai-org/GLM-5.2"
-   }
-  },
-  {
    "key": "HuggingFaceTB/SmolLM2-135M",
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-10-31T00:46:04.000Z",
-    "downloads": "1231719",
+    "downloads": "1244249",
     "likes": "283",
     "tags": "transformers, safetensors, llama, text-generation, en, arxiv:2502.02737, license:apache-2.0, eval-results, text-generation-inference, endpoints_compatible, deploy:azure, region:us",
     "text": "HuggingFaceTB/SmolLM2-135M",
@@ -295,8 +295,8 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-10-31T13:41:10.000Z",
-    "downloads": "1151815",
-    "likes": "483",
+    "downloads": "1159316",
+    "likes": "484",
     "tags": "transformers, tensorboard, onnx, safetensors, llama, text-generation, transformers.js, conversational, en, arxiv:2502.02737, base_model:HuggingFaceTB/SmolLM2-135M, base_model:quantized:HuggingFaceTB/SmolLM2-135M, license:apache-2.0, text-generation-inference, endpoints_compatible, region:us",
     "text": "HuggingFaceTB/SmolLM2-135M-Instruct",
     "title": "HuggingFaceTB/SmolLM2-135M-Instruct",
@@ -369,29 +369,29 @@
    }
   },
   {
-   "key": "sshleifer/tiny-gpt2",
-   "source": "model-ops-hf",
-   "fields": {
-    "date": "2022-03-02T23:29:05.000Z",
-    "downloads": "941332",
-    "likes": "38",
-    "tags": "transformers, pytorch, tf, jax, gpt2, text-generation, text-generation-inference, endpoints_compatible, region:us",
-    "text": "sshleifer/tiny-gpt2",
-    "title": "sshleifer/tiny-gpt2",
-    "url": "https://huggingface.co/sshleifer/tiny-gpt2"
-   }
-  },
-  {
    "key": "erwanf/gpt2-mini",
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-06-23T13:43:07.000Z",
-    "downloads": "908999",
+    "downloads": "959337",
     "likes": "8",
     "tags": "transformers, safetensors, gpt2, text-generation, en, dataset:Skylion007/openwebtext, license:mit, text-generation-inference, endpoints_compatible, region:us, deploy:azure",
     "text": "erwanf/gpt2-mini",
     "title": "erwanf/gpt2-mini",
     "url": "https://huggingface.co/erwanf/gpt2-mini"
+   }
+  },
+  {
+   "key": "sshleifer/tiny-gpt2",
+   "source": "model-ops-hf",
+   "fields": {
+    "date": "2022-03-02T23:29:05.000Z",
+    "downloads": "937138",
+    "likes": "38",
+    "tags": "transformers, pytorch, tf, jax, gpt2, text-generation, text-generation-inference, endpoints_compatible, region:us",
+    "text": "sshleifer/tiny-gpt2",
+    "title": "sshleifer/tiny-gpt2",
+    "url": "https://huggingface.co/sshleifer/tiny-gpt2"
    }
   },
   {
@@ -408,24 +408,11 @@
    }
   },
   {
-   "key": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
-   "source": "model-ops-hf",
-   "fields": {
-    "date": "2023-12-30T06:27:30.000Z",
-    "downloads": "887056",
-    "likes": "1935",
-    "tags": "transformers, safetensors, llama, text-generation, conversational, en, dataset:cerebras/SlimPajama-627B, dataset:bigcode/starcoderdata, dataset:HuggingFaceH4/ultrachat_200k, dataset:HuggingFaceH4/ultrafeedback_binarized, license:apache-2.0, text-generation-inference, endpoints_compatible, deploy:sagemaker, deploy:azure, region:us",
-    "text": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
-    "title": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
-    "url": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0"
-   }
-  },
-  {
    "key": "bigscience/bloomz-560m",
    "source": "model-ops-hf",
    "fields": {
     "date": "2022-10-08T16:14:42.000Z",
-    "downloads": "876817",
+    "downloads": "884992",
     "likes": "138",
     "tags": "transformers, pytorch, tensorboard, safetensors, bloom, text-generation, ak, ar, as, bm, bn, ca, code, en, es, eu, fon, fr, gu, hi, id, ig, ki, kn, lg, ln, ml, mr, ne, nso, ny, or, pa, pt, rn, rw, sn, st, sw, ta, te, tn, ts, tum, tw, ur, vi, wo, xh, yo, zh, zu, dataset:bigscience/xP3, arxiv:2211.01786, license:bigscience-bloom-rail-1.0, model-index, text-generation-inference, endpoints_compatible, deploy:azure, region:us",
     "text": "bigscience/bloomz-560m",
@@ -434,11 +421,24 @@
    }
   },
   {
+   "key": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+   "source": "model-ops-hf",
+   "fields": {
+    "date": "2023-12-30T06:27:30.000Z",
+    "downloads": "855726",
+    "likes": "1935",
+    "tags": "transformers, safetensors, llama, text-generation, conversational, en, dataset:cerebras/SlimPajama-627B, dataset:bigcode/starcoderdata, dataset:HuggingFaceH4/ultrachat_200k, dataset:HuggingFaceH4/ultrafeedback_binarized, license:apache-2.0, text-generation-inference, endpoints_compatible, deploy:sagemaker, deploy:azure, region:us",
+    "text": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "title": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "url": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+   }
+  },
+  {
    "key": "mistralai/Mistral-7B-Instruct-v0.2",
    "source": "model-ops-hf",
    "fields": {
     "date": "2023-12-11T13:18:44.000Z",
-    "downloads": "853726",
+    "downloads": "854045",
     "likes": "3207",
     "tags": "transformers, pytorch, safetensors, mistral, text-generation, finetuned, mistral-common, conversational, arxiv:2310.06825, license:apache-2.0, eval-results, text-generation-inference, deploy:azure, deploy:sagemaker, region:us",
     "text": "mistralai/Mistral-7B-Instruct-v0.2",
@@ -464,7 +464,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-06-07T17:30:09.000Z",
-    "downloads": "831612",
+    "downloads": "831144",
     "likes": "4",
     "tags": "transformers, safetensors, llama, text-generation, conversational, license:apache-2.0, text-generation-inference, region:us",
     "text": "llamafactory/tiny-random-Llama-3",
@@ -490,7 +490,7 @@
    "source": "model-ops-hf",
    "fields": {
     "date": "2024-10-15T15:17:54.000Z",
-    "downloads": "803111",
+    "downloads": "802354",
     "likes": "10",
     "tags": "transformers, safetensors, gemma2, text-generation, google, autoawq, conversational, en, base_model:google/gemma-2-9b-it, base_model:quantized:google/gemma-2-9b-it, license:gemma, text-generation-inference, endpoints_compatible, 4-bit, awq, region:us, deploy:azure",
     "text": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
@@ -509,6 +509,36 @@
     "text": "soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
     "title": "soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
     "url": "https://huggingface.co/soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf"
+   }
+  },
+  {
+   "key": "b13361",
+   "source": "model-ops-llamacpp",
+   "fields": {
+    "date": "2026-12-16T06:00:33Z",
+    "text": "b13361",
+    "title": "b13361",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361"
+   }
+  },
+  {
+   "key": "b13360",
+   "source": "model-ops-llamacpp",
+   "fields": {
+    "date": "2026-12-16T04:34:03Z",
+    "text": "b13360",
+    "title": "b13360",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360"
+   }
+  },
+  {
+   "key": "b13359",
+   "source": "model-ops-llamacpp",
+   "fields": {
+    "date": "2026-12-16T04:04:54Z",
+    "text": "b13359",
+    "title": "b13359",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359"
    }
   },
   {
@@ -562,36 +592,6 @@
    }
   },
   {
-   "key": "b13346",
-   "source": "model-ops-llamacpp",
-   "fields": {
-    "date": "2026-12-15T21:40:57Z",
-    "text": "b13346",
-    "title": "b13346",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13346"
-   }
-  },
-  {
-   "key": "b13345",
-   "source": "model-ops-llamacpp",
-   "fields": {
-    "date": "2026-12-15T21:17:42Z",
-    "text": "b13345",
-    "title": "b13345",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13345"
-   }
-  },
-  {
-   "key": "b13344",
-   "source": "model-ops-llamacpp",
-   "fields": {
-    "date": "2026-12-15T20:50:23Z",
-    "text": "b13344",
-    "title": "b13344",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344"
-   }
-  },
-  {
    "key": "v0.1.dev0",
    "source": "model-ops-mlc",
    "fields": {
@@ -602,13 +602,13 @@
    }
   },
   {
-   "key": "v0.40.23-rc0",
+   "key": "v0.40.23-rc2",
    "source": "model-ops-ollama",
    "fields": {
     "date": "2026-12-14T20:48:44Z",
     "text": "v0.40.23",
     "title": "v0.40.23",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2"
    }
   },
   {
