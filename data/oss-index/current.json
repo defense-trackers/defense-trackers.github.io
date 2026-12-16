@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-16T08:51:30Z",
+ "fetched_at": "2026-12-16T17:20:51Z",
  "schema_version": 1,
  "records": [
   {
@@ -56,7 +56,7 @@
    "key": "cisagov/gatherer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-15T21:43:07Z",
+    "date": "2026-12-16T09:45:29Z",
     "description": "Gather domains as a precursor to scanning",
     "stars": "22",
     "text": "cisagov/gatherer",
@@ -116,7 +116,7 @@
    "key": "cisagov/cyhy-core",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-14T16:43:52Z",
+    "date": "2026-12-16T16:47:12Z",
     "description": "Core code for Cyber Hygiene (CyHy)",
     "stars": "20",
     "text": "cisagov/cyhy-core",
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-15T00:06:15Z",
+    "date": "2026-12-16T12:06:32Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "22",
     "text": "cisagov/skeleton-docker",
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-16T08:23:49Z",
+    "date": "2026-12-16T09:07:12Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2441",
+    "stars": "2442",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -668,7 +668,7 @@
    "key": "idaholab/isopod",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-15T10:45:49Z",
+    "date": "2026-12-16T09:38:04Z",
     "description": "isopod, a MOOSE based app for multiphysics PDE constrained optimization",
     "stars": "9",
     "text": "idaholab/isopod",
@@ -680,7 +680,7 @@
    "key": "idaholab/malamute",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-15T11:38:07Z",
+    "date": "2026-12-16T10:34:19Z",
     "description": "Advanced manufacturing modeling and simulation",
     "stars": "23",
     "text": "idaholab/malamute",
@@ -692,7 +692,7 @@
    "key": "idaholab/salamander",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-15T11:55:02Z",
+    "date": "2026-12-16T11:06:35Z",
     "description": "SALAMANDER is an application for performing system-level, engineering scale (i.e., at the scale of centimeters and meters), and microstructure-scale (i.e., at the scale of microns) multiphysics calculations related to magnetic confinement fusion energy systems.",
     "stars": "31",
     "text": "idaholab/salamander",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-16T01:32:32Z",
+    "date": "2026-12-16T14:46:37Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -955,7 +955,7 @@
    "key": "nasa/Open-Source-Catalog",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-15T21:57:30Z",
+    "date": "2026-12-16T17:00:07Z",
     "description": "Contains the NASA open source software catalog for automatic deployment to code.nasa.gov",
     "stars": "354",
     "text": "nasa/Open-Source-Catalog",
@@ -967,7 +967,7 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-15T21:41:14Z",
+    "date": "2026-12-16T15:39:51Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "190",
     "text": "nasa/trick",
@@ -1039,7 +1039,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-15T19:54:07Z",
+    "date": "2026-12-16T16:14:33Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1183,7 +1183,7 @@
    "key": "nsacyber/RIM-Tool",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-12-14T20:57:33Z",
+    "date": "2026-12-16T11:41:59Z",
     "description": "A tool to create TCG Reference Integrity Manifest (RIM) files for use with attestation verifiers like HIRS.",
     "stars": "10",
     "text": "nsacyber/RIM-Tool",
@@ -1219,8 +1219,8 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-15T19:30:51Z",
-    "stars": "310",
+    "date": "2026-12-16T15:43:29Z",
+    "stars": "311",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
     "url": "https://github.com/ORNL/HeCBench"
@@ -1314,7 +1314,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-16T07:47:57Z",
+    "date": "2026-12-16T16:55:13Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
@@ -1436,7 +1436,7 @@
    "fields": {
     "date": "2026-12-10T03:51:22Z",
     "description": "FiPy is a Finite Volume PDE solver written in Python",
-    "stars": "657",
+    "stars": "658",
     "text": "usnistgov/fipy",
     "title": "usnistgov/fipy",
     "url": "https://github.com/usnistgov/fipy"
