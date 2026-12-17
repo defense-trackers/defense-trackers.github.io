@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-17T13:17:00Z",
+ "fetched_at": "2026-12-17T22:30:21Z",
  "schema_version": 1,
  "records": [
   {
@@ -56,7 +56,7 @@
    "key": "cisagov/gatherer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-17T00:28:49Z",
+    "date": "2026-12-17T19:42:37Z",
     "description": "Gather domains as a precursor to scanning",
     "stars": "22",
     "text": "cisagov/gatherer",
@@ -80,7 +80,7 @@
    "key": "cisagov/orchestrator",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-16T05:22:27Z",
+    "date": "2026-12-17T19:45:29Z",
     "description": "Orchestrate gatherer, scanner, saver, and trustymail_reporter",
     "stars": "22",
     "text": "cisagov/orchestrator",
@@ -92,7 +92,7 @@
    "key": "cisagov/trustymail_reporter",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-16T20:32:48Z",
+    "date": "2026-12-17T19:41:48Z",
     "description": "Generate Trustworthy Email reports based on scan data",
     "stars": "13",
     "text": "cisagov/trustymail_reporter",
@@ -104,7 +104,7 @@
    "key": "cisagov/cyhy_amis",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-15T15:05:36Z",
+    "date": "2026-12-17T19:33:06Z",
     "description": "AWS infrastructure for Cyber Hygiene and BOD 18-01 scanning",
     "stars": "24",
     "text": "cisagov/cyhy_amis",
@@ -116,7 +116,7 @@
    "key": "cisagov/cyhy-core",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-16T20:19:12Z",
+    "date": "2026-12-17T18:19:04Z",
     "description": "Core code for Cyber Hygiene (CyHy)",
     "stars": "20",
     "text": "cisagov/cyhy-core",
@@ -260,7 +260,7 @@
    "key": "cisagov/Malcolm",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-09T17:10:59Z",
+    "date": "2026-12-17T21:33:05Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "stars": "2664",
     "text": "cisagov/Malcolm",
@@ -584,7 +584,7 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-17T05:33:22Z",
+    "date": "2026-12-17T20:27:33Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
     "stars": "2442",
     "text": "idaholab/moose",
@@ -620,9 +620,9 @@
    "key": "idaholab/Malcolm",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-09T17:11:11Z",
+    "date": "2026-12-17T21:32:50Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "502",
+    "stars": "503",
     "text": "idaholab/Malcolm",
     "title": "idaholab/Malcolm",
     "url": "https://github.com/idaholab/Malcolm"
@@ -764,7 +764,7 @@
    "key": "llnl/STAT",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-16T23:56:33Z",
+    "date": "2026-12-17T16:13:32Z",
     "description": "STAT - the Stack Trace Analysis Tool",
     "stars": "74",
     "text": "llnl/STAT",
@@ -800,7 +800,7 @@
    "key": "llnl/conduit",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-17T01:28:54Z",
+    "date": "2026-12-17T17:08:38Z",
     "description": "Simplified Data Exchange for HPC Simulations",
     "stars": "253",
     "text": "llnl/conduit",
@@ -848,7 +848,7 @@
    "key": "llnl/RAJA",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-17T00:31:50Z",
+    "date": "2026-12-17T20:08:26Z",
     "description": "RAJA Performance Portability Layer (C++)",
     "stars": "612",
     "text": "llnl/RAJA",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-17T01:58:56Z",
+    "date": "2026-12-17T17:48:09Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -919,7 +919,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-12-15T21:24:58Z",
+    "date": "2026-12-17T21:23:58Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "88",
     "text": "mitre/vulcan",
@@ -967,7 +967,7 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-16T22:17:28Z",
+    "date": "2026-12-17T22:10:19Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "191",
     "text": "nasa/trick",
@@ -979,7 +979,7 @@
    "key": "nasa/openmct",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-10T06:49:38Z",
+    "date": "2026-12-17T21:52:28Z",
     "description": "A web based mission control framework. ",
     "stars": "13251",
     "text": "nasa/openmct",
@@ -1039,7 +1039,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-16T16:14:33Z",
+    "date": "2026-12-17T21:52:28Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1087,7 +1087,7 @@
    "key": "ngageoint/hootenanny",
    "source": "oss-ngageoint",
    "fields": {
-    "date": "2026-12-01T16:59:01Z",
+    "date": "2026-12-17T14:11:59Z",
     "description": "Hootenanny conflates multiple maps into a single seamless map.",
     "stars": "398",
     "text": "ngageoint/hootenanny",
@@ -1183,7 +1183,7 @@
    "key": "nsacyber/RIM-Tool",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-12-16T20:03:08Z",
+    "date": "2026-12-17T21:46:03Z",
     "description": "A tool to create TCG Reference Integrity Manifest (RIM) files for use with attestation verifiers like HIRS.",
     "stars": "10",
     "text": "nsacyber/RIM-Tool",
@@ -1219,7 +1219,7 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-16T15:43:29Z",
+    "date": "2026-12-17T20:18:39Z",
     "stars": "311",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
@@ -1314,7 +1314,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-17T07:08:17Z",
+    "date": "2026-12-17T20:37:11Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
