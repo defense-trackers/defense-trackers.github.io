@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-17T00:37:52Z",
+ "fetched_at": "2026-12-17T13:17:36Z",
  "schema_version": 1,
  "records": [
   {
@@ -93,7 +93,7 @@
    "source": "transition-prototype",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.6746777378e+08",
+    "amount": "1.6793852378e+08",
     "description": "PROVIDE ANALYSIS TO INCLUDE DESIGN, DEVELOP, INTEGRATE, AND TEST AN AEGIS BMD MISSION PLANNER MODEL PROTOTYPE WHICH INCLUDES THE CERBERUS PROJECT IN ACCORDANCE WITH THE SOW, SECTION J, AND EXECUTING THE COMBAT SYSTEMS TASK ORDER TASKS. PSC AC23 EXPENDITURE TYPE 255.0 R\u0026D",
     "text": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
     "title": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
@@ -137,6 +137,18 @@
    }
   },
   {
+   "key": "CONT_AWD_HY023326C0002_9700_-NONE-_-NONE-",
+   "source": "transition-prototype",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.0866452316e+08",
+    "description": "COMPLETE DESIGN, BUILD AND DELIVERY OF A SPECIFIED NUMBER OF PROTOTYPES THAT INTEGRATE INTO EXISTING SYSTEMS AND COMPONENTS AS WELL AS NEW INNOVATIONS IN ACCORDANCE WITH THE STATEMENT OF WORK.",
+    "text": "RAYTHEON COMPANY",
+    "title": "RAYTHEON COMPANY",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HY023326C0002_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_0017_9700_HQ014712D0003_9700",
    "source": "transition-prototype",
    "fields": {
@@ -146,18 +158,6 @@
     "text": "LOCKHEED MARTIN CORPORATION",
     "title": "LOCKHEED MARTIN CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_0017_9700_HQ014712D0003_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_HY023326C0002_9700_-NONE-_-NONE-",
-   "source": "transition-prototype",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "105219033",
-    "description": "COMPLETE DESIGN, BUILD AND DELIVERY OF A SPECIFIED NUMBER OF PROTOTYPES THAT INTEGRATE INTO EXISTING SYSTEMS AND COMPONENTS AS WELL AS NEW INNOVATIONS IN ACCORDANCE WITH THE STATEMENT OF WORK.",
-    "text": "RAYTHEON COMPANY",
-    "title": "RAYTHEON COMPANY",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HY023326C0002_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -781,8 +781,8 @@
     "amount": "1.342925229085e+10",
     "award_id": "N0002416C2116",
     "description": "CVN 80 ENGINEERING EFFORTS AND STEEL",
-    "text": "HUNTINGTON INGALLS INC",
-    "title": "HUNTINGTON INGALLS INC",
+    "text": "HUNTINGTON INGALLS INCORPORATED",
+    "title": "HUNTINGTON INGALLS INCORPORATED",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0002416C2116_9700_-NONE-_-NONE-/"
    }
   },
@@ -869,12 +869,25 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "10559429879",
+    "amount": "10664650025",
     "award_id": "N0002496F4060",
     "description": "199712!1700!1276!BZ004!NAVAL SEA SYSTEMS COMMAND       !N0002496F4060  !A!*!P00005             !19961104!20060930!087689394!161906078!161906193!Y!0C2Y9!ENERGY, UNITED STATES DEPT OF !1000 INDEPENDENCE AVE SW  !WASHINGTON          !DC!20585!50000!001!11!WASHINGTON          !DISTRICT OF COLUMBIA  !D.C.      !0001!+000169262376!N!N!000000000000!4470!NUCLEAR REACTORS                                  !A3 !SHIPS                         !2000!NOT DISCERNABLE OR CLASSIFIED !3559!8!*!*!C!B!*!*!B !*!*!0!000!*!* !*!*!*!* !* !*!*!*!*!*!*!*!*!*!*  !*!*!*!*!*!*!*!*!*!*!",
     "text": "ENERGY, DEPARTMENT OF",
     "title": "ENERGY, DEPARTMENT OF",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0002496F4060_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_HQ014717C0032_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.05639104412e+10",
+    "award_id": "HQ014717C0032",
+    "description": "HQ0147-17-C-0032 UNDEFINITIZED CONTRACT ACTION (UCA) FOR THAAD INTERCEPTOR LOT 9 PRODUCTION - QTY OF 23",
+    "text": "LOCKHEED MARTIN CORPORATION",
+    "title": "LOCKHEED MARTIN CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HQ014717C0032_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -901,19 +914,6 @@
     "text": "LOCKHEED MARTIN CORPORATION",
     "title": "LOCKHEED MARTIN CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20C0023_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_HQ014717C0032_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.041115256207e+10",
-    "award_id": "HQ014717C0032",
-    "description": "HQ0147-17-C-0032 UNDEFINITIZED CONTRACT ACTION (UCA) FOR THAAD INTERCEPTOR LOT 9 PRODUCTION - QTY OF 23",
-    "text": "LOCKHEED MARTIN CORPORATION",
-    "title": "LOCKHEED MARTIN CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HQ014717C0032_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -973,7 +973,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "9.5587173579e+09",
+    "amount": "9.6147173579e+09",
     "award_id": "HT940223C0002",
     "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION WEST REGION",
     "text": "TRIWEST HEALTHCARE ALLIANCE CORP",
@@ -1051,7 +1051,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "8.49491589667e+09",
+    "amount": "8.50684715967e+09",
     "award_id": "N0001918C1037",
     "description": "E-2D ADVANCED HAWKEYE AIRCRAFT (FRP-7)",
     "text": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
