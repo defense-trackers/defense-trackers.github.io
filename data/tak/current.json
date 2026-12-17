@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-16T17:21:21Z",
+ "fetched_at": "2026-12-17T00:37:49Z",
  "schema_version": 1,
  "records": [
   {
@@ -354,7 +354,7 @@
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-16T07:14:47Z",
+    "date": "2026-12-16T23:38:06Z",
     "description": "macTAK - A Team Awareness Kit client for macOS",
     "stars": "5",
     "text": "matteskes/macTAK",
@@ -366,7 +366,7 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-16T15:11:35Z",
+    "date": "2026-12-17T00:08:09Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "105",
     "text": "takwerx/infra-TAK",
@@ -390,7 +390,7 @@
    "key": "engindearing-projects/OmniTAK-Android",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-10T22:46:54Z",
+    "date": "2026-12-17T00:19:50Z",
     "description": "Open-source TAK (Team Awareness Kit) client for Android. Kotlin + Jetpack Compose. Apache 2.0.",
     "stars": "25",
     "text": "engindearing-projects/OmniTAK-Android",
@@ -438,7 +438,7 @@
    "key": "joshuafuller/SRTM2TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-08T07:55:05Z",
+    "date": "2026-12-16T23:40:45Z",
     "description": "Progressive Web App to download and package SRTM elevation data for ATAK (Android Team Awareness Kit). Features offline caching, concurrent downloads, and automatic ZIP packaging for direct import into ATAK.",
     "stars": "15",
     "text": "joshuafuller/SRTM2TAK",
@@ -1009,7 +1009,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-16T01:29:08Z",
+    "date": "2026-12-17T00:00:09Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "47",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -1144,6 +1144,18 @@
     "text": "FreeTAKTeam/sigil",
     "title": "FreeTAKTeam/sigil",
     "url": "https://github.com/FreeTAKTeam/sigil"
+   }
+  },
+  {
+   "key": "FreeTAKTeam/r3akt-simmanager",
+   "source": "tak-freetak",
+   "fields": {
+    "date": "2026-12-16T20:39:22Z",
+    "description": "R3AKT SimManager: simulation manager app and the GroundSim game, built on the DigitalRust simulation libraries",
+    "stars": "0",
+    "text": "FreeTAKTeam/r3akt-simmanager",
+    "title": "FreeTAKTeam/r3akt-simmanager",
+    "url": "https://github.com/FreeTAKTeam/r3akt-simmanager"
    }
   },
   {
