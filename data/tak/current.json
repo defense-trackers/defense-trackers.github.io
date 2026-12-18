@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-18T12:55:22Z",
+ "fetched_at": "2026-12-18T22:27:52Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,6 +351,18 @@
    }
   },
   {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-18T22:24:27Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "106",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
@@ -375,22 +387,10 @@
    }
   },
   {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-18T10:23:26Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "105",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
-   }
-  },
-  {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-14T00:47:24Z",
+    "date": "2026-12-18T21:52:51Z",
     "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
     "stars": "3",
     "text": "rixau/atak-reactive",
@@ -1009,7 +1009,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-17T20:38:26Z",
+    "date": "2026-12-18T17:40:39Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "47",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -1150,7 +1150,7 @@
    "key": "FreeTAKTeam/r3akt-simmanager",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-17T20:58:40Z",
+    "date": "2026-12-18T13:30:43Z",
     "description": "R3AKT SimManager: simulation manager app and the GroundSim game, built on the DigitalRust simulation libraries",
     "stars": "0",
     "text": "FreeTAKTeam/r3akt-simmanager",

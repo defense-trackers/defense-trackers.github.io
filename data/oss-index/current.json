@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-18T12:54:53Z",
+ "fetched_at": "2026-12-18T22:27:21Z",
  "schema_version": 1,
  "records": [
   {
@@ -260,9 +260,9 @@
    "key": "cisagov/Malcolm",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-17T21:33:05Z",
+    "date": "2026-12-18T22:24:59Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2664",
+    "stars": "2665",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-16T12:06:32Z",
+    "date": "2026-12-18T19:55:07Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "22",
     "text": "cisagov/skeleton-docker",
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-18T09:06:38Z",
+    "date": "2026-12-18T20:00:45Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2443",
+    "stars": "2445",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -620,7 +620,7 @@
    "key": "idaholab/Malcolm",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-17T21:32:50Z",
+    "date": "2026-12-18T22:24:57Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "stars": "503",
     "text": "idaholab/Malcolm",
@@ -668,7 +668,7 @@
    "key": "idaholab/isopod",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-18T06:30:41Z",
+    "date": "2026-12-18T15:00:15Z",
     "description": "isopod, a MOOSE based app for multiphysics PDE constrained optimization",
     "stars": "9",
     "text": "idaholab/isopod",
@@ -680,7 +680,7 @@
    "key": "idaholab/malamute",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-18T06:52:45Z",
+    "date": "2026-12-18T15:57:34Z",
     "description": "Advanced manufacturing modeling and simulation",
     "stars": "23",
     "text": "idaholab/malamute",
@@ -692,7 +692,7 @@
    "key": "idaholab/salamander",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-18T07:32:04Z",
+    "date": "2026-12-18T16:27:00Z",
     "description": "SALAMANDER is an application for performing system-level, engineering scale (i.e., at the scale of centimeters and meters), and microstructure-scale (i.e., at the scale of microns) multiphysics calculations related to magnetic confinement fusion energy systems.",
     "stars": "31",
     "text": "idaholab/salamander",
@@ -718,7 +718,7 @@
    "fields": {
     "date": "2026-10-29T04:34:16Z",
     "description": "yelpapi is a pure Python implementation of Yelp's public REST APIs (Places, AI, Insights, and Home Services).",
-    "stars": "142",
+    "stars": "141",
     "text": "lanl/yelpapi",
     "title": "lanl/yelpapi",
     "url": "https://github.com/lanl/yelpapi"
@@ -800,7 +800,7 @@
    "key": "llnl/conduit",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-17T23:02:47Z",
+    "date": "2026-12-18T21:53:50Z",
     "description": "Simplified Data Exchange for HPC Simulations",
     "stars": "253",
     "text": "llnl/conduit",
@@ -848,7 +848,7 @@
    "key": "llnl/RAJA",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-17T20:08:26Z",
+    "date": "2026-12-18T22:03:49Z",
     "description": "RAJA Performance Portability Layer (C++)",
     "stars": "612",
     "text": "llnl/RAJA",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-18T04:22:03Z",
+    "date": "2026-12-18T19:19:56Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "64",
     "text": "llnl/GridDyn",
@@ -919,7 +919,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-12-17T21:23:58Z",
+    "date": "2026-12-18T16:20:48Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "88",
     "text": "mitre/vulcan",
@@ -964,10 +964,22 @@
    }
   },
   {
+   "key": "nasa/PyTDA",
+   "source": "oss-nasa",
+   "fields": {
+    "date": "2026-12-18T21:43:12Z",
+    "description": "Python Turbulence Detection Algorithm (PyTDA)",
+    "stars": "101",
+    "text": "nasa/PyTDA",
+    "title": "nasa/PyTDA",
+    "url": "https://github.com/nasa/PyTDA"
+   }
+  },
+  {
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-17T23:12:19Z",
+    "date": "2026-12-18T15:00:23Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "191",
     "text": "nasa/trick",
@@ -985,6 +997,30 @@
     "text": "nasa/openmct",
     "title": "nasa/openmct",
     "url": "https://github.com/nasa/openmct"
+   }
+  },
+  {
+   "key": "nasa/DualPol",
+   "source": "oss-nasa",
+   "fields": {
+    "date": "2026-12-18T21:39:04Z",
+    "description": "Python Interface to Dual-Pol Radar Algorithms (DualPol)",
+    "stars": "47",
+    "text": "nasa/DualPol",
+    "title": "nasa/DualPol",
+    "url": "https://github.com/nasa/DualPol"
+   }
+  },
+  {
+   "key": "nasa/PyBlock",
+   "source": "oss-nasa",
+   "fields": {
+    "date": "2026-12-18T21:37:03Z",
+    "description": "Python Polarimetric Radar Beam Blockage Calculation (PyBlock)",
+    "stars": "41",
+    "text": "nasa/PyBlock",
+    "title": "nasa/PyBlock",
+    "url": "https://github.com/nasa/PyBlock"
    }
   },
   {
@@ -1024,6 +1060,30 @@
    }
   },
   {
+   "key": "nasa/MINX",
+   "source": "oss-nasa",
+   "fields": {
+    "date": "2026-12-18T20:20:26Z",
+    "description": "MISR INteractive eXplorer",
+    "stars": "13",
+    "text": "nasa/MINX",
+    "title": "nasa/MINX",
+    "url": "https://github.com/nasa/MINX"
+   }
+  },
+  {
+   "key": "nasa/MISR-Toolkit",
+   "source": "oss-nasa",
+   "fields": {
+    "date": "2026-12-18T20:19:43Z",
+    "description": "an API facilitating the access of MISR standard product files",
+    "stars": "22",
+    "text": "nasa/MISR-Toolkit",
+    "title": "nasa/MISR-Toolkit",
+    "url": "https://github.com/nasa/MISR-Toolkit"
+   }
+  },
+  {
    "key": "nasa/icarous",
    "source": "oss-nasa",
    "fields": {
@@ -1039,7 +1099,7 @@
    "key": "nasa/Common-Metadata-Repository",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-17T21:52:28Z",
+    "date": "2026-12-18T17:04:28Z",
     "description": "The Common Metadata Repository (CMR) is a high-performance, high-quality, continuously evolving metadata system that catalogs Earth Science data and associated service metadata records. These metadata records are registered, modified, discovered, and accessed through programmatic interfaces leveraging standard protocols and APIs.",
     "stars": "403",
     "text": "nasa/Common-Metadata-Repository",
@@ -1087,7 +1147,7 @@
    "key": "ngageoint/hootenanny",
    "source": "oss-ngageoint",
    "fields": {
-    "date": "2026-12-17T14:11:59Z",
+    "date": "2026-12-18T21:10:55Z",
     "description": "Hootenanny conflates multiple maps into a single seamless map.",
     "stars": "398",
     "text": "ngageoint/hootenanny",
@@ -1159,7 +1219,7 @@
    "key": "nsacyber/HIRS",
    "source": "oss-nsacyber",
    "fields": {
-    "date": "2026-12-10T19:31:44Z",
+    "date": "2026-12-18T19:42:06Z",
     "description": "Trusted Computing based services supporting TPM provisioning and supply chain validation concepts. #nsacyber",
     "stars": "223",
     "text": "nsacyber/HIRS",
@@ -1219,7 +1279,7 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-17T20:18:39Z",
+    "date": "2026-12-18T18:54:57Z",
     "stars": "311",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
@@ -1314,7 +1374,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-17T23:09:36Z",
+    "date": "2026-12-18T22:14:25Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
