@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-17T22:29:21Z",
+ "fetched_at": "2026-12-18T12:53:50Z",
  "schema_version": 1,
  "records": [
   {
@@ -65,6 +65,18 @@
    }
   },
   {
+   "key": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "2.194987307e+07",
+    "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T\u0026E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
+    "text": "MORSECORP, INC",
+    "title": "MORSECORP, INC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -89,6 +101,18 @@
    }
   },
   {
+   "key": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "19930058",
+    "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
+    "text": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_HQ003425CE092_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -98,30 +122,6 @@
     "text": "LEISNOI PROFESSIONAL SERVICES, LLC",
     "title": "LEISNOI PROFESSIONAL SERVICES, LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003425CE092_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.984411223e+07",
-    "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T\u0026E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
-    "text": "MORSECORP, INC",
-    "title": "MORSECORP, INC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "19572098",
-    "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
-    "text": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-    "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -149,6 +149,18 @@
    }
   },
   {
+   "key": "CONT_AWD_HQ086026FE001_9700_HQ086024D0001_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.464331995e+07",
+    "description": "DIGITAL ENGINEERING DRIVING ARTIFICIAL INTELLIGENCE-ENHANCED MODELING AND SIMULATION (DEDAIM)",
+    "text": "MODERN TECHNOLOGY SOLUTIONS, INC.",
+    "title": "MODERN TECHNOLOGY SOLUTIONS, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086026FE001_9700_HQ086024D0001_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -170,18 +182,6 @@
     "text": "CACI, INC. - FEDERAL",
     "title": "CACI, INC. - FEDERAL",
     "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_HQ086026FE001_9700_HQ086024D0001_9700",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.302960889e+07",
-    "description": "DIGITAL ENGINEERING DRIVING ARTIFICIAL INTELLIGENCE-ENHANCED MODELING AND SIMULATION (DEDAIM)",
-    "text": "MODERN TECHNOLOGY SOLUTIONS, INC.",
-    "title": "MODERN TECHNOLOGY SOLUTIONS, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086026FE001_9700_HQ086024D0001_9700/"
    }
   },
   {
@@ -437,6 +437,30 @@
    }
   },
   {
+   "key": "CONT_AWD_HQ003426FE511_9700_47QTCA24D00ED_4732",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4600000",
+    "description": "INFORMATION TECHNOLOGY, ARTIFICIAL INTELLIGENCE, MACHINE LEARNING, AND PROGRAMMATIC SUPPORT SERVICES",
+    "text": "KONIAG IT SYSTEMS, LLC",
+    "title": "KONIAG IT SYSTEMS, LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003426FE511_9700_47QTCA24D00ED_4732/"
+   }
+  },
+  {
+   "key": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4.54039017e+06",
+    "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
+    "text": "KONIAG IT SYSTEMS, LLC",
+    "title": "KONIAG IT SYSTEMS, LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_HR001122C0009_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -449,18 +473,6 @@
    }
   },
   {
-   "key": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "4.42027672e+06",
-    "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
-    "text": "KONIAG IT SYSTEMS, LLC",
-    "title": "KONIAG IT SYSTEMS, LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_FA860924CB002_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -470,6 +482,18 @@
     "text": "SHIPCOM FEDERAL SOLUTIONS LLC",
     "title": "SHIPCOM FEDERAL SOLUTIONS LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_FA860924CB002_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "4246930",
+    "description": "ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY",
+    "text": "SCALE AI, INC.",
+    "title": "SCALE AI, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700/"
    }
   },
   {
@@ -578,30 +602,6 @@
     "text": "TEXAS A\u0026M UNIVERSITY-CENTRAL TEXAS",
     "title": "TEXAS A\u0026M UNIVERSITY-CENTRAL TEXAS",
     "url": "https://www.usaspending.gov/award/CONT_AWD_FA875023C0085_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2.6568021e+06",
-    "description": "ENABLING MANUFACTURING, RE-MANUFACTURING, REPAIR AND EXPEDITIONARY MANUFACTURING THROUGH ARTIFICIAL INTELLIGENCE ASSISTED DIGITAL PROCESSES",
-    "text": "HARRISBURG UNIVERSITY OF SCIENCE \u0026 TECHNOLOGY",
-    "title": "HARRISBURG UNIVERSITY OF SCIENCE \u0026 TECHNOLOGY",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA865023F6535_9700_FA865020D6207_9700",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2605588",
-    "description": "CALIBRATED RELIANCE IN ARTIFICIAL INTELLIGENCE MACHINE LEARNING",
-    "text": "DCS CORPORATION",
-    "title": "DCS CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023F6535_9700_FA865020D6207_9700/"
    }
   },
   {
