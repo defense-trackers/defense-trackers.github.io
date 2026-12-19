@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-18T22:27:52Z",
+ "fetched_at": "2026-12-19T12:21:21Z",
  "schema_version": 1,
  "records": [
   {
@@ -354,12 +354,36 @@
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-18T22:24:27Z",
+    "date": "2026-12-19T12:03:18Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "106",
     "text": "takwerx/infra-TAK",
     "title": "takwerx/infra-TAK",
     "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "TAK-NZ/tak-deploy",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-19T00:55:04Z",
+    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
+    "stars": "1",
+    "text": "TAK-NZ/tak-deploy",
+    "title": "TAK-NZ/tak-deploy",
+    "url": "https://github.com/TAK-NZ/tak-deploy"
+   }
+  },
+  {
+   "key": "rixau/atak-reactive",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-19T12:14:08Z",
+    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
+    "stars": "3",
+    "text": "rixau/atak-reactive",
+    "title": "rixau/atak-reactive",
+    "url": "https://github.com/rixau/atak-reactive"
    }
   },
   {
@@ -384,18 +408,6 @@
     "text": "joshuafuller/SRTM2TAK",
     "title": "joshuafuller/SRTM2TAK",
     "url": "https://github.com/joshuafuller/SRTM2TAK"
-   }
-  },
-  {
-   "key": "rixau/atak-reactive",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-18T21:52:51Z",
-    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
-    "stars": "3",
-    "text": "rixau/atak-reactive",
-    "title": "rixau/atak-reactive",
-    "url": "https://github.com/rixau/atak-reactive"
    }
   },
   {
@@ -468,18 +480,6 @@
     "text": "ruishinor/CoRe-Awareness",
     "title": "ruishinor/CoRe-Awareness",
     "url": "https://github.com/ruishinor/CoRe-Awareness"
-   }
-  },
-  {
-   "key": "TAK-NZ/tak-deploy",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-18T03:49:37Z",
-    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
-    "stars": "1",
-    "text": "TAK-NZ/tak-deploy",
-    "title": "TAK-NZ/tak-deploy",
-    "url": "https://github.com/TAK-NZ/tak-deploy"
    }
   },
   {
@@ -716,7 +716,7 @@
    "fields": {
     "date": "2024-10-29T11:52:00Z",
     "description": "Situational Awareness Server compatible with TAK clients",
-    "stars": "970",
+    "stars": "969",
     "text": "FreeTAKTeam/FreeTakServer",
     "title": "FreeTAKTeam/FreeTakServer",
     "url": "https://github.com/FreeTAKTeam/FreeTakServer"
@@ -941,7 +941,7 @@
    "fields": {
     "date": "2026-12-17T20:48:55Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
-    "stars": "116",
+    "stars": "118",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
     "title": "FreeTAKTeam/Reticulum-Community-Hub",
     "url": "https://github.com/FreeTAKTeam/Reticulum-Community-Hub"
@@ -1011,7 +1011,7 @@
    "fields": {
     "date": "2026-12-18T17:40:39Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
-    "stars": "47",
+    "stars": "48",
     "text": "FreeTAKTeam/LXMF-rs",
     "title": "FreeTAKTeam/LXMF-rs",
     "url": "https://github.com/FreeTAKTeam/LXMF-rs"
@@ -1046,7 +1046,7 @@
    "fields": {
     "date": "2026-12-17T20:22:33Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
-    "stars": "37",
+    "stars": "38",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "title": "FreeTAKTeam/reticulum_mobile_emergency_management",
     "url": "https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management"

@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-18T22:27:54Z",
+ "fetched_at": "2026-12-19T12:21:25Z",
  "schema_version": 1,
  "records": [
   {
@@ -26,6 +26,18 @@
     "text": "GENERAL DYNAMICS LAND SYSTEMS INC.",
     "title": "GENERAL DYNAMICS LAND SYSTEMS INC.",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV23C0025_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_W56HZV09C0550_9700_-NONE-_-NONE-",
+   "source": "transition-prototype",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "6.3966995414e+08",
+    "description": "PALADIN INTEGRATED MANAGEMENT (PIM); FIVE (5) SPH AND TWO FAASV PROTOTYPES.",
+    "text": "BAE SYSTEMS LAND \u0026 ARMAMENTS L.P.",
+    "title": "BAE SYSTEMS LAND \u0026 ARMAMENTS L.P.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV09C0550_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -69,7 +81,7 @@
    "source": "transition-prototype",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "2.1367878305e+08",
+    "amount": "2.1363457954e+08",
     "description": "TECHNICAL SUPPORT FOR PROTOTYPE INTEGRATION FACILITY",
     "text": "BOOZ ALLEN HAMILTON INC",
     "title": "BOOZ ALLEN HAMILTON INC",
@@ -593,18 +605,6 @@
    }
   },
   {
-   "key": "CONT_AWD_N0017825F3010_9700_N0017819D8822_9700",
-   "source": "transition-prototype",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.854761156e+07",
-    "description": "PROTOTYPE AND ENGINEER DEVELOPMENT MODEL (EDM)",
-    "text": "W R SYSTEMS LTD.",
-    "title": "W R SYSTEMS LTD.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0017825F3010_9700_N0017819D8822_9700/"
-   }
-  },
-  {
    "key": "CONT_AWD_HT940216C0001_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -800,19 +800,6 @@
    }
   },
   {
-   "key": "CONT_AWD_HT940212C0001_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.314556037449e+10",
-    "award_id": "HT940212C0001",
-    "description": "T3 MANAGED CARE SUPPORT CONTRACT FOR WEST REGION",
-    "text": "UNITEDHEALTH MILITARY \u0026 VETERANS SERVICES, LLC",
-    "title": "UNITEDHEALTH MILITARY \u0026 VETERANS SERVICES, LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HT940212C0001_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_0005_9700_W52P1J07D0008_9700",
    "source": "transition-usaspending",
    "fields": {
@@ -878,6 +865,19 @@
    }
   },
   {
+   "key": "CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.093986399753e+10",
+    "award_id": "W31P4Q24C0022",
+    "description": "EXECUTE PHASED ARRAY TRACKING RADAR TO INTERCEPT ON TARGET (PATRIOT) ADVANCED CAPABILITY-3 (PAC-3) MISSILE PRODUCTION BY PROVIDING INCIDENTAL SERVICES, HARDWARE, FACILITIES, EQUIPMENT, AND TECHNICAL, PLANNING, MANAGEMENT, AND MANUFACTURING EFFORTS.",
+    "text": "LOCKHEED MARTIN CORPORATION",
+    "title": "LOCKHEED MARTIN CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0002496F4060_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -921,25 +921,12 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.047526535417e+10",
+    "amount": "1.052577678396e+10",
     "award_id": "W31P4Q20C0023",
     "description": "THE CONTRACT AWARD IS FOR THE FY21/FY22/FY23 BASE AND OPTION PRICING FOR PHASE ARRAY TRACKING RADAR TO INTERCEPT ON TARGET (PATRIOT) ADVANCED CAPABILITY-3 (PAC-3) PRODUCTION REQUIREMENTS FOR THE UNITED STATES (US) AND FOREIGN MILITARY SALES (FMS).",
     "text": "LOCKHEED MARTIN CORPORATION",
     "title": "LOCKHEED MARTIN CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20C0023_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.031100279447e+10",
-    "award_id": "W31P4Q24C0022",
-    "description": "EXECUTE PHASED ARRAY TRACKING RADAR TO INTERCEPT ON TARGET (PATRIOT) ADVANCED CAPABILITY-3 (PAC-3) MISSILE PRODUCTION BY PROVIDING INCIDENTAL SERVICES, HARDWARE, FACILITIES, EQUIPMENT, AND TECHNICAL, PLANNING, MANAGEMENT, AND MANUFACTURING EFFORTS.",
-    "text": "LOCKHEED MARTIN CORPORATION",
-    "title": "LOCKHEED MARTIN CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -1163,6 +1150,19 @@
    }
   },
   {
+   "key": "CONT_AWD_W58RGZ16C0023_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "7.49101326631e+09",
+    "award_id": "W58RGZ16C0023",
+    "description": "ADVANCE PROCUREMENT FOR AH-64E REMAN LOT 7 AIRCRAFT AND SUPPORT EQUIPMENT",
+    "text": "THE BOEING COMPANY",
+    "title": "THE BOEING COMPANY",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ16C0023_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_FA881018C0005_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -1173,19 +1173,6 @@
     "text": "LOCKHEED MARTIN CORP",
     "title": "LOCKHEED MARTIN CORP",
     "url": "https://www.usaspending.gov/award/CONT_AWD_FA881018C0005_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W58RGZ16C0023_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "7.47289584682e+09",
-    "award_id": "W58RGZ16C0023",
-    "description": "ADVANCE PROCUREMENT FOR AH-64E REMAN LOT 7 AIRCRAFT AND SUPPORT EQUIPMENT",
-    "text": "THE BOEING COMPANY",
-    "title": "THE BOEING COMPANY",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ16C0023_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -1251,6 +1238,19 @@
     "text": "BELL BOEING JOINT PROJECT OFFICE",
     "title": "BELL BOEING JOINT PROJECT OFFICE",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0001917C0015_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_N0001914C0002_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "6.99836207051e+09",
+    "award_id": "N0001914C0002",
+    "description": "LRIP 9 AIRCRAFT AAC",
+    "text": "LOCKHEED MARTIN CORPORATION",
+    "title": "LOCKHEED MARTIN CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N0001914C0002_9700_-NONE-_-NONE-/"
    }
   }
  ]
