@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-19T12:21:21Z",
+ "fetched_at": "2026-12-19T21:42:37Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,15 +351,39 @@
    }
   },
   {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-19T18:30:22Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-19T12:03:18Z",
+    "date": "2026-12-19T19:59:41Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "106",
     "text": "takwerx/infra-TAK",
     "title": "takwerx/infra-TAK",
     "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "rixau/atak-reactive",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-19T13:21:02Z",
+    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
+    "stars": "3",
+    "text": "rixau/atak-reactive",
+    "title": "rixau/atak-reactive",
+    "url": "https://github.com/rixau/atak-reactive"
    }
   },
   {
@@ -372,30 +396,6 @@
     "text": "TAK-NZ/tak-deploy",
     "title": "TAK-NZ/tak-deploy",
     "url": "https://github.com/TAK-NZ/tak-deploy"
-   }
-  },
-  {
-   "key": "rixau/atak-reactive",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-19T12:14:08Z",
-    "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
-    "stars": "3",
-    "text": "rixau/atak-reactive",
-    "title": "rixau/atak-reactive",
-    "url": "https://github.com/rixau/atak-reactive"
-   }
-  },
-  {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-18T04:59:16Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
    }
   },
   {
@@ -426,7 +426,7 @@
    "key": "mattronix/FT-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-09T15:00:19Z",
+    "date": "2026-12-19T14:23:15Z",
     "description": "Frost Technologies Team Awareness Kit server — C#/.NET 9 TAK server with a full browser TAK client",
     "stars": "1",
     "text": "mattronix/FT-TAK",
@@ -939,7 +939,7 @@
    "key": "FreeTAKTeam/Reticulum-Community-Hub",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-17T20:48:55Z",
+    "date": "2026-12-19T18:22:28Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
     "stars": "118",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
@@ -1009,7 +1009,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-18T17:40:39Z",
+    "date": "2026-12-19T21:00:58Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "48",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -1044,7 +1044,7 @@
    "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-17T20:22:33Z",
+    "date": "2026-12-19T13:39:26Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
     "stars": "38",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
@@ -1138,7 +1138,7 @@
    "key": "FreeTAKTeam/sigil",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-25T19:21:18Z",
+    "date": "2026-12-19T20:46:05Z",
     "description": "R3AKT Sigil: offline NFM voice transcription and BSS radio ID/position gateway for RCH over LXMF",
     "stars": "0",
     "text": "FreeTAKTeam/sigil",
@@ -1150,7 +1150,7 @@
    "key": "FreeTAKTeam/r3akt-simmanager",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-18T13:30:43Z",
+    "date": "2026-12-19T18:01:07Z",
     "description": "R3AKT SimManager: simulation manager app and the GroundSim game, built on the DigitalRust simulation libraries",
     "stars": "0",
     "text": "FreeTAKTeam/r3akt-simmanager",
