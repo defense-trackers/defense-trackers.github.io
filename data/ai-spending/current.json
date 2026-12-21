@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-20T21:55:38Z",
+ "fetched_at": "2026-12-21T15:35:07Z",
  "schema_version": 1,
  "records": [
   {
@@ -53,6 +53,18 @@
    }
   },
   {
+   "key": "CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "36412575",
+    "description": "DEVELOPMENT OF ADVANCED DATA-DRIVEN COGNITIVE DECISION AIDS AND THE ASSOCIATED TOOLS/INFRASTRUCTURE TO DEMONSTRATE THESE AIDS. ARTIFICIAL INTELLIGENCE BASED SYSTEM FRAMEWORK AND ENABLING TOOLS TO SUPPORT THE IMPLEMENTATION OF MACHINE LEARNING (ML).",
+    "text": "CAMGIAN CORPORATION",
+    "title": "CAMGIAN CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_W519TC25F0241_9700_W52P1J22G0174_9700",
    "source": "ai-spending-contracts",
    "fields": {
@@ -74,18 +86,6 @@
     "text": "MORSECORP, INC",
     "title": "MORSECORP, INC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "21112575",
-    "description": "DEVELOPMENT OF ADVANCED DATA-DRIVEN COGNITIVE DECISION AIDS AND THE ASSOCIATED TOOLS/INFRASTRUCTURE TO DEMONSTRATE THESE AIDS. ARTIFICIAL INTELLIGENCE BASED SYSTEM FRAMEWORK AND ENABLING TOOLS TO SUPPORT THE IMPLEMENTATION OF MACHINE LEARNING (ML).",
-    "text": "CAMGIAN CORPORATION",
-    "title": "CAMGIAN CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -141,7 +141,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.61605734e+07",
+    "amount": "1.611048919e+07",
     "description": "HYBRID ARTIFICIAL INTELLIGENCE AND AUTONOMY RESEARCH AND DEVELOPMENT CONSIDERED OPERATIONALLY RELEVANT AND EXPLAINABLE (HAARDCORE)",
     "text": "UNIVERSITY OF DAYTON",
     "title": "UNIVERSITY OF DAYTON",

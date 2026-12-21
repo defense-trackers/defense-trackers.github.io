@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-20T21:57:11Z",
+ "fetched_at": "2026-12-21T15:37:00Z",
  "schema_version": 1,
  "records": [
   {
@@ -77,6 +77,18 @@
    }
   },
   {
+   "key": "CONT_AWD_FA807522F0010_9700_FA807518D0014_9700",
+   "source": "transition-prototype",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "217971339",
+    "description": "OPERATIONAL, TECHNICAL, ENGINEERING, AND TRANSITION ANALYSIS FOR DEVELOPMENT AND DEPLOYMENT OF EMERGING CAPABILITIES AND PROTOTYPES FOR COUNTERING - UNMANNED SYSTEMS THREATS",
+    "text": "AMENTUM SERVICES, INC.",
+    "title": "AMENTUM SERVICES, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0010_9700_FA807518D0014_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_W31P4Q21FB004_9700_GS00F008DA_4732",
    "source": "transition-prototype",
    "fields": {
@@ -86,18 +98,6 @@
     "text": "BOOZ ALLEN HAMILTON INC",
     "title": "BOOZ ALLEN HAMILTON INC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q21FB004_9700_GS00F008DA_4732/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA807522F0010_9700_FA807518D0014_9700",
-   "source": "transition-prototype",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "201733359",
-    "description": "OPERATIONAL, TECHNICAL, ENGINEERING, AND TRANSITION ANALYSIS FOR DEVELOPMENT AND DEPLOYMENT OF EMERGING CAPABILITIES AND PROTOTYPES FOR COUNTERING - UNMANNED SYSTEMS THREATS",
-    "text": "AMENTUM SERVICES, INC.",
-    "title": "AMENTUM SERVICES, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0010_9700_FA807518D0014_9700/"
    }
   },
   {
@@ -513,7 +513,7 @@
    "source": "transition-prototype",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "23411406",
+    "amount": "23731406",
     "description": "ENGINEERING \u0026 TECHNICAL SUPPORT SERVICES, FIELD ENGINEERING, INTEGRATED LOGISTICS SUPPORT, CONFIGURATION MANAGEMENT, MANAGEMENT SUPPORT, DATA MANAGEMENT SUPPORT, \u0026 PROTOTYPE FABRICATION FOR THE WEAPONS SYSTEMS DIVISION",
     "text": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
     "title": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
@@ -934,7 +934,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.019179372516e+10",
+    "amount": "1.019180172516e+10",
     "award_id": "HT940223C0001",
     "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION EAST REGION",
     "text": "HUMANA GOVERNMENT BUSINESS INC",
