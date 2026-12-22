@@ -16192,3 +16192,37 @@
 {"ts":"2026-12-21T15:35:14Z","source":"model-ops-llamacpp","type":"removed","key":"b13558","summary":"b13558","prev":"f5f5f7e3a16f34a849fdba4959095e03408408268f4d81a343ef546d68a5befb"}
 {"ts":"2026-12-21T15:35:24Z","source":"model-ops-tensorrt","type":"added","key":"v1.4.0rc8","summary":"v1.4.0rc8","prev":"fb45b6d501f48bc7a9ee2d65cb7068136d2c19f1dc44952e591a1aca749c20dd"}
 {"ts":"2026-12-21T15:35:24Z","source":"model-ops-tensorrt","type":"removed","key":"v1.4.0rc1","summary":"v1.4.0rc1","prev":"c156a34fe01a64329fa6f9c0f212734eb2556b155274ab9fcdd0776fa71d99e4"}
+{"ts":"2026-12-22T00:59:56Z","source":"model-ops-gov","type":"added","key":"Gemma (open weights)","summary":"Gemma (open weights)","prev":"e6c891b80f856ad2235409191ca068ed475112130ca9b0ab3947a6e23c3b8835"}
+{"ts":"2026-12-22T00:59:56Z","source":"model-ops-gov","type":"added","key":"Mistral (open-weight releases)","summary":"Mistral (open-weight releases)","prev":"d4baaad0aa847382c33f3dacd7fe5ba0b4bf8a63d681c29fc6e938b5c9148413"}
+{"ts":"2026-12-22T00:59:56Z","source":"model-ops-gov","type":"added","key":"Nomic Embed","summary":"Nomic Embed","prev":"0f0f397fc015f25c472de15e2510bc1467c1ad62c7d15b0e6c68c45ffa09d0cc"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"ornith-ai/Ornith-1.5-9B-GGUF","summary":"ornith-ai/Ornith-1.5-9B-GGUF","prev":"4e24cc573fe10fcf447ac4b567535cfedeedaffed08e82d1dbe94c19eea68377"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"openai/gpt-oss-20b","summary":"openai/gpt-oss-20b","prev":"cf43cb1d91e48a48735a4134604c7cdab25822faccf6ed598786739e31423d17"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"ornith-ai/Ornith-1.5-35B-A3B-GGUF","summary":"ornith-ai/Ornith-1.5-35B-A3B-GGUF","prev":"82bc120b7d106ffb964e5241d7600f24ba4ac92d258c9a21cfe43bc9a9d11d9d"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"meta-llama/Llama-3.1-8B-Instruct","summary":"meta-llama/Llama-3.1-8B-Instruct","prev":"2ec7c9440ee32dbdb10ff3f1741d845715956d2cfa6946ba98d47e21f3997d7c"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"openai/gpt-oss-120b","summary":"openai/gpt-oss-120b","prev":"e508755b18075d29c83d2c801626047e8bd457bb214440edc32e7ca7f036005b"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"meta-llama/Llama-3.2-1B-Instruct","summary":"meta-llama/Llama-3.2-1B-Instruct","prev":"82bb69b69a8e843b61837270017549b3c6ec85b0cd0e41eb79ec2eebe70338c1"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"nvidia/Gemma-4-26B-A4B-NVFP4","summary":"nvidia/Gemma-4-26B-A4B-NVFP4","prev":"c02d27cd4dfe1cbf0899dc06404a2a9febe31313ce7cccf12839d3d561443016"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"distilbert/distilgpt2","summary":"distilbert/distilgpt2","prev":"0d749015bb4093f5bea455ace947524c14a763634ee082d35489ee8efcad1ed0"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"openbmb/MiniCPM5-2B","summary":"openbmb/MiniCPM5-2B","prev":"aff1096784e149556970dab42d050e3c41cb8a7ce8e51337be8b483f65e40855"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"HuggingFaceTB/SmolLM2-135M","summary":"HuggingFaceTB/SmolLM2-135M","prev":"0c45c0fc41e448be934ab8690645a99c96d2147cfab27464c6372287eae9b0cf"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"ornith-ai/Ornith-1.5-397B-GGUF","summary":"ornith-ai/Ornith-1.5-397B-GGUF","prev":"48d655f7d85e8728ed5f55dcb26681d305b1e67be8497c4b540c773dce5cfec0"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"XHToken/Spark-X2.6-4B-GGUF","summary":"XHToken/Spark-X2.6-4B-GGUF","prev":"8166949f98e9de403117297ba2e1e155c9ccc19a7396188604549381fb6cedf2"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"unsloth/GLM-5.3-Flash-GGUF","summary":"unsloth/GLM-5.3-Flash-GGUF","prev":"d41a6603d19860a2d970624ec4a13528b96a06c5763660f368093aafc7ee9683"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"unsloth/LFM2.5-24B-A2B-GGUF","summary":"unsloth/LFM2.5-24B-A2B-GGUF","prev":"297880859dafbbb3936b7125cd83951dd60fbf1cfd706db5c42a4b176fc5480c"}
+{"ts":"2026-12-22T00:59:57Z","source":"model-ops-hf","type":"changed","key":"TinyLlama/TinyLlama-1.1B-Chat-v1.0","summary":"TinyLlama/TinyLlama-1.1B-Chat-v1.0","prev":"672476dedb3e082943db0c14df2703ada7a89068f16f9238d825c4f259f4280f"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13588","summary":"b13588","prev":"903a5fa3d8665f86ea508f7a885e78d654553adebaf2890fe4014f9aae042703"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13586","summary":"b13586","prev":"435d18893fdc5f19afc7b226d77a560ac59ff27d154ceba4b1459d7f8e33e7a8"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13584","summary":"b13584","prev":"e4f2f8dcbdac58f1b66fc1b45010a1ebab2ed61bfeabbc4564c22c071eba37a5"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13583","summary":"b13583","prev":"e9761d8274979d8810d4aaedc764396257121fbdfadb3cf4bab82b25fb9b24de"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13581","summary":"b13581","prev":"cfad6b315cc71b634e54cd8d5cfe8dbf3713471d77b9fd42e524e40b77f11cfe"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13580","summary":"b13580","prev":"e7abb3b23a5c6c1cd6aea0065817759b8ee6ca7bfa61533b00f0fd0e5e3dd4fc"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13579","summary":"b13579","prev":"4117a8671d407ddf6981983afa3ce6d71fefdc90944e3e66bf282877227b16d9"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"added","key":"b13578","summary":"b13578","prev":"70c846555959408a35c9c4bb5f4722285b6210ae3c5e7c2ae7b7f627f4ff2563"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13563","summary":"b13563","prev":"2b73e380efb2ac2d2a88a9f16823498d2de011bdadf34117d364e27c79b17c69"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13565","summary":"b13565","prev":"60bad05935ce5b81e664a62e36efbdeb32365cc7c845892bdf9cca92e47fce0b"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13566","summary":"b13566","prev":"a02fbe3a2374c318d47062f0eaf2b7e36d195565f5ccc22c9a126e91dfd1a483"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13568","summary":"b13568","prev":"140541b997d578a8ff63f2a23f1b20182cf8e3aa43c8721a9d26f47926482507"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13569","summary":"b13569","prev":"cfc4b3b8bcbe76faef483c257534bb739f246d12874223fff9f51acf7a171ae1"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13571","summary":"b13571","prev":"0814d05cc31552110d06e74eeae1e56861b6bab9bfc647b19dac91867d8ad017"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13572","summary":"b13572","prev":"3485bad09c842964c9db712729230ba482c95498c8d7772ef6dca6d2bd8eae58"}
+{"ts":"2026-12-22T01:00:00Z","source":"model-ops-llamacpp","type":"removed","key":"b13574","summary":"b13574","prev":"ba2e67225ba038cfc5a4a88ddb310ac973cc5dd5f8f2b0340a28aa1d38d0db2c"}
