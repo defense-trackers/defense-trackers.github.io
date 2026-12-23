@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-22T23:32:59Z",
+ "fetched_at": "2026-12-23T13:56:07Z",
  "schema_version": 1,
  "records": [
   {
@@ -9,7 +9,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.2101419574e+08",
+    "amount": "1.2351386535e+08",
     "description": "RESEARCH AND DEVELOPMENT EFFORT TO DESIGN AND DEVELOP PROTOTYPES TO ARTIFICIAL INTELLIGENCE/MACHINE LEARNING ALGORITHMS.",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
@@ -21,7 +21,7 @@
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "8.39986952e+07",
+    "amount": "8.980596967e+07",
     "description": "CONTRACT TO RESEARCH, DEVELOP, MODIFY, DEPLOY, OPERATE, AND MAINTAIN ARTIFICIAL INTELLIGENCE/MACHINE LEARNING (AI/ML) ALGORITHMS AND MODELS.",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
@@ -233,11 +233,23 @@
    }
   },
   {
+   "key": "CONT_AWD_W900KK26FA171_9700_W900KK22D0002_9700",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "10260199",
+    "description": "PCTE ARTIFICIAL INTELLIGENCE (AI) CAPABILITY EXPANSION . THE CONTRACTOR SHALL PROCURE, ASSEMBLE, TEST, DELIVER, INSTALL, INTEGRATE, AND CONFIGURE A HIGH-PERFORMANCE AI INFRASTRUCTURE IN 3 PRIMARY HOSTING ENVIRONMENTS: ENT0, ENT1, AND ENT4.",
+    "text": "COLE ENGINEERING SERVICES, INC.",
+    "title": "COLE ENGINEERING SERVICES, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA171_9700_W900KK22D0002_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_HQ003424F0362_9700_GS00Q14OADU141_4732",
    "source": "ai-spending-contracts",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.024590174e+07",
+    "amount": "1.012180575e+07",
     "description": "CHIEF DIGITAL AND ARTIFICIAL INTELLIGENCE OFFICE SUPPLY CHAIN RISK EVALUATION ENVIRONMENT PLATFORM DEVELOPMENT SUPPORT.",
     "text": "LMI CONSULTING, LLC",
     "title": "LMI CONSULTING, LLC",
@@ -278,6 +290,18 @@
     "text": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
     "title": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB040_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_FA300224C0011_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "9.65907023e+06",
+    "description": "SOFTWARE LICENSES AND SUPPORT FOR THE USER PORTAL, SIMULATION ENVIRONMENT, ARTIFICIAL INTELLIGENCE FLIGHT INSTRUCTOR, LEARNING MANAGEMENT SYSTEM (LMS), AND ON-PREMISES NETWORK AND DATA ARCHITECTURE UTILIZING STATE OF THE ART COMMERCIAL SOLUTIONS.",
+    "text": "IPERFORMX LLC",
+    "title": "IPERFORMX LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA300224C0011_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -581,34 +605,10 @@
    }
   },
   {
-   "key": "CONT_AWD_FA864923P1095_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2.92304876e+06",
-    "description": "ARTIFICIAL INTELLIGENCE (AI) ASSISTANCE FOR DERIVATIVE CLASSIFICATION AND REDACTION",
-    "text": "CONDUCTORAI CORPORATION",
-    "title": "CONDUCTORAI CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA864923P1095_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "2.8318021e+06",
-    "description": "ENABLING MANUFACTURING, RE-MANUFACTURING, REPAIR AND EXPEDITIONARY MANUFACTURING THROUGH ARTIFICIAL INTELLIGENCE ASSISTED DIGITAL PROCESSES",
-    "text": "HARRISBURG UNIVERSITY OF SCIENCE \u0026 TECHNOLOGY",
-    "title": "HARRISBURG UNIVERSITY OF SCIENCE \u0026 TECHNOLOGY",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "806026852",
    "source": "ai-spending-recipients",
    "fields": {
-    "amount": "9.91230742e+07",
+    "amount": "1.0743001828e+08",
     "text": "ECS FEDERAL, LLC",
     "title": "ECS FEDERAL, LLC",
     "url": "https://www.usaspending.gov/search"
