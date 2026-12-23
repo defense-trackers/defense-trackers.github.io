@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-23T13:57:43Z",
+ "fetched_at": "2026-12-23T23:32:20Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,6 +351,30 @@
    }
   },
   {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-23T14:42:49Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "5",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-23T23:16:30Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "107",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
    "key": "engindearing-projects/OmniTAK-Android",
    "source": "tak-cot",
    "fields": {
@@ -375,18 +399,6 @@
    }
   },
   {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-23T13:14:27Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "107",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
-   }
-  },
-  {
    "key": "trakbridge/trakbridge",
    "source": "tak-cot",
    "fields": {
@@ -396,18 +408,6 @@
     "text": "trakbridge/trakbridge",
     "title": "trakbridge/trakbridge",
     "url": "https://github.com/trakbridge/trakbridge"
-   }
-  },
-  {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-23T02:14:09Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
    }
   },
   {
@@ -480,18 +480,6 @@
     "text": "NorthXLabs/tak-stack",
     "title": "NorthXLabs/tak-stack",
     "url": "https://github.com/NorthXLabs/tak-stack"
-   }
-  },
-  {
-   "key": "ruishinor/CoRe-Awareness",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-01T11:52:33Z",
-    "description": "A lightweight, Android-based Situational Awareness (SA) and Common Operating Picture (COP) application. This app serves as a streamlined, civilian-focused alternative to ATAK (Android Team Awareness Kit), designed specifically for NGO emergency responders, disaster relief teams (e.g., Team Rubicon), and search-and-rescue units.",
-    "stars": "0",
-    "text": "ruishinor/CoRe-Awareness",
-    "title": "ruishinor/CoRe-Awareness",
-    "url": "https://github.com/ruishinor/CoRe-Awareness"
    }
   },
   {
@@ -711,6 +699,18 @@
    }
   },
   {
+   "key": "jwdinius/taktile",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-01-03T17:29:00Z",
+    "description": "C++ Client Library for Team Awareness Kit (TAK)",
+    "stars": "1",
+    "text": "jwdinius/taktile",
+    "title": "jwdinius/taktile",
+    "url": "https://github.com/jwdinius/taktile"
+   }
+  },
+  {
    "key": "FreeTAKTeam/FreeTakServer",
    "source": "tak-freetak",
    "fields": {
@@ -895,7 +895,7 @@
    "fields": {
     "date": "2026-05-21T19:32:24Z",
     "description": "A project that host a ATAK plugin that display a PPT button for Mumla Android ",
-    "stars": "32",
+    "stars": "33",
     "text": "FreeTAKTeam/FreeTAKMumla_Plugin",
     "title": "FreeTAKTeam/FreeTAKMumla_Plugin",
     "url": "https://github.com/FreeTAKTeam/FreeTAKMumla_Plugin"
@@ -939,7 +939,7 @@
    "key": "FreeTAKTeam/Reticulum-Community-Hub",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-23T13:50:01Z",
+    "date": "2026-12-23T20:59:08Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
     "stars": "118",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
@@ -1009,7 +1009,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-23T13:46:47Z",
+    "date": "2026-12-23T22:41:22Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "48",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -1044,7 +1044,7 @@
    "key": "FreeTAKTeam/reticulum_mobile_emergency_management",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-21T02:27:25Z",
+    "date": "2026-12-23T20:20:58Z",
     "description": "Situational Awareness Android app for Reticulum mesh networks, with  mission/event replication, action messages, telemetry, and mobile native bridge support.",
     "stars": "38",
     "text": "FreeTAKTeam/reticulum_mobile_emergency_management",
@@ -1102,7 +1102,7 @@
    "key": "FreeTAKTeam/YARA",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-21T02:53:28Z",
+    "date": "2026-12-23T14:40:48Z",
     "description": "Yet Another Reticulum Application (aka MeschChat-RS)",
     "stars": "3",
     "text": "FreeTAKTeam/YARA",
