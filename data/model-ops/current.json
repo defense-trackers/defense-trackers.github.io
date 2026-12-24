@@ -1,7 +1,7 @@
 {
  "source": "model-ops",
  "tracker": "model-ops",
- "fetched_at": "2026-12-24T13:59:36Z",
+ "fetched_at": "2026-12-24T23:15:22Z",
  "schema_version": 1,
  "records": [
   {
@@ -75,7 +75,7 @@
    "fields": {
     "date": "2025-08-04T22:33:29.000Z",
     "downloads": "4883590",
-    "likes": "5368",
+    "likes": "5369",
     "tags": "transformers, safetensors, gpt_oss, text-generation, vllm, conversational, arxiv:2508.10925, license:apache-2.0, eval-results, endpoints_compatible, 8-bit, mxfp4, deploy:sagemaker, deploy:azure, region:us",
     "text": "openai/gpt-oss-20b",
     "title": "openai/gpt-oss-20b",
@@ -101,7 +101,7 @@
    "fields": {
     "date": "2024-07-18T08:56:00.000Z",
     "downloads": "3374919",
-    "likes": "8508",
+    "likes": "8516",
     "tags": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149, base_model:meta-llama/Llama-3.1-8B, base_model:finetune:meta-llama/Llama-3.1-8B, license:llama3.1, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
     "text": "meta-llama/Llama-3.1-8B-Instruct",
     "title": "meta-llama/Llama-3.1-8B-Instruct",
@@ -179,7 +179,7 @@
    "fields": {
     "date": "2025-08-04T22:33:06.000Z",
     "downloads": "1503493",
-    "likes": "5540",
+    "likes": "5545",
     "tags": "transformers, safetensors, gpt_oss, text-generation, vllm, conversational, arxiv:2508.10925, license:apache-2.0, eval-results, endpoints_compatible, 8-bit, mxfp4, deploy:sagemaker, deploy:azure, region:us",
     "text": "openai/gpt-oss-120b",
     "title": "openai/gpt-oss-120b",
@@ -192,7 +192,7 @@
    "fields": {
     "date": "2024-09-18T15:12:47.000Z",
     "downloads": "1448307",
-    "likes": "2149",
+    "likes": "2151",
     "tags": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149, arxiv:2405.16406, license:llama3.2, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
     "text": "meta-llama/Llama-3.2-1B-Instruct",
     "title": "meta-llama/Llama-3.2-1B-Instruct",
@@ -322,7 +322,7 @@
    "fields": {
     "date": "2024-10-31T13:41:10.000Z",
     "downloads": "1157145",
-    "likes": "493",
+    "likes": "494",
     "tags": "transformers, tensorboard, onnx, safetensors, llama, text-generation, transformers.js, conversational, en, arxiv:2502.02737, base_model:HuggingFaceTB/SmolLM2-135M, base_model:quantized:HuggingFaceTB/SmolLM2-135M, license:apache-2.0, text-generation-inference, endpoints_compatible, region:us",
     "text": "HuggingFaceTB/SmolLM2-135M-Instruct",
     "title": "HuggingFaceTB/SmolLM2-135M-Instruct",
@@ -335,7 +335,7 @@
    "fields": {
     "date": "2026-10-19T09:49:37.000Z",
     "downloads": "1112222",
-    "likes": "350",
+    "likes": "351",
     "tags": "transformers, gguf, llm, sparkx2_5, text-generation, en, zh, base_model:XHToken/Spark-X2.6-4B, base_model:quantized:XHToken/Spark-X2.6-4B, license:apache-2.0, endpoints_compatible, region:us, conversational",
     "text": "XHToken/Spark-X2.6-4B-GGUF",
     "title": "XHToken/Spark-X2.6-4B-GGUF",
@@ -460,83 +460,83 @@
    }
   },
   {
-   "key": "b13689",
+   "key": "b13706",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T13:19:40Z",
-    "text": "b13689",
-    "title": "b13689",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689"
+    "date": "2026-12-24T22:34:34Z",
+    "text": "b13706",
+    "title": "b13706",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706"
    }
   },
   {
-   "key": "b13688",
+   "key": "b13705",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T13:02:10Z",
-    "text": "b13688",
-    "title": "b13688",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688"
+    "date": "2026-12-24T21:00:40Z",
+    "text": "b13705",
+    "title": "b13705",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705"
    }
   },
   {
-   "key": "b13687",
+   "key": "b13704",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T12:48:01Z",
-    "text": "b13687",
-    "title": "b13687",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687"
+    "date": "2026-12-24T20:27:38Z",
+    "text": "b13704",
+    "title": "b13704",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704"
    }
   },
   {
-   "key": "b13685",
+   "key": "b13703",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T12:27:17Z",
-    "text": "b13685",
-    "title": "b13685",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685"
+    "date": "2026-12-24T20:10:47Z",
+    "text": "b13703",
+    "title": "b13703",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703"
    }
   },
   {
-   "key": "b13683",
+   "key": "b13702",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T05:27:49Z",
-    "text": "b13683",
-    "title": "b13683",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683"
+    "date": "2026-12-24T19:43:00Z",
+    "text": "b13702",
+    "title": "b13702",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702"
    }
   },
   {
-   "key": "b13682",
+   "key": "b13701",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T05:12:11Z",
-    "text": "b13682",
-    "title": "b13682",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682"
+    "date": "2026-12-24T19:27:18Z",
+    "text": "b13701",
+    "title": "b13701",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701"
    }
   },
   {
-   "key": "b13681",
+   "key": "b13700",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T02:35:47Z",
-    "text": "b13681",
-    "title": "b13681",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681"
+    "date": "2026-12-24T19:11:46Z",
+    "text": "b13700",
+    "title": "b13700",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700"
    }
   },
   {
-   "key": "b13680",
+   "key": "b13699",
    "source": "model-ops-llamacpp",
    "fields": {
-    "date": "2026-12-24T02:15:04Z",
-    "text": "b13680",
-    "title": "b13680",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680"
+    "date": "2026-12-24T18:59:47Z",
+    "text": "b13699",
+    "title": "b13699",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699"
    }
   },
   {
@@ -550,13 +550,13 @@
    }
   },
   {
-   "key": "v0.40.26-rc1",
+   "key": "v0.40.26",
    "source": "model-ops-ollama",
    "fields": {
     "date": "2026-12-24T04:43:37Z",
     "text": "v0.40.26",
     "title": "v0.40.26",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
    }
   },
   {
