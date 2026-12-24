@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-23T23:32:20Z",
+ "fetched_at": "2026-12-24T14:00:49Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,6 +351,18 @@
    }
   },
   {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-24T13:28:10Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "108",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
    "key": "matteskes/macTAK",
    "source": "tak-cot",
    "fields": {
@@ -360,18 +372,6 @@
     "text": "matteskes/macTAK",
     "title": "matteskes/macTAK",
     "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-23T23:16:30Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "107",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -716,7 +716,7 @@
    "fields": {
     "date": "2024-10-29T11:52:00Z",
     "description": "Situational Awareness Server compatible with TAK clients",
-    "stars": "969",
+    "stars": "970",
     "text": "FreeTAKTeam/FreeTakServer",
     "title": "FreeTAKTeam/FreeTakServer",
     "url": "https://github.com/FreeTAKTeam/FreeTakServer"
@@ -939,7 +939,7 @@
    "key": "FreeTAKTeam/Reticulum-Community-Hub",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-23T20:59:08Z",
+    "date": "2026-12-24T13:39:28Z",
     "description": "Reticulum Community Hub for groups, mission data, and emergency-management interoperability.",
     "stars": "118",
     "text": "FreeTAKTeam/Reticulum-Community-Hub",
@@ -998,7 +998,7 @@
    "key": "FreeTAKTeam/R3AKT",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-20T18:54:40Z",
+    "date": "2026-12-24T13:32:08Z",
     "stars": "0",
     "text": "FreeTAKTeam/R3AKT",
     "title": "FreeTAKTeam/R3AKT",
@@ -1009,7 +1009,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-23T22:41:22Z",
+    "date": "2026-12-24T12:42:30Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "48",
     "text": "FreeTAKTeam/LXMF-rs",
@@ -1079,7 +1079,7 @@
    "key": "FreeTAKTeam/ReticulumDistributedObject",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-11-19T13:35:27Z",
+    "date": "2026-12-24T13:29:01Z",
     "stars": "1",
     "text": "FreeTAKTeam/ReticulumDistributedObject",
     "title": "FreeTAKTeam/ReticulumDistributedObject",
