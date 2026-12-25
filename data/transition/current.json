@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-24T23:16:33Z",
+ "fetched_at": "2026-12-25T13:58:29Z",
  "schema_version": 1,
  "records": [
   {
@@ -533,6 +533,18 @@
    }
   },
   {
+   "key": "CONT_AWD_HY023326FE020_9700_HY023325DE002_9700",
+   "source": "transition-prototype",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "27134755",
+    "description": "PROVIDE ENGINEERING AND SCIENTIFIC EXPERTISE TO IDENTIFY AND MATURE APPROPRIATE TECHNOLOGIES AND DEVELOP OPERATIONAL PROTOTYPES FOR THE RAPID TRANSITION OF MATURING TECHNOLOGIES TO MEET WARFIGHTERS NEEDS. INCLUDES TESTING/VALIDATION OF TECHNOLOGY.",
+    "text": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+    "title": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HY023326FE020_9700_HY023325DE002_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0016425F3008_9700_N0017819D8470_9700",
    "source": "transition-prototype",
    "fields": {
@@ -590,18 +602,6 @@
     "text": "AKIMA MISSION OPTIMIZATION LLC",
     "title": "AKIMA MISSION OPTIMIZATION LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N6133121F3009_9700_N0017819D8049_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_N0016724F0054_9700_N0016721D0010_9700",
-   "source": "transition-prototype",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.933612642e+07",
-    "description": "MULTI-MATERIAL PROTOTYPE",
-    "text": "KARMAN SPACE \u0026 DEFENSE GULFPORT, LLC",
-    "title": "KARMAN SPACE \u0026 DEFENSE GULFPORT, LLC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0016724F0054_9700_N0016721D0010_9700/"
    }
   },
   {
@@ -934,7 +934,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.019180172516e+10",
+    "amount": "1.023880172516e+10",
     "award_id": "HT940223C0001",
     "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION EAST REGION",
     "text": "HUMANA GOVERNMENT BUSINESS INC",
@@ -1038,7 +1038,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "8.6007954395e+09",
+    "amount": "8.71725683083e+09",
     "award_id": "N0002423C2307",
     "description": "CONSTRUCTION OF DDG 51 SHIPS FY23-27",
     "text": "HUNTINGTON INGALLS INCORPORATED",
@@ -1215,11 +1215,24 @@
    }
   },
   {
+   "key": "CONT_AWD_N0002423C2305_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "7.11949471989e+09",
+    "award_id": "N0002423C2305",
+    "description": "CONSTRUCTION OF DDG 51 SHIPS FY23-27",
+    "text": "BATH IRON WORKS CORPORATION",
+    "title": "BATH IRON WORKS CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N0002423C2305_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0002418C2307_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "7.08783219574e+09",
+    "amount": "7.08791261574e+09",
     "award_id": "N0002418C2307",
     "description": "FY18-FY22 DDG 51 CLASS SHIP CONSTRUCTION",
     "text": "HUNTINGTON INGALLS INCORPORATED",
@@ -1238,19 +1251,6 @@
     "text": "BELL BOEING JOINT PROJECT OFFICE",
     "title": "BELL BOEING JOINT PROJECT OFFICE",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0001917C0015_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_N0001914C0002_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "6.99836207051e+09",
-    "award_id": "N0001914C0002",
-    "description": "LRIP 9 AIRCRAFT AAC",
-    "text": "LOCKHEED MARTIN CORPORATION",
-    "title": "LOCKHEED MARTIN CORPORATION",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0001914C0002_9700_-NONE-_-NONE-/"
    }
   }
  ]
