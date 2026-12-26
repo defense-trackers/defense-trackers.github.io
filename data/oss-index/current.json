@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-26T13:16:50Z",
+ "fetched_at": "2026-12-26T22:26:29Z",
  "schema_version": 1,
  "records": [
   {
@@ -10,7 +10,7 @@
    "fields": {
     "date": "2026-12-11T02:02:22Z",
     "description": "Scan domains and return data based on HTTPS best practices",
-    "stars": "694",
+    "stars": "695",
     "text": "cisagov/pshtt",
     "title": "cisagov/pshtt",
     "url": "https://github.com/cisagov/pshtt"
@@ -46,7 +46,7 @@
    "fields": {
     "date": "2026-12-14T16:34:04Z",
     "description": "Automated pshtt, trustymail, and sslyze scanning",
-    "stars": "31",
+    "stars": "32",
     "text": "cisagov/scanner",
     "title": "cisagov/scanner",
     "url": "https://github.com/cisagov/scanner"
@@ -92,7 +92,7 @@
    "key": "cisagov/trustymail_reporter",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-25T14:15:12Z",
+    "date": "2026-12-26T15:35:30Z",
     "description": "Generate Trustworthy Email reports based on scan data",
     "stars": "14",
     "text": "cisagov/trustymail_reporter",
@@ -262,7 +262,7 @@
    "fields": {
     "date": "2026-12-18T22:56:16Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2675",
+    "stars": "2676",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-25T15:19:27Z",
+    "date": "2026-12-26T15:26:35Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "23",
     "text": "cisagov/skeleton-docker",
@@ -550,7 +550,7 @@
    "fields": {
     "date": "2026-08-05T03:50:55Z",
     "description": "findCDN is a tool created to help accurately identify what CDN a domain is using.",
-    "stars": "125",
+    "stars": "126",
     "text": "cisagov/findcdn",
     "title": "cisagov/findcdn",
     "url": "https://github.com/cisagov/findcdn"
@@ -586,7 +586,7 @@
    "fields": {
     "date": "2026-12-26T09:08:44Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2456",
+    "stars": "2458",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -596,7 +596,7 @@
    "key": "idaholab/raven",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-16T04:45:53Z",
+    "date": "2026-12-26T18:19:41Z",
     "description": "RAVEN is a flexible and multi-purpose probabilistic risk analysis, validation and uncertainty quantification, parameter optimization, model reduction and data knowledge-discovering framework.",
     "stars": "277",
     "text": "idaholab/raven",
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-12-05T01:42:08Z",
+    "date": "2026-12-26T15:44:03Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -1374,7 +1374,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-26T08:00:37Z",
+    "date": "2026-12-26T20:28:36Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "27",
     "text": "ORNL/GridKit",
