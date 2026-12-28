@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-27T22:41:43Z",
+ "fetched_at": "2026-12-28T16:51:42Z",
  "schema_version": 1,
  "records": [
   {
@@ -726,7 +726,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "20401736059",
+    "amount": "20403454208",
     "award_id": "N0002412C2115",
     "description": "SSN 792 LONG LEAD TIME MATERIAL",
     "text": "ELECTRIC BOAT CORPORATION",
@@ -1047,6 +1047,19 @@
    }
   },
   {
+   "key": "CONT_AWD_N0001918C1021_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "8.66413444569e+09",
+    "award_id": "N0001918C1021",
+    "description": "LOT 12 AAC LONG LEAD FOR PROPULSION SYSTEMS",
+    "text": "RTX CORPORATION",
+    "title": "RTX CORPORATION",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N0001918C1021_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_FA880219C0001_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -1238,19 +1251,6 @@
     "text": "HUNTINGTON INGALLS INCORPORATED",
     "title": "HUNTINGTON INGALLS INCORPORATED",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N0002418C2307_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_N0001917C0015_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "7.03444498868e+09",
-    "award_id": "N0001917C0015",
-    "description": "CMV-22 PRODUCTION LOT 22 LONG LEAD-TIME ITEMS",
-    "text": "BELL BOEING JOINT PROJECT OFFICE",
-    "title": "BELL BOEING JOINT PROJECT OFFICE",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_N0001917C0015_9700_-NONE-_-NONE-/"
    }
   }
  ]
