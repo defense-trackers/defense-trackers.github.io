@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-29T15:08:25Z",
+ "fetched_at": "2026-12-29T23:56:56Z",
  "schema_version": 1,
  "records": [
   {
@@ -116,7 +116,7 @@
    "key": "cisagov/cyhy-core",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-23T14:54:26Z",
+    "date": "2026-12-29T20:42:49Z",
     "description": "Core code for Cyber Hygiene (CyHy)",
     "stars": "21",
     "text": "cisagov/cyhy-core",
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-28T16:59:05Z",
+    "date": "2026-12-29T17:25:26Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "23",
     "text": "cisagov/skeleton-docker",
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-29T10:09:20Z",
+    "date": "2026-12-29T22:30:52Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2460",
+    "stars": "2459",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -646,7 +646,7 @@
    "fields": {
     "date": "2026-12-15T20:04:38Z",
     "description": "Event Modeling Risk Assessment using Linked Diagrams (EMRALD) is a software tool developed at INL for researching the capabilities of dynamic PRA (Probabilistic Risk Assessment). In order to promote the effective use of dynamic PRA by the general community, EMRALD focuses on the following key aspects: Simplifying the modeling process by providing a structure that corresponds to traditional PRA modeling methods Providing a user interface (UI) that makes it easy for the user to model and visualize complex interactions Allowing the user to couple with other analysis applications such as physics based simulations. This includes one-way communication for most applications and two-way loose coupling for customizable applications Providing the sequence and timing of events that lead to the specified outcomes when calculating results Traditional aspects of components with basic events, fault trees, and event trees are all captured in a dynamic framework of state diagrams, which are displayed ",
-    "stars": "37",
+    "stars": "36",
     "text": "idaholab/EMRALD",
     "title": "idaholab/EMRALD",
     "url": "https://github.com/idaholab/EMRALD"
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-12-29T14:55:02Z",
+    "date": "2026-12-29T23:22:23Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -812,7 +812,7 @@
    "key": "llnl/Caliper",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-28T23:26:27Z",
+    "date": "2026-12-29T18:24:05Z",
     "description": "Caliper is an instrumentation and performance profiling library",
     "stars": "427",
     "text": "llnl/Caliper",
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-29T14:42:11Z",
+    "date": "2026-12-29T23:48:05Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "65",
     "text": "llnl/GridDyn",
@@ -919,7 +919,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-12-29T03:56:58Z",
+    "date": "2026-12-29T22:03:42Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "88",
     "text": "mitre/vulcan",
@@ -981,7 +981,7 @@
    "fields": {
     "date": "2026-12-20T03:22:54Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
-    "stars": "196",
+    "stars": "195",
     "text": "nasa/trick",
     "title": "nasa/trick",
     "url": "https://github.com/nasa/trick"
@@ -991,7 +991,7 @@
    "key": "nasa/openmct",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-28T20:50:42Z",
+    "date": "2026-12-29T20:11:08Z",
     "description": "A web based mission control framework. ",
     "stars": "13263",
     "text": "nasa/openmct",
@@ -1279,7 +1279,7 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-27T19:32:44Z",
+    "date": "2026-12-29T22:48:38Z",
     "stars": "311",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
@@ -1362,7 +1362,7 @@
    "key": "ORNL/AdditiveFOAM",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-08T18:19:07Z",
+    "date": "2026-12-29T16:30:32Z",
     "description": "A continuum physics code for additive manufacturing built on OpenFOAM",
     "stars": "87",
     "text": "ORNL/AdditiveFOAM",
@@ -1374,7 +1374,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-29T05:22:16Z",
+    "date": "2026-12-29T23:45:53Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "28",
     "text": "ORNL/GridKit",
