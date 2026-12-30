@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-29T23:56:56Z",
+ "fetched_at": "2026-12-30T14:28:30Z",
  "schema_version": 1,
  "records": [
   {
@@ -56,7 +56,7 @@
    "key": "cisagov/gatherer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-28T18:56:04Z",
+    "date": "2026-12-30T12:04:02Z",
     "description": "Gather domains as a precursor to scanning",
     "stars": "23",
     "text": "cisagov/gatherer",
@@ -92,7 +92,7 @@
    "key": "cisagov/trustymail_reporter",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-28T16:54:54Z",
+    "date": "2026-12-30T06:41:10Z",
     "description": "Generate Trustworthy Email reports based on scan data",
     "stars": "14",
     "text": "cisagov/trustymail_reporter",
@@ -262,7 +262,7 @@
    "fields": {
     "date": "2026-12-18T22:56:16Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2678",
+    "stars": "2679",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -296,7 +296,7 @@
    "key": "cisagov/cset",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-28T20:46:12Z",
+    "date": "2026-12-30T09:49:39Z",
     "description": "Cybersecurity Evaluation Tool",
     "stars": "24",
     "text": "cisagov/cset",
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-29T17:25:26Z",
+    "date": "2026-12-30T07:04:18Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "23",
     "text": "cisagov/skeleton-docker",
@@ -584,9 +584,9 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-29T22:30:52Z",
+    "date": "2026-12-30T10:18:30Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
-    "stars": "2459",
+    "stars": "2458",
     "text": "idaholab/moose",
     "title": "idaholab/moose",
     "url": "https://github.com/idaholab/moose"
@@ -668,7 +668,7 @@
    "key": "idaholab/isopod",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-29T09:38:48Z",
+    "date": "2026-12-30T10:00:01Z",
     "description": "isopod, a MOOSE based app for multiphysics PDE constrained optimization",
     "stars": "9",
     "text": "idaholab/isopod",
@@ -680,7 +680,7 @@
    "key": "idaholab/malamute",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-29T10:25:19Z",
+    "date": "2026-12-30T10:32:32Z",
     "description": "Advanced manufacturing modeling and simulation",
     "stars": "23",
     "text": "idaholab/malamute",
@@ -692,7 +692,7 @@
    "key": "idaholab/salamander",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-29T10:46:46Z",
+    "date": "2026-12-30T11:16:22Z",
     "description": "SALAMANDER is an application for performing system-level, engineering scale (i.e., at the scale of centimeters and meters), and microstructure-scale (i.e., at the scale of microns) multiphysics calculations related to magnetic confinement fusion energy systems.",
     "stars": "31",
     "text": "idaholab/salamander",
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-12-29T23:22:23Z",
+    "date": "2026-12-30T05:23:27Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -802,7 +802,7 @@
    "fields": {
     "date": "2026-12-19T00:25:50Z",
     "description": "Simplified Data Exchange for HPC Simulations",
-    "stars": "253",
+    "stars": "254",
     "text": "llnl/conduit",
     "title": "llnl/conduit",
     "url": "https://github.com/llnl/conduit"
@@ -871,7 +871,7 @@
    "key": "llnl/GridDyn",
    "source": "oss-llnl",
    "fields": {
-    "date": "2026-12-29T23:48:05Z",
+    "date": "2026-12-30T03:34:48Z",
     "description": "GridDyn is an open-source power transmission simulation software package",
     "stars": "65",
     "text": "llnl/GridDyn",
@@ -897,7 +897,7 @@
    "fields": {
     "date": "2026-12-23T18:05:34Z",
     "description": "Cyber Threat Intelligence Repository expressed in STIX 2.0",
-    "stars": "2182",
+    "stars": "2181",
     "text": "mitre/cti",
     "title": "mitre/cti",
     "url": "https://github.com/mitre/cti"
@@ -909,7 +909,7 @@
    "fields": {
     "date": "2026-12-03T19:43:00Z",
     "description": "InSpec profile to validate your VPC to the standards of the CIS Amazon Web Services Foundations Benchmark",
-    "stars": "76",
+    "stars": "77",
     "text": "mitre/aws-foundations-cis-baseline",
     "title": "mitre/aws-foundations-cis-baseline",
     "url": "https://github.com/mitre/aws-foundations-cis-baseline"
@@ -919,7 +919,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-12-29T22:03:42Z",
+    "date": "2026-12-30T02:33:16Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "88",
     "text": "mitre/vulcan",
@@ -993,7 +993,7 @@
    "fields": {
     "date": "2026-12-29T20:11:08Z",
     "description": "A web based mission control framework. ",
-    "stars": "13263",
+    "stars": "13265",
     "text": "nasa/openmct",
     "title": "nasa/openmct",
     "url": "https://github.com/nasa/openmct"
@@ -1374,7 +1374,7 @@
    "key": "ORNL/GridKit",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-29T23:45:53Z",
+    "date": "2026-12-30T11:47:27Z",
     "description": "Modeling framework for power systems simulations and analysis.",
     "stars": "28",
     "text": "ORNL/GridKit",

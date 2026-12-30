@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-29T23:57:40Z",
+ "fetched_at": "2026-12-30T14:29:14Z",
  "schema_version": 1,
  "records": [
   {
@@ -353,6 +353,18 @@
    }
   },
   {
+   "key": "CONT_AWD_FA875026FB005_9700_FA875021D1100_9700",
+   "source": "transition-prototype",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "38477408",
+    "description": "THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LRIP) UNMANNED AIRCRAFT SYSTEM (UAS) AND COUNTER UAS SOLUTIONS SUCH AS THE SMALL UNCREWED AIR DEFENSE SYSTEM (SUADS).",
+    "text": "BOOZ ALLEN HAMILTON INC",
+    "title": "BOOZ ALLEN HAMILTON INC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB005_9700_FA875021D1100_9700/"
+   }
+  },
+  {
    "key": "CONT_AWD_N0001921F0582_9700_N0001920D0024_9700",
    "source": "transition-prototype",
    "fields": {
@@ -410,18 +422,6 @@
     "text": "SEACORP, LLC",
     "title": "SEACORP, LLC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_N6660423F3003_9700_N0017819D8623_9700/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA875026FB005_9700_FA875021D1100_9700",
-   "source": "transition-prototype",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "33685364",
-    "description": "THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LRIP) UNMANNED AIRCRAFT SYSTEM (UAS) AND COUNTER UAS SOLUTIONS SUCH AS THE SMALL UNCREWED AIR DEFENSE SYSTEM (SUADS).",
-    "text": "BOOZ ALLEN HAMILTON INC",
-    "title": "BOOZ ALLEN HAMILTON INC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB005_9700_FA875021D1100_9700/"
    }
   },
   {
@@ -597,7 +597,7 @@
    "source": "transition-prototype",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "2.06115653e+07",
+    "amount": "2.067273447e+07",
     "description": "PROTOTYPE AND ENGINEER DEVELOPMENT MODEL (EDM)",
     "text": "W R SYSTEMS LTD.",
     "title": "W R SYSTEMS LTD.",
@@ -726,7 +726,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "20403454208",
+    "amount": "20404145887",
     "award_id": "N0002412C2115",
     "description": "SSN 792 LONG LEAD TIME MATERIAL",
     "text": "ELECTRIC BOAT CORPORATION",
@@ -765,7 +765,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.499871488705e+10",
+    "amount": "1.505684683328e+10",
     "award_id": "N0002418C2130",
     "description": "NAVAL NUCLEAR LABORATORY",
     "text": "FLUOR MARINE PROPULSION, LLC",
@@ -778,7 +778,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.464822749419e+10",
+    "amount": "1.468151778168e+10",
     "award_id": "FA821920C0006",
     "description": "GROUND-BASED STRATEGIC DETERRENT (GBSD) ENGINEERING AND MANUFACTURING DEVELOPMENT (EMD) AND EARLY PRODUCTION AND DEPLOYMENT (P\u0026D)",
     "text": "NORTHROP GRUMMAN SYSTEMS CORP",
@@ -791,7 +791,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "1.343095229085e+10",
+    "amount": "1.343502299604e+10",
     "award_id": "N0002416C2116",
     "description": "CVN 80 ENGINEERING EFFORTS AND STEEL",
     "text": "HUNTINGTON INGALLS INCORPORATED",
@@ -1154,7 +1154,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "7.5242123404e+09",
+    "amount": "7.52591931492e+09",
     "award_id": "FA881018C0005",
     "description": "NEXT GENERATION OVERHEAD PERSISTENT INFRARED GEOSYNCHRONOUS EARTH ORBIT SPACE VEHICLE 1-3 PHASE 1",
     "text": "LOCKHEED MARTIN CORP",

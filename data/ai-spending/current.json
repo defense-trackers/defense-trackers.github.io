@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-29T23:55:58Z",
+ "fetched_at": "2026-12-30T14:27:29Z",
  "schema_version": 1,
  "records": [
   {
@@ -257,6 +257,18 @@
    }
   },
   {
+   "key": "CONT_AWD_FA875126C0001_9700_-NONE-_-NONE-",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "10064551",
+    "description": "AGENTIC ARTIFICIAL INTELLIGENCE FOR THE E-4C/SURVIVABLE AIRBORNE OPERATIONS CENTER (SAOC) PROGRAM",
+    "text": "SCALE AI, INC.",
+    "title": "SCALE AI, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875126C0001_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_HR001124C0309_9700_-NONE-_-NONE-",
    "source": "ai-spending-contracts",
    "fields": {
@@ -434,18 +446,6 @@
     "text": "RTX BBN TECHNOLOGIES, INC.",
     "title": "RTX BBN TECHNOLOGIES, INC.",
     "url": "https://www.usaspending.gov/award/CONT_AWD_HR001120C0022_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA875126C0001_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "5064551",
-    "description": "AGENTIC ARTIFICIAL INTELLIGENCE FOR THE E-4C/SURVIVABLE AIRBORNE OPERATIONS CENTER (SAOC) PROGRAM",
-    "text": "SCALE AI, INC.",
-    "title": "SCALE AI, INC.",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875126C0001_9700_-NONE-_-NONE-/"
    }
   },
   {
