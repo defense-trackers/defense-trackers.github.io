@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-30T14:29:00Z",
+ "fetched_at": "2026-12-31T00:03:26Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,22 +351,10 @@
    }
   },
   {
-   "key": "matteskes/macTAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-30T02:34:34Z",
-    "description": "macTAK - A Team Awareness Kit client for macOS",
-    "stars": "5",
-    "text": "matteskes/macTAK",
-    "title": "matteskes/macTAK",
-    "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-30T07:03:29Z",
+    "date": "2026-12-30T16:15:12Z",
     "description": "Build ATAK (Android Team Awareness Kit) plugin UIs with React and TypeScript. Typed WebView bridge, hot reload, incremental adoption.",
     "stars": "3",
     "text": "rixau/atak-reactive",
@@ -375,10 +363,22 @@
    }
   },
   {
+   "key": "matteskes/macTAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2026-12-30T02:34:34Z",
+    "description": "macTAK - A Team Awareness Kit client for macOS",
+    "stars": "6",
+    "text": "matteskes/macTAK",
+    "title": "matteskes/macTAK",
+    "url": "https://github.com/matteskes/macTAK"
+   }
+  },
+  {
    "key": "takwerx/infra-TAK",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-12-30T14:26:21Z",
+    "date": "2026-12-31T00:02:53Z",
     "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
     "stars": "111",
     "text": "takwerx/infra-TAK",
@@ -510,7 +510,7 @@
    "key": "snstac/pytak",
    "source": "tak-cot",
    "fields": {
-    "date": "2026-11-02T04:38:31Z",
+    "date": "2026-12-30T23:06:39Z",
     "description": "PyTAK is a Python package for rapid Team Awareness Kit (TAK) integration.",
     "stars": "261",
     "text": "snstac/pytak",
@@ -774,7 +774,7 @@
    "key": "FreeTAKTeam/openTAKpickList",
    "source": "tak-freetak",
    "fields": {
-    "date": "2022-08-06T13:17:21Z",
+    "date": "2026-12-30T20:09:38Z",
     "description": "a list of hardware and software to be used in conjunction with ATAK platform",
     "stars": "308",
     "text": "FreeTAKTeam/openTAKpickList",
@@ -998,7 +998,8 @@
    "key": "FreeTAKTeam/R3AKT",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-30T14:08:08Z",
+    "date": "2026-12-30T23:16:18Z",
+    "description": "Democratizing Situational Awareness",
     "stars": "0",
     "text": "FreeTAKTeam/R3AKT",
     "title": "FreeTAKTeam/R3AKT",
@@ -1009,7 +1010,7 @@
    "key": "FreeTAKTeam/LXMF-rs",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-30T14:26:29Z",
+    "date": "2026-12-30T21:37:22Z",
     "description": "Reticulum and LXMF with added SDK. A native Rust implementation of the Reticulum Network Stack and LXMF, designed for interoperable servers, applications \u0026 embedded systems.",
     "stars": "49",
     "text": "FreeTAKTeam/LXMF-rs",
