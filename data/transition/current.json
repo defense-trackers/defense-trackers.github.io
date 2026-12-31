@@ -1,7 +1,7 @@
 {
  "source": "transition",
  "tracker": "transition",
- "fetched_at": "2026-12-31T00:03:32Z",
+ "fetched_at": "2026-12-31T14:41:00Z",
  "schema_version": 1,
  "records": [
   {
@@ -839,6 +839,19 @@
    }
   },
   {
+   "key": "CONT_AWD_HT940223C0001_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.136917409385e+10",
+    "award_id": "HT940223C0001",
+    "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION EAST REGION",
+    "text": "HUMANA GOVERNMENT BUSINESS INC",
+    "title": "HUMANA GOVERNMENT BUSINESS INC",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HT940223C0001_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
    "key": "CONT_AWD_FA863412C2651_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -875,6 +888,19 @@
     "text": "LOCKHEED MARTIN CORPORATION",
     "title": "LOCKHEED MARTIN CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-/"
+   }
+  },
+  {
+   "key": "CONT_AWD_HT940223C0002_9700_-NONE-_-NONE-",
+   "source": "transition-usaspending",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "1.09371190677e+10",
+    "award_id": "HT940223C0002",
+    "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION WEST REGION",
+    "text": "TRIWEST HEALTHCARE ALLIANCE CORP",
+    "title": "TRIWEST HEALTHCARE ALLIANCE CORP",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HT940223C0002_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -930,19 +956,6 @@
    }
   },
   {
-   "key": "CONT_AWD_HT940223C0001_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "1.025790317716e+10",
-    "award_id": "HT940223C0001",
-    "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION EAST REGION",
-    "text": "HUMANA GOVERNMENT BUSINESS INC",
-    "title": "HUMANA GOVERNMENT BUSINESS INC",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HT940223C0001_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
    "key": "CONT_AWD_F4261098C0001_9700_-NONE-_-NONE-",
    "source": "transition-usaspending",
    "fields": {
@@ -966,19 +979,6 @@
     "text": "SIKORSKY AIRCRAFT CORPORATION",
     "title": "SIKORSKY AIRCRAFT CORPORATION",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ08C0003_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_HT940223C0002_9700_-NONE-_-NONE-",
-   "source": "transition-usaspending",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "9.8762253579e+09",
-    "award_id": "HT940223C0002",
-    "description": "TRICARE MANAGED CARE SUPPORT SERVICES CONTRACT, 5TH GENERATION WEST REGION",
-    "text": "TRIWEST HEALTHCARE ALLIANCE CORP",
-    "title": "TRIWEST HEALTHCARE ALLIANCE CORP",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_HT940223C0002_9700_-NONE-_-NONE-/"
    }
   },
   {
@@ -1154,7 +1154,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "7.52591931492e+09",
+    "amount": "7.53691931492e+09",
     "award_id": "FA881018C0005",
     "description": "NEXT GENERATION OVERHEAD PERSISTENT INFRARED GEOSYNCHRONOUS EARTH ORBIT SPACE VEHICLE 1-3 PHASE 1",
     "text": "LOCKHEED MARTIN CORP",
@@ -1232,7 +1232,7 @@
    "source": "transition-usaspending",
    "fields": {
     "agency": "Department of Defense",
-    "amount": "7.11949471989e+09",
+    "amount": "7.12660637289e+09",
     "award_id": "N0002423C2305",
     "description": "CONSTRUCTION OF DDG 51 SHIPS FY23-27",
     "text": "BATH IRON WORKS CORPORATION",

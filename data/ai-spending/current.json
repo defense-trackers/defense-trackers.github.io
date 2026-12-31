@@ -1,7 +1,7 @@
 {
  "source": "ai-spending",
  "tracker": "ai-spending",
- "fetched_at": "2026-12-31T00:01:51Z",
+ "fetched_at": "2026-12-31T14:39:15Z",
  "schema_version": 1,
  "records": [
   {
@@ -557,6 +557,18 @@
    }
   },
   {
+   "key": "CONT_AWD_HR001127FE001_9700_47QRCA25DU593_4732",
+   "source": "ai-spending-contracts",
+   "fields": {
+    "agency": "Department of Defense",
+    "amount": "3.86545813e+06",
+    "description": "DARPA BIOLOGICAL TECHNOLOGIES OFFICE (BTO) ARTIFICIAL INTELLIGENCE (AI)-FIRST MISSION SUPPORT SERVICES",
+    "text": "SYSTEMS PLANNING AND ANALYSIS, INC.",
+    "title": "SYSTEMS PLANNING AND ANALYSIS, INC.",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_HR001127FE001_9700_47QRCA25DU593_4732/"
+   }
+  },
+  {
    "key": "CONT_AWD_HQ003425FE453_9700_HQ003424D0003_9700",
    "source": "ai-spending-contracts",
    "fields": {
@@ -590,18 +602,6 @@
     "text": "CALNET INC",
     "title": "CALNET INC",
     "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX23C0003_9700_-NONE-_-NONE-/"
-   }
-  },
-  {
-   "key": "CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-",
-   "source": "ai-spending-contracts",
-   "fields": {
-    "agency": "Department of Defense",
-    "amount": "3245964",
-    "description": "PLANNING AND ARTIFICIAL INTELLIGENCE MODEL SHARING",
-    "text": "CACI, INC. - FEDERAL",
-    "title": "CACI, INC. - FEDERAL",
-    "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-/"
    }
   },
   {
