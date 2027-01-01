@@ -1,7 +1,7 @@
 {
  "source": "oss-index",
  "tracker": "oss-index",
- "fetched_at": "2026-12-31T23:55:00Z",
+ "fetched_at": "2027-01-01T15:03:23Z",
  "schema_version": 1,
  "records": [
   {
@@ -46,7 +46,7 @@
    "fields": {
     "date": "2026-12-14T16:34:04Z",
     "description": "Automated pshtt, trustymail, and sslyze scanning",
-    "stars": "32",
+    "stars": "33",
     "text": "cisagov/scanner",
     "title": "cisagov/scanner",
     "url": "https://github.com/cisagov/scanner"
@@ -56,7 +56,7 @@
    "key": "cisagov/gatherer",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-30T12:04:02Z",
+    "date": "2027-01-01T14:10:28Z",
     "description": "Gather domains as a precursor to scanning",
     "stars": "23",
     "text": "cisagov/gatherer",
@@ -82,7 +82,7 @@
    "fields": {
     "date": "2026-12-23T19:16:41Z",
     "description": "Orchestrate gatherer, scanner, saver, and trustymail_reporter",
-    "stars": "24",
+    "stars": "25",
     "text": "cisagov/orchestrator",
     "title": "cisagov/orchestrator",
     "url": "https://github.com/cisagov/orchestrator"
@@ -92,7 +92,7 @@
    "key": "cisagov/trustymail_reporter",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-30T15:43:40Z",
+    "date": "2027-01-01T14:35:44Z",
     "description": "Generate Trustworthy Email reports based on scan data",
     "stars": "14",
     "text": "cisagov/trustymail_reporter",
@@ -106,7 +106,7 @@
    "fields": {
     "date": "2026-12-23T18:09:39Z",
     "description": "AWS infrastructure for Cyber Hygiene and BOD 18-01 scanning",
-    "stars": "24",
+    "stars": "25",
     "text": "cisagov/cyhy_amis",
     "title": "cisagov/cyhy_amis",
     "url": "https://github.com/cisagov/cyhy_amis"
@@ -142,7 +142,7 @@
    "fields": {
     "date": "2026-10-14T19:46:11Z",
     "description": "Code to generate Cyber Hygiene (CyHy) reports",
-    "stars": "13",
+    "stars": "14",
     "text": "cisagov/cyhy-reports",
     "title": "cisagov/cyhy-reports",
     "url": "https://github.com/cisagov/cyhy-reports"
@@ -154,7 +154,7 @@
    "fields": {
     "date": "2026-11-04T08:18:13Z",
     "description": "A web application for displaying CyHy Vulnerability Scanning data",
-    "stars": "5",
+    "stars": "6",
     "text": "cisagov/ncats-webui",
     "title": "cisagov/ncats-webui",
     "url": "https://github.com/cisagov/ncats-webui"
@@ -262,7 +262,7 @@
    "fields": {
     "date": "2026-12-18T22:56:16Z",
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
-    "stars": "2681",
+    "stars": "2683",
     "text": "cisagov/Malcolm",
     "title": "cisagov/Malcolm",
     "url": "https://github.com/cisagov/Malcolm"
@@ -298,7 +298,7 @@
    "fields": {
     "date": "2026-12-31T04:06:31Z",
     "description": "Cybersecurity Evaluation Tool",
-    "stars": "27",
+    "stars": "28",
     "text": "cisagov/cset",
     "title": "cisagov/cset",
     "url": "https://github.com/cisagov/cset"
@@ -322,7 +322,7 @@
    "fields": {
     "date": "2026-12-09T18:11:58Z",
     "description": "Search a filesystem for indicators of compromise (IoC).",
-    "stars": "90",
+    "stars": "91",
     "text": "cisagov/ioc-scanner",
     "title": "cisagov/ioc-scanner",
     "url": "https://github.com/cisagov/ioc-scanner"
@@ -380,7 +380,7 @@
    "key": "cisagov/skeleton-docker",
    "source": "oss-cisagov",
    "fields": {
-    "date": "2026-12-31T21:05:44Z",
+    "date": "2027-01-01T12:51:13Z",
     "description": "A skeleton project for quickly getting a new cisagov Docker container started.",
     "stars": "23",
     "text": "cisagov/skeleton-docker",
@@ -584,7 +584,7 @@
    "key": "idaholab/moose",
    "source": "oss-idaholab",
    "fields": {
-    "date": "2026-12-31T09:41:26Z",
+    "date": "2027-01-01T09:14:10Z",
     "description": "Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.",
     "stars": "2459",
     "text": "idaholab/moose",
@@ -704,7 +704,7 @@
    "key": "lanl/pyxDamerauLevenshtein",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-10-29T07:01:21Z",
+    "date": "2027-01-01T11:09:24Z",
     "description": "pyxDamerauLevenshtein implements the Damerau-Levenshtein (DL) edit distance algorithm for Python in Cython for high performance.",
     "stars": "259",
     "text": "lanl/pyxDamerauLevenshtein",
@@ -728,7 +728,7 @@
    "key": "lanl/LaGriT",
    "source": "oss-lanl",
    "fields": {
-    "date": "2026-12-31T18:59:43Z",
+    "date": "2027-01-01T12:36:30Z",
     "description": "Los Alamos Grid Toolbox (LaGriT) is a library of user callable tools that provide mesh generation, mesh optimization and dynamic mesh maintenance in two and three dimensions.",
     "stars": "140",
     "text": "lanl/LaGriT",
@@ -919,7 +919,7 @@
    "key": "mitre/vulcan",
    "source": "oss-mitre",
    "fields": {
-    "date": "2026-12-31T20:38:38Z",
+    "date": "2027-01-01T14:25:17Z",
     "description": "A web application to streamline the development of STIGs from SRGs",
     "stars": "88",
     "text": "mitre/vulcan",
@@ -979,7 +979,7 @@
    "key": "nasa/trick",
    "source": "oss-nasa",
    "fields": {
-    "date": "2026-12-20T03:22:54Z",
+    "date": "2027-01-01T03:32:53Z",
     "description": "Trick Simulation Environment.  Trick provides a common set of simulation capabilities and utilities to build simulations automatically.",
     "stars": "196",
     "text": "nasa/trick",
@@ -1279,8 +1279,8 @@
    "key": "ORNL/HeCBench",
    "source": "oss-ornl",
    "fields": {
-    "date": "2026-12-31T22:44:35Z",
-    "stars": "311",
+    "date": "2027-01-01T02:55:42Z",
+    "stars": "312",
     "text": "ORNL/HeCBench",
     "title": "ORNL/HeCBench",
     "url": "https://github.com/ORNL/HeCBench"

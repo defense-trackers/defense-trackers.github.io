@@ -1,7 +1,7 @@
 {
  "source": "tak",
  "tracker": "tak",
- "fetched_at": "2026-12-31T23:55:30Z",
+ "fetched_at": "2027-01-01T15:03:54Z",
  "schema_version": 1,
  "records": [
   {
@@ -351,6 +351,30 @@
    }
   },
   {
+   "key": "takwerx/infra-TAK",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2027-01-01T15:00:59Z",
+    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
+    "stars": "111",
+    "text": "takwerx/infra-TAK",
+    "title": "takwerx/infra-TAK",
+    "url": "https://github.com/takwerx/infra-TAK"
+   }
+  },
+  {
+   "key": "TAK-NZ/tak-deploy",
+   "source": "tak-cot",
+   "fields": {
+    "date": "2027-01-01T06:42:09Z",
+    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
+    "stars": "1",
+    "text": "TAK-NZ/tak-deploy",
+    "title": "TAK-NZ/tak-deploy",
+    "url": "https://github.com/TAK-NZ/tak-deploy"
+   }
+  },
+  {
    "key": "rixau/atak-reactive",
    "source": "tak-cot",
    "fields": {
@@ -372,18 +396,6 @@
     "text": "matteskes/macTAK",
     "title": "matteskes/macTAK",
     "url": "https://github.com/matteskes/macTAK"
-   }
-  },
-  {
-   "key": "takwerx/infra-TAK",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-31T23:32:14Z",
-    "description": "Browser based Team Awareness Kit Infrastructure Management Platform. One-click deployment of TAK Server, Authentik identity provider, and TAK Portal with automated LDAP, SSL, and QR enrollment. Includes CloudTAK, MediaMTX and NodeRED.",
-    "stars": "111",
-    "text": "takwerx/infra-TAK",
-    "title": "takwerx/infra-TAK",
-    "url": "https://github.com/takwerx/infra-TAK"
    }
   },
   {
@@ -432,18 +444,6 @@
     "text": "trakbridge/trakbridge",
     "title": "trakbridge/trakbridge",
     "url": "https://github.com/trakbridge/trakbridge"
-   }
-  },
-  {
-   "key": "TAK-NZ/tak-deploy",
-   "source": "tak-cot",
-   "fields": {
-    "date": "2026-12-19T00:55:04Z",
-    "description": "One-line installer for TAK (Team Awareness Kit) infrastructure on AWS",
-    "stars": "1",
-    "text": "TAK-NZ/tak-deploy",
-    "title": "TAK-NZ/tak-deploy",
-    "url": "https://github.com/TAK-NZ/tak-deploy"
    }
   },
   {
@@ -998,7 +998,7 @@
    "key": "FreeTAKTeam/R3AKT",
    "source": "tak-freetak",
    "fields": {
-    "date": "2026-12-31T19:01:07Z",
+    "date": "2027-01-01T14:41:22Z",
     "description": "Democratizing Situational Awareness",
     "stars": "0",
     "text": "FreeTAKTeam/R3AKT",
